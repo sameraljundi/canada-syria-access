@@ -6,6 +6,12 @@ Required by the [Pre-push review gate](PRE_PUSH_GATE.md).
 
 ---
 
+## 2026-12-04 — UCC early works + Hama Park execution stage bumps
+
+- **Pages:** `site/sectors/mega-projects.html`; `site/sectors/energy.html`; `site/sectors/real-estate.html`; `site/references.html` (`#mega-projects`); draft project lists; changelog
+- **Summary:** UCC ~5 GW power stage → MoEnergy-claimed early works / site prep at all four agreed sites (2 Jul 2026) — still not plants online; financing colour retained. Hama 11-project pack note: Hama Park reported moving to execution (SIA 29 Nov 2026) — not CapEx-complete. No new SOR; no new IDA Board row; STAR agri remains pipeline.
+- **Sources:** [MoEnergy UCC early works](https://moenergy.gov.sy/en/news/initial-phase-begins-for-power-generation-projects-in-deir-ez-zor-and-rural-aleppo-1); [SIA Hama Park](https://invest.gov.sy/Home/GetNews/6211fe21-60af-4261-a2ef-d24ce56e49b7); existing Reuters / Enab UCC cites.
+
 ## 2026-11-26 — Per-sector project lists on mega hub
 
 - **Pages:** `site/sectors/mega-projects.html` (`#by-sector`, `#energy`, `#transport`, `#real-estate-projects`, `#telecom-projects`, `#industrial`); embeds on `energy.html`, `real-estate.html`, `telecom.html`; banking institutional note; draft `drafts/syria-sector-project-lists-2026-11.md`; references (Enab Aleppo airport); changelog

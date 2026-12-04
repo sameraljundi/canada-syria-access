@@ -16,7 +16,7 @@
 
 | # | Project | Stage | Conf. | Source |
 |---|---|---|---|---|
-| 1 | UCC-led ~5,000 MW power | Signed concessions; financing colour | Med–High | Reuters; Enab Aug 2026 |
+| 1 | UCC-led ~5,000 MW power | Early works / site prep (all four sites); financing colour | Med–High | MoEnergy 2 Jul 2026; Reuters; Enab Aug 2026 |
 | 2 | WB SEEP electricity US$146M IDA | Board-approved grant (institutional) | High *as IDA* | WB 25 Jun 2025 |
 | 3 | Haditha–Baniyas pipeline | MoU / studies | Medium | AP 17 Jul 2026 |
 | 4 | Chevron–UCC offshore Block 1 | MoU → site select | Medium | Reuters 4 Feb 2026 |
@@ -39,7 +39,7 @@
 | 1 | Marota City + Baramkeh/DFC | Construction | Medium | Asharq; Enab |
 | 2 | Beaumont Damascus | Development licence / execution steps | Medium | SIA 2 Sep 2026 |
 | 3 | Al-Olabi Aleppo (+ ~$800M licence pack colour) | New RE regime launch | Medium | SIA 28 Sep 2026 |
-| 4 | Hama 11-project investment pack | Launch / contracts claimed | Medium | SIA news 11 Nov 2026 |
+| 4 | Hama 11-project pack (Hama Park execution) | Launch pack; Hama Park execution claimed | Medium | SIA Hama Park 29 Nov 2026; pack 11 Nov |
 
 ## Telecom & digital
 
