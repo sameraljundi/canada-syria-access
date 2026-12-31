@@ -6,6 +6,12 @@ Required by the [Pre-push review gate](PRE_PUSH_GATE.md).
 
 ---
 
+## 2026-12-31 — C-219 enabling-Act rename + Damascus T2 trial-opening claim
+
+- **Pages:** `site/sanctions.html`; `site/faq.html`; `site/sectors/aml-cft-kyc.html`; `site/figures.html` (`#wb-ida` pipeline notes); `site/sectors/mega-projects.html`; `site/references.html`; draft project lists; changelog
+- **Summary:** Bill C-219 (S.C. 2026, c. 28; Royal Assent 16 Dec 2026) renamed SEMA to the *Global Sanctions and Special Economic Measures Act (Sergei Magnitsky Law No. 2)* and amended enabling-statute listing grounds / penalties. Site keeps SEMA as shorthand. Schedule 1 as-announced Feb 2026 counts unchanged; SOR/2011-114 last amended 13 Feb 2026; Justice Laws consolidation current to 7 Dec 2026 at review. Damascus airport stage → SANA-claimed T2 trial opening 11 Jan 2027 (T1 rehab pending; not full concession delivery). STAR P515346 Board date listed 21 Jan 2027 and railway P517871 / US$3.9M prep grant remain pipeline — no new IDA Board row. FATF Oct 2026 grey-list cite held. UCC power stage held at early works.
+- **Sources:** [GAC Syria](https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng); [GAC sanctions hub](https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/index.aspx?lang=eng); [C-219 Royal Assent](https://www.parl.ca/documentviewer/en/45-1/bill/C-219/royal-assent); [SOR/2011-114](https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html); [SANA Damascus T2](https://sana.sy/en/syria/2372216/); [WB P515346](https://projects.worldbank.org/en/projects-operations/project-detail/P515346); [MoA STAR 6 Dec 2026](https://moaar.gov.sy/article/400985); [MoT railway prep](https://www.mot.gov.sy/news/3436); [WB P517871](https://projects.worldbank.org/en/projects-operations/project-detail/P517871).
+
 ## 2026-12-04 — UCC early works + Hama Park execution stage bumps
 
 - **Pages:** `site/sectors/mega-projects.html`; `site/sectors/energy.html`; `site/sectors/real-estate.html`; `site/references.html` (`#mega-projects`); draft project lists; changelog

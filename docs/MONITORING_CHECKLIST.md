@@ -24,7 +24,9 @@ Minimum pass = **Immediate** items below, plus a quick scan of World Bank Syria 
 ## Immediate (same day)
 
 - [ ] [GAC — Canadian Sanctions Related to Syria](https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng)
+- [ ] [GAC — Canadian sanctions hub](https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/index.aspx?lang=eng) (C-219 / enabling-Act rename notices)
 - [ ] [Justice Laws — Special Economic Measures (Syria) Regulations](https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html)
+- [ ] [Justice Laws — enabling Act consolidation](https://laws.justice.gc.ca/eng/acts/S-14.5/index.html) (short title / C-219 in-force text)
 - [ ] Canada Gazette / official amendment notices for Syria regulations
 - [ ] [GAC / Canada.ca Syria sanctions announcements](https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html)
 
