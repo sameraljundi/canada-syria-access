@@ -31,7 +31,11 @@ npm run dev
 
 ### Support form
 
-[`site/support.html`](site/support.html) uses mailto fallback to `hello@syriainsight.ca` until a Formspree (or similar) endpoint is configured in the form `action`.
+[`site/support.html`](site/support.html) posts to the Formspree form in its `action`. Every submission, including one from a preview or a local copy, sends a real message.
+
+### Search engine files
+
+After you add a page, edit an FAQ answer or change a review date, run `npm run sync-seo` and commit the result. It rebuilds `site/sitemap.xml`, the FAQ structured data and the "last modified" dates on sector briefs.
 
 ## Launch pages
 

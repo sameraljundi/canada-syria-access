@@ -37,9 +37,10 @@ flowchart TD
 - [ ] “Last reviewed” / snapshot dates bumped on pages whose content changed
 - [ ] Mobile check on Preview URL (nav, forms, tables)
 - [ ] 404 page still works for unknown paths
-- [ ] **Global footer sync:** every public page footer Trust column includes Changelog (`/changelog.html`); Explore tool link says **Screening assistant** (not “Decision assistant”)
+- [ ] `npm run sync-seo` leaves no uncommitted changes (sitemap, FAQ structured data, brief dates)
+- [ ] **Global footer sync:** every public page footer Trust column includes Changelog (`/changelog`); Explore tool link says **Screening assistant** (not “Decision assistant”)
 - [ ] Footer NPO line is definitive: independent research initiative / **not currently a CRA-registered charity** — no conditional “unless a registration number is published” template wording
-- [ ] User-facing tool name is **Screening assistant** (form element IDs may still use `decisionForm` / `decisionResult`)
+- [ ] User-facing tool name is **Screening assistant**
 
 ## 2. Researcher (citations & Canadian source discipline)
 
@@ -63,7 +64,7 @@ flowchart TD
 - [ ] Support framed as **informational triage**, not a legal clinic or guaranteed service
 - [ ] Privacy still covers PIPEDA fair-information practices and OPC links
 - [ ] Privacy discloses Formspree / Vercel (or current processors) and that processing may occur **outside Canada**
-- [ ] Screening assistant is client-side only: each submit replaces the result DOM; no cross-query session store of prior scenarios in `localStorage` / `sessionStorage`
+- [ ] Screening assistant is client-side only: no default answers, no result until all five questions are answered, and changing an answer removes the result; no cross-query session store of prior scenarios in `localStorage` / `sessionStorage`
 - [ ] Footer trust language intact (methodology, privacy, references, changelog)
 - [ ] Contact / privacy inbox (`hello@syriainsight.ca`) still accurate
 
