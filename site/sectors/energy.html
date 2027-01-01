@@ -22,7 +22,7 @@
   <meta name="twitter:image" content="https://syriainsight.ca/images/share.png"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="darkreader-lock"/>
-  <meta name="theme-color" content="#f4f6f7"/>
+  <meta name="theme-color" content="#ffffff"/>
   <script>
     (function () {
       var d = document.documentElement, t;
@@ -32,15 +32,14 @@
       d.dataset.theme = t;
     })();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="preload" href="/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/css/styles.css"/>
   <script type="application/ld+json" id="articleData">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Energy & power",
+  "headline": "Energy and power",
   "description": "Syria’s electricity, oil and gas sectors from a Canadian perspective: the sanctions checks that apply, current projects by stage, and where Canadian services may fit.",
   "url": "https://syriainsight.ca/sectors/energy",
   "mainEntityOfPage": "https://syriainsight.ca/sectors/energy",
@@ -64,39 +63,51 @@
   </script>
 </head>
 <body>
-  <div class="disclaimer-bar"><div class="wrap"><strong>Not legal advice.</strong> Public research and decision-support only. Verify against official Government of Canada sources and consult qualified counsel for transactions.</div></div>
-  <header>
-    <div class="wrap top">
+  <!-- header -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
       <a class="brand" href="/">
-        <div class="logo" aria-hidden="true">SI</div>
-        <div>
-          <div class="brand-name">SyriaInsight</div>
-          <div class="meta">Canada–Syria Sanctions &amp; Economic Access</div>
-        </div>
+        <span class="brand-mark" aria-hidden="true">SI</span>
+        <span>
+          <span class="brand-name">SyriaInsight</span>
+          <span class="brand-sub">Canada–Syria sanctions and economic access</span>
+        </span>
       </a>
-      <nav id="siteNav" aria-label="Primary">
-        <a href="/">Home</a>
-        <a href="/sanctions">Sanctions</a>
-        <a href="/faq">FAQ</a>
-        <a href="/sectors" aria-current="page">Sectors</a>
-        <a href="/tools">Tools</a>
-        <a href="/figures">Figures</a>
-        <a href="/support">Support</a>
-        <a href="/about">About</a>
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <ul>
+          <li><a href="/sectors" aria-current="page">Sectors</a></li>
+          <li><a href="/sanctions">Sanctions</a></li>
+          <li><a href="/tools">Tools</a></li>
+          <li><a href="/figures">Figures</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+        <a class="btn" href="/support">Support</a>
       </nav>
-      <button type="button" class="toggle" id="themeBtn" aria-label="Switch theme"><span class="to-dark">Dark</span><span class="to-light">Light</span></button>
-      <button type="button" class="toggle menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <button type="button" class="icon-btn" id="searchBtn" aria-label="Search the site" title="Search the site"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-search"/></svg></button>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Switch theme">
+        <svg class="icon i-moon" aria-hidden="true"><use href="/images/icons.svg#i-moon"/></svg>
+        <svg class="icon i-sun" aria-hidden="true"><use href="/images/icons.svg#i-sun"/></svg>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <svg class="icon i-open" aria-hidden="true"><use href="/images/icons.svg#i-menu"/></svg>
+        <svg class="icon i-close" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg>
+      </button>
     </div>
   </header>
+  <!-- /header -->
 
-  <main class="wrap page-hero">
-    <section class="hero">
-      <p class="eyebrow"><a href="/sectors">Sectors</a> · Energy</p>
-      <h1>Energy &amp; power</h1>
-      <p class="lead">Electricity, oil, and gas interest after Canadian sectoral easing — still gated by listings, controlled goods where applicable, and bankability. Not legal advice; not project clearance.</p>
-      <p class="updated">Last reviewed: <time datetime="2027-01-01">1 January 2027</time> · U.S. overlay pointer · Decree 250 petroleum-company colour</p>
+  <main id="main">
+    <section class="page-hero wrap">
+      <p class="crumb"><a class="tap" href="/sectors">All sector briefs</a></p>
+      <h1>Energy and power</h1>
+      <p class="plain"><strong>In plain terms:</strong> Syria needs to repair its power system, and our research ranks that work ahead of oil and gas for Canadians. Check names, controlled goods and payment before you plan.</p>
+      <p class="updated">Last reviewed <time datetime="2027-01-01">1 January 2027</time>.</p>
+      <p class="limits">Research only. It is not legal advice, and it does not clear any transaction.</p>
       <nav class="anchor-nav" aria-label="On this page">
-        <a href="#canada">Canada first</a>
+        <a href="#canada">Canadian rules</a>
         <a href="#projects">Projects</a>
         <a href="#electricity">Electricity</a>
         <a href="#oil">Oil</a>
@@ -105,141 +116,159 @@
       </nav>
     </section>
 
-    <div class="callout">
-      <strong>Disclaimer:</strong> Informational research only. Energy projects often combine sanctions, export controls, insurance, and multi-jurisdiction bank risk — none of which this page clears.
-      Ranked research places <strong>power-system services</strong> ahead of oil/gas equity plays — see <a href="/sectors/contribution">contribution ranking</a>.
-      For deal-stage power concessions and pipeline MoUs (not FID), see <a href="/sectors/mega-projects#energy">mega-projects — Energy</a>.
-    </div>
+    <div class="wrap inner">
+    <section id="canada">
+      <div class="section-head">
+        <h2>Canadian rules first</h2>
+        <p class="plain"><strong>In plain terms:</strong> most energy work is no longer banned. People on the sanctions list and some goods still are.</p>
+      </div>
+      <ul>
+        <li>Canada repealed its broad bans in February 2026 but kept its sanctions list, called Schedule 1. Check every partner and owner. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, Syria sanctions</a>; <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener">Justice Laws, Syria Regulations and Schedule 1</a></li>
+        <li>Some oil companies were removed from the list to help recovery. That does not clear every energy company. <a href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada, names removed and added, Feb 2026</a></li>
+        <li>Some chemicals and controlled goods may still be restricted, depending on the goods and how they will be used. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-directives.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, sanctions guidance</a></li>
+        <li>US, EU or UK rules can still block a deal Canada allows (our analysis). Some US listings and export controls still apply after the US eased its rules on 8 December 2026. See <a href="/sanctions#us-overlay">what US rules still cover</a>.</li>
+      </ul>
+    </section>
 
-    <section id="projects" style="margin-top:24px">
-      <h2>Projects in this sector <span class="small">(4 of 10)</span></h2>
-      <p class="small">Stage-ranked excerpt from the mega hub — same methodology; not clearance. Full table and sources: <a href="/sectors/mega-projects#energy">mega-projects — Energy</a>.</p>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Projects in this sector (4 of 10)">
-        <table class="table">
-          <thead>
-            <tr><th>#</th><th>Project</th><th>Stage</th></tr>
-          </thead>
+    <section id="projects">
+      <div class="section-head">
+        <h2>Energy projects</h2>
+        <p class="plain"><strong>In plain terms:</strong> four projects met our evidence test. Only one is an approved grant; none is a finished power plant or pipeline.</p>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Energy projects by stage">
+        <table class="table numbered">
+          <thead><tr><th scope="col">#</th><th scope="col">Project</th><th scope="col">Stage</th></tr></thead>
           <tbody>
-            <tr><td>1</td><td>UCC-led ~5,000 MW power</td><td>Early works / site prep (all four sites); financing colour</td></tr>
-            <tr><td>2</td><td>WB Electricity Emergency Project US$146M IDA</td><td>Board-approved grant</td></tr>
-            <tr><td>3</td><td>Haditha–Baniyas pipeline</td><td>MoU / studies</td></tr>
-            <tr><td>4</td><td>Chevron–UCC offshore Block 1</td><td>MoU → site select</td></tr>
+            <tr><td>1</td><td>Power plants led by UCC of Qatar, about 5,000 megawatts</td><td>Early site work at all four sites; financing reported</td></tr>
+            <tr><td>2</td><td>World Bank Syria Electricity Emergency Project, US$146M</td><td>Grant approved</td></tr>
+            <tr><td>3</td><td>Haditha–Baniyas oil pipeline</td><td>Preliminary agreement and studies</td></tr>
+            <tr><td>4</td><td>Chevron and UCC offshore Block 1</td><td>Preliminary agreement; site chosen</td></tr>
           </tbody>
         </table>
       </div>
+      <p>See the <a class="tap" href="/sectors/mega-projects#energy">sources and confidence ratings</a>, and <a class="tap" href="/sectors/contribution">why we rank power ahead of oil and gas</a>.</p>
     </section>
 
-    <section id="canada" style="margin-top:24px">
-      <h2>Canada first</h2>
-      <ul class="small">
-        <li>Broad sectoral prohibitions were repealed in February 2026; targeted Schedule 1 listings remain. Screen every counterparty and beneficial owner. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC Syria sanctions</a>; <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener noreferrer">SOR/2011-114</a></li>
-        <li>Delistings announced in Feb 2026 were partly framed around recovery-critical, state-affiliated actors — including petroleum-related entities on the official list — that does <em>not</em> mean all energy counterparties are cleared. <a href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">GAC backgrounder</a></li>
-        <li>Certain chemical / controlled-goods restrictions may still apply depending on goods and end-use; verify against the regulations and GAC guidance, not this brief. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-directives.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC guidance</a></li>
-        <li>U.S., EU, or UK rules can still block a deal that is lawful under Canadian sectoral easing (operational analysis). U.S. overlay: remaining SDN designations and remaining EAR controls still apply even after the 8 December 2026 BIS easing — see <a href="/sanctions#us-overlay">Sanctions — U.S. overlay</a>.</li>
+    <section id="electricity">
+      <div class="section-head">
+        <h2>Electricity</h2>
+        <p class="plain"><strong>In plain terms:</strong> demand is far above supply. Repairs, solar and grid upgrades are more realistic in the near term than new giant plants.</p>
+      </div>
+      <ul>
+        <li><strong>Need:</strong> the World Bank estimates rebuilding at US$216B (range US$140–345B), including US$82B for infrastructure such as power. <a href="https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion" target="_blank" rel="noopener">World Bank, reconstruction cost estimate, 21 Oct 2025</a>. It approved US$146M to repair transmission lines and substations and provide technical help. <a href="https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development" target="_blank" rel="noopener">World Bank, electricity grant, 25 June 2025</a></li>
+        <li><strong>Canadian strength:</strong> Canada exported $20.2B of environmental and clean technology products in 2024. This shows capacity, not sales to Syria. <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260217/dq260217e-eng.htm" target="_blank" rel="noopener">Statistics Canada, clean technology exports, 17 Feb 2026</a></li>
+        <li><strong>What fits Canadian firms:</strong> engineering, construction support, grid equipment that passes export controls, and solar, wind and storage. Owning the national utility does not.</li>
+        <li><strong>Limits:</strong> power is lost in transmission, and a weak grid can hold back new plants. Foreign banking links and currency exchange often decide whether a project can close (our analysis).</li>
       </ul>
     </section>
 
-    <section id="electricity" style="margin-top:28px">
-      <h2>Electricity &amp; power-system services</h2>
-      <p class="small"><strong>Demand evidence (primary):</strong> World Bank reconstruction best estimate <strong>US$216B</strong> (range $140–345B), of which <strong>US$82B infrastructure</strong> including power —
-        <a href="https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion" target="_blank" rel="noopener noreferrer">World Bank, 21 October 2025</a>.
-        IDA <strong>US$146M</strong> Syria Electricity Emergency Project (transmission rehab, substations, technical assistance) —
-        <a href="https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development" target="_blank" rel="noopener noreferrer">World Bank, 25 June 2025</a>.
-      </p>
-      <p class="small"><strong>Canadian capability class (not Syria sales proof):</strong> Canada exported <strong>$20.2B</strong> environmental and clean technology products in <strong>2024</strong> —
-        <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260217/dq260217e-eng.htm" target="_blank" rel="noopener noreferrer">StatCan The Daily, 17 February 2026</a>.
-      </p>
-      <p class="small"><strong>Canadian contribution mode:</strong> engineering, EPC-adjacent services, grid equipment where export-controlled goods clear, renewables/storage integration — not “own the national utility.”</p>
-      <p class="small">Paraphrased secondary market colour (Investor Guide — electricity):</p>
-      <ul class="small">
-        <li>A large, persistent supply–demand gap shapes the sector; households, services, and industrial recovery all pull demand.</li>
-        <li>Secondary research often flags solar, rehabilitation, and grid modernization as nearer-term themes than greenfield mega-builds alone.</li>
-        <li>Transmission losses and limited evacuation capacity can bind projects even when generation interest is high.</li>
-        <li>Correspondent banking and FX friction frequently decide whether an “investable” concept becomes a closable transaction (analysis).</li>
+    <section id="oil">
+      <div class="section-head">
+        <h2>Oil</h2>
+        <p class="plain"><strong>In plain terms:</strong> repair and service work is more realistic for Canadians than buying oil fields.</p>
+      </div>
+      <ul>
+        <li>Canada repealed its oil-related bans. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, Syria sanctions</a>; <a href="https://gazette.gc.ca/rp-pr/p2/2026/2026-02-25/html/sor-dors23-eng.html" target="_blank" rel="noopener">Canada Gazette, February 2026 amendments</a></li>
+        <li>Security problems and damaged infrastructure still affect producing regions.</li>
+        <li>Pipelines and refineries can limit output even if wells restart.</li>
+        <li>Payments and compliance checks are recurring problems (our analysis).</li>
+      </ul>
+      <h3>The new Syrian Petroleum Company</h3>
+      <p>Syria’s state news agency (SANA) reported Decree No. 250 of 2026 on 31 December 2026. <a href="https://sana.sy/en/presidency/2372819/" target="_blank" rel="noopener">SANA, Decree 250 on the oil company, 31 Dec 2026</a></p>
+      <ul>
+        <li>The state pays the company’s initial capital of US$20 million in full. A valuation within one year of commercial registration will set the final amount.</li>
+        <li>The company takes over the rights and obligations of Syria’s public oil and refining corporations. Transferred employees keep their accrued rights.</li>
+        <li>Underground oil and gas reserves remain state property. The state owns all shares, and a public offering would need a separate law.</li>
+        <li>The company will oversee exploration, production and operations. It can sign production-sharing and service contracts and form joint ventures with Syrian and foreign companies. Investment contracts, and service contracts with foreign companies, need approval first.</li>
+        <li>It has financial and administrative autonomy under the Ministry of Energy. The energy minister chairs its board.</li>
+      </ul>
+      <p>This is Syrian company law. It is not a contract award, proof of finished repairs or clearance for a Canadian export. We have not separately confirmed the Official Gazette notice or the company’s registration.</p>
+    </section>
+
+    <section id="gas">
+      <div class="section-head">
+        <h2>Gas</h2>
+        <p class="plain"><strong>In plain terms:</strong> Syria produces less gas than it needs, and gas supply limits how much power it can generate.</p>
+      </div>
+      <ul>
+        <li>Syria depends on imports. Repairing fields, pipelines and processing plants is a common near-term goal.</li>
+        <li>Investor guides often list service contracts, joint ventures, public–private partnerships and equipment supply as ways in.</li>
+        <li>Banking, currency exchange and taking profits home affect financing as much as the gas itself (our analysis).</li>
       </ul>
     </section>
 
-    <section id="oil" style="margin-top:28px">
-      <h2>Oil (service-led rehab)</h2>
-      <p class="small">Ranked below power services in SyriaInsight contribution research: near-term Canadian-facing opportunity is more often <strong>service-led rehabilitation</strong> than speculative upstream equity. SEMA repealed oil-related sectoral bans among other measures —
-        <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC Syria</a>;
-        <a href="https://gazette.gc.ca/rp-pr/p2/2026/2026-02-25/html/sor-dors23-eng.html" target="_blank" rel="noopener noreferrer">SOR/2026-23</a>.
-      </p>
-      <p class="small">Paraphrased secondary market colour (Investor Guide — oil):</p>
-      <ul class="small">
-        <li>Recovery upside is discussed against a fragile operating environment; security and infrastructure damage remain material in producing regions.</li>
-        <li>Near-term entry is often framed as service-led rehabilitation rather than capital-heavy upstream bets.</li>
-        <li>Midstream and refining constraints can bottleneck value even if upstream activity restarts.</li>
-        <li>Payment structuring and compliance thresholds for international transactions are recurring execution risks (analysis).</li>
-      </ul>
-      <p class="small" style="margin-top:12px"><strong>Syrian corporate-law colour (verify separately):</strong> SANA reported on <time datetime="2026-12-31">31 December 2026</time> that a presidential decree set the Syrian Petroleum Company’s initial capital at <strong>US$20 million</strong>, paid in full by the state, and transferred to it the rights and obligations of Syria’s public oil and refining corporations. Employees transferred from those corporations keep accrued rights under Decree No. 250 of 2026. Underground oil and gas reserves remain state property. Final capital is to be set by a valuation within one year of commercial-register registration. The state owns all shares; a public offering would need a separate law. SANA said the company will oversee oil and gas exploration, production, and operations, and can sign production-sharing and service contracts and form joint ventures with Syrian and foreign companies. Investment contracts and service contracts with foreign companies require approval before implementation. The company has financial and administrative autonomy under Ministry of Energy strategic oversight; the energy minister chairs the board.
-        <a href="https://sana.sy/en/presidency/2372819/" target="_blank" rel="noopener noreferrer">SANA, 31 December 2026</a>
-      </p>
-      <p class="small">This is Syrian corporate-law colour. It is not Canadian export clearance, not a production-sharing award, and not proof that rehabilitation CapEx is complete. Official Gazette publication and commercial registration were not independently fetched on this review.</p>
+    <section id="sources">
+      <div class="section-head">
+        <h2>About the sources</h2>
+        <p class="plain"><strong>In plain terms:</strong> official and World Bank sources carry the facts. Market background comes from investor guides.</p>
+      </div>
+      <p>The market background here is paraphrased from <em>Doing Business in Syria</em>, three investor guides to electricity, oil and gas funded by the US State Department (April 2026, written by Creative Associates International and Karam Shaar Advisory Limited). It is not Canadian legal advice, and we do not host the PDF. See the <a href="https://sy.usembassy.gov/business/" target="_blank" rel="noopener">US Embassy in Syria, business page</a> and <a href="/references#secondary-us">how we use these guides</a>.</p>
+      <p>See <a class="tap" href="/references#syria-local">Syrian official sources</a>.</p>
     </section>
 
-    <section id="gas" style="margin-top:28px">
-      <h2>Gas (service-led rehab)</h2>
-      <p class="small">Paraphrased secondary market colour (Investor Guide — gas):</p>
-      <ul class="small">
-        <li>Supply gaps and import dependence feature strongly; rehabilitation of fields and midstream assets is a common near-term theme.</li>
-        <li>Gas-to-power linkages connect this page to the electricity snapshot above.</li>
-        <li>Service provision, joint ventures, PPP / BOO / BOT for infrastructure, and equipment/technology supply are frequently listed entry pathways in secondary guides.</li>
-        <li>Banking, FX convertibility, and repatriation challenges affect project bankability as much as subsurface potential (analysis).</li>
-      </ul>
+    <section id="next">
+      <h2>Next step</h2>
+      <p>Check your partners and goods against Canada’s rules before you price a project.</p>
+      <div class="hero-cta"><a class="btn btn-primary" href="/tools">Check your case</a><a class="btn" href="/support">Request support</a></div>
     </section>
-
-    <section id="sources" class="panel" style="margin-top:28px">
-      <h3>Source box</h3>
-      <p class="small"><strong>Primary / institutional (demand &amp; capability):</strong> World Bank reconstruction cost estimate (21 October 2025); World Bank SEEP electricity project (25 June 2025); Statistics Canada environmental and clean technology product exports (2024 data); SANA Decree 250 / Syrian Petroleum Company statement (31 December 2026; Syrian corporate-law colour). See <a href="/references#syria-local">References — Syrian local colour</a>.</p>
-      <p class="small"><strong>Secondary sources:</strong> U.S. Department of State–funded <em>Doing Business in Syria</em> Investor Guides — Electricity, Oil, and Gas sectors (April 2026; Creative Associates International / Karam Shaar Advisory Limited). Informational only — not Canadian legal advice. Embassy business page (when available): <a href="https://sy.usembassy.gov/business/" target="_blank" rel="noopener noreferrer">sy.usembassy.gov/business</a>. Reuse policy: <a href="/references#secondary-us">References — Secondary US</a>.</p>
-      <p class="small">Further reading (research corpus, not hosted here): Investors Handbook in the same guide series. Ranking context: <a href="/sectors/contribution">contribution ranking</a>.</p>
-    </section>
-
-    <section class="grid-2" style="margin-top:28px">
-      <article class="panel">
-        <h3>Next step</h3>
-        <p class="small">Map counterparties and goods against Canadian rules before scoping capex.</p>
-        <p class="small links"><a href="/tools">Open screening assistant</a> · <a href="/sanctions">Sanctions landscape</a></p>
-      </article>
-      <article class="panel">
-        <h3>Need triage?</h3>
-        <p class="small">Informational support request — not a legal clinic.</p>
-        <p class="small links"><a href="/support">Request support</a></p>
-      </article>
-    </section>
+    </div>
   </main>
 
-  <footer>
+  <!-- footer -->
+  <footer class="site-footer">
     <div class="wrap">
       <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">SyriaInsight</div>
+          <p>An independent research initiative on Canada–Syria sanctions and economic access. It is not currently a CRA-registered charity (CRA is the Canada Revenue Agency).</p>
+        </div>
         <div>
-          <div class="footer-brand">SyriaInsight.ca</div>
-          <p class="small">Public-interest research on Canada–Syria sanctions and economic access. SyriaInsight.ca is an independent research initiative and is not currently a CRA-registered charity.</p>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="/sectors">Sectors</a></li>
+            <li><a href="/sanctions">Sanctions</a></li>
+            <li><a href="/figures">Figures</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/glossary">Glossary</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Explore</strong>
-          <a href="/sectors">Economic sectors</a>
-          <a href="/sanctions">Sanctions landscape</a>
-          <a href="/faq">FAQ</a>
-          <a href="/tools">Screening assistant</a>
-          <a href="/support">Request support</a>
+        <div>
+          <h2>Get help</h2>
+          <ul>
+            <li><a href="/tools">Screening assistant</a></li>
+            <li><a href="/support">Request support</a></li>
+            <li><a href="mailto:hello@syriainsight.ca">Email us</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Trust</strong>
-          <a href="/about">Methodology</a>
-          <a href="/privacy">Privacy</a>
-          <a href="/references">References</a>
-          <a href="/changelog">Changelog</a>
+        <div>
+          <h2>How we work</h2>
+          <ul>
+            <li><a href="/about">Methodology</a></li>
+            <li><a href="/references">References</a></li>
+            <li><a href="/changelog">Changelog</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer-legal">
-        Informational guidance only — not legal advice; no lawyer–client relationship.
-        Content last reviewed: <time datetime="2027-01-01">1 January 2027</time>.
-        Prefer primary sources: Global Affairs Canada, Justice Laws, and Canada Gazette.
+        <p><strong>Not legal advice.</strong> SyriaInsight publishes research to support decisions. It does not clear transactions, confirm that a bank will process them, or create a lawyer–client relationship. Check official Government of Canada sources and speak to qualified counsel before you act.</p>
+        <p>Last reviewed <time datetime="2027-01-01">1 January 2027</time>.</p>
       </div>
     </div>
   </footer>
+
+  <dialog class="search" id="search" aria-label="Search the site">
+    <div class="search-bar">
+      <label for="searchInput">Search SyriaInsight
+        <input id="searchInput" type="text" inputmode="search" autocomplete="off" enterkeyhint="search"/>
+      </label>
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg></button>
+    </div>
+    <p class="search-status" id="searchStatus" role="status"></p>
+    <ul class="search-results" id="searchResults"></ul>
+  </dialog>
+  <!-- /footer -->
+  <script src="/js/search-index.js"></script>
   <script src="/js/site.js"></script>
 </body>
 </html>

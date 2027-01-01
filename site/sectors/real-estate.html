@@ -22,7 +22,7 @@
   <meta name="twitter:image" content="https://syriainsight.ca/images/share.png"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="darkreader-lock"/>
-  <meta name="theme-color" content="#f4f6f7"/>
+  <meta name="theme-color" content="#ffffff"/>
   <script>
     (function () {
       var d = document.documentElement, t;
@@ -32,15 +32,14 @@
       d.dataset.theme = t;
     })();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="preload" href="/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/css/styles.css"/>
   <script type="application/ld+json" id="articleData">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Real estate & construction services",
+  "headline": "Real estate and construction",
   "description": "Syrian construction and real estate for Canadian firms: reconstruction demand, current projects by stage, and the sanctions checks that apply.",
   "url": "https://syriainsight.ca/sectors/real-estate",
   "mainEntityOfPage": "https://syriainsight.ca/sectors/real-estate",
@@ -64,173 +63,205 @@
   </script>
 </head>
 <body>
-  <div class="disclaimer-bar"><div class="wrap"><strong>Not legal advice.</strong> Public research and decision-support only. Verify against official Government of Canada sources and consult qualified counsel for transactions.</div></div>
-  <header>
-    <div class="wrap top">
+  <!-- header -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
       <a class="brand" href="/">
-        <div class="logo" aria-hidden="true">SI</div>
-        <div>
-          <div class="brand-name">SyriaInsight</div>
-          <div class="meta">Canada–Syria Sanctions &amp; Economic Access</div>
-        </div>
+        <span class="brand-mark" aria-hidden="true">SI</span>
+        <span>
+          <span class="brand-name">SyriaInsight</span>
+          <span class="brand-sub">Canada–Syria sanctions and economic access</span>
+        </span>
       </a>
-      <nav id="siteNav" aria-label="Primary">
-        <a href="/">Home</a>
-        <a href="/sanctions">Sanctions</a>
-        <a href="/faq">FAQ</a>
-        <a href="/sectors" aria-current="page">Sectors</a>
-        <a href="/tools">Tools</a>
-        <a href="/figures">Figures</a>
-        <a href="/support">Support</a>
-        <a href="/about">About</a>
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <ul>
+          <li><a href="/sectors" aria-current="page">Sectors</a></li>
+          <li><a href="/sanctions">Sanctions</a></li>
+          <li><a href="/tools">Tools</a></li>
+          <li><a href="/figures">Figures</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+        <a class="btn" href="/support">Support</a>
       </nav>
-      <button type="button" class="toggle" id="themeBtn" aria-label="Switch theme"><span class="to-dark">Dark</span><span class="to-light">Light</span></button>
-      <button type="button" class="toggle menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <button type="button" class="icon-btn" id="searchBtn" aria-label="Search the site" title="Search the site"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-search"/></svg></button>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Switch theme">
+        <svg class="icon i-moon" aria-hidden="true"><use href="/images/icons.svg#i-moon"/></svg>
+        <svg class="icon i-sun" aria-hidden="true"><use href="/images/icons.svg#i-sun"/></svg>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <svg class="icon i-open" aria-hidden="true"><use href="/images/icons.svg#i-menu"/></svg>
+        <svg class="icon i-close" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg>
+      </button>
     </div>
   </header>
+  <!-- /header -->
 
-  <main class="wrap page-hero">
-    <section class="hero">
-      <p class="eyebrow"><a href="/sectors">Sectors</a> · Real estate &amp; construction</p>
-      <h1>Real estate &amp; construction services</h1>
-      <p class="lead">Housing and reconstruction services after Canadian sectoral easing — still dominated by land governance, listings, and execution risk. Not legal advice; not title or investment clearance.</p>
-      <p class="updated">Last reviewed: <time datetime="2027-01-01">1 January 2027</time> · Damascus Gate proposal</p>
+  <main id="main">
+    <section class="page-hero wrap">
+      <p class="crumb"><a class="tap" href="/sectors">All sector briefs</a></p>
+      <h1>Real estate and construction</h1>
+      <p class="plain"><strong>In plain terms:</strong> Syria needs homes, but land records, ownership disputes and approvals are the main risks. Service and construction work is more realistic for Canadians than buying land.</p>
+      <p class="updated">Last reviewed <time datetime="2027-01-01">1 January 2027</time>.</p>
+      <p class="limits">Research only. It is not legal advice, and it does not clear any transaction.</p>
+      <nav class="anchor-nav" aria-label="On this page">
+        <a href="#rules">Canadian rules</a>
+        <a href="#need">The need</a>
+        <a href="#projects">Projects</a>
+        <a href="#announcements">Announcements</a>
+        <a href="#market">The market</a>
+        <a href="#sources">Sources</a>
+      </nav>
     </section>
 
-    <div class="callout">
-      <strong>Disclaimer:</strong> Informational research only. Land documentation, ownership disputes, and multi-agency approvals are legal and political facts that this page cannot resolve.
-      Contribution research ranks <strong>construction &amp; reconstruction services</strong> highly as a Canadian-facing lane — <a href="/sectors/contribution">ranking</a>.
-      Marota / DFC deal-stage colour (HLP risk): <a href="/sectors/mega-projects#real-estate-projects">mega-projects — Real estate</a>.
-    </div>
+    <div class="wrap inner">
+    <section id="rules">
+      <div class="section-head">
+        <h2>Canadian rules first</h2>
+        <p class="plain"><strong>In plain terms:</strong> most property and construction activity is no longer banned. Check everyone in the deal.</p>
+      </div>
+      <ul>
+        <li>Look again at any activity the old bans stopped, using the current regulations. Canada’s sanctions list, called Schedule 1, still applies. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, Syria sanctions</a>; <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener">Justice Laws, Syria Regulations and Schedule 1</a></li>
+        <li>Check partners, developers and owners. Removing some names from the list in February 2026 did not clear everyone. <a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada announcement, Feb 2026</a></li>
+        <li>Paying for materials, fees or shares across borders is still a common problem (our analysis). <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-directives.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, sanctions guidance</a></li>
+      </ul>
+    </section>
 
-    <section id="projects" style="margin-top:24px">
-      <h2>Projects in this sector <span class="small">(5 of 10)</span></h2>
-      <p class="small">Licence / launch / proposal ≠ CapEx complete. Full table: <a href="/sectors/mega-projects#real-estate-projects">mega-projects — Real estate</a>.</p>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Projects in this sector (5 of 10)">
-        <table class="table">
-          <thead>
-            <tr><th>#</th><th>Project</th><th>Stage</th></tr>
-          </thead>
+    <section id="need">
+      <div class="section-head">
+        <h2>How much needs rebuilding</h2>
+        <p class="plain"><strong>In plain terms:</strong> the World Bank’s estimate is large, but it is a cost, not a list of projects.</p>
+      </div>
+      <ul>
+        <li>The World Bank estimates rebuilding at US$216B (range US$140–345B). That includes US$75B for homes, US$59B for other buildings and US$82B for infrastructure. <a href="https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion" target="_blank" rel="noopener">World Bank, reconstruction cost estimate, 21 Oct 2025</a></li>
+        <li>Gulf investors already lead on large projects, so Canadians are more likely to come in as subcontractors. <a href="https://www.reuters.com/world/middle-east/saudi-arabia-announces-64-billion-syria-investments-2025-07-24/" target="_blank" rel="noopener">Reuters, Saudi investments, 24 July 2025</a></li>
+        <li><strong>What fits Canadian firms:</strong> project management, specialty trades, building systems and materials. We advise against plans that depend on rising land values. See the <a href="/sectors/contribution">contribution ranking</a>.</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <div class="section-head">
+        <h2>Property projects</h2>
+        <p class="plain"><strong>In plain terms:</strong> five projects met our evidence test. A licence, launch or proposal does not mean the work is funded or built.</p>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Property projects by stage">
+        <table class="table numbered">
+          <thead><tr><th scope="col">#</th><th scope="col">Project</th><th scope="col">Stage</th></tr></thead>
           <tbody>
-            <tr><td>1</td><td>Marota City + Baramkeh/DFC</td><td>Construction</td></tr>
-            <tr><td>2</td><td>Beaumont Damascus</td><td>Development licence / execution steps</td></tr>
-            <tr><td>3</td><td>Al-Olabi Aleppo</td><td>New RE regime launch</td></tr>
-            <tr><td>4</td><td>Hama 11-project pack (Hama Park execution)</td><td>Launch pack; Hama Park execution claimed</td></tr>
-            <tr><td>5</td><td>Damascus Gate (~US$26bn; Jobar / Qaboun / eastern Bab Sharqi / part of Harasta)</td><td>Non-binding proposal; owner consultation</td></tr>
+            <tr><td>1</td><td>Marota City and the Damascus Financial Centre (Baramkeh)</td><td>Under construction</td></tr>
+            <tr><td>2</td><td>Beaumont Damascus</td><td>Development licence; first steps</td></tr>
+            <tr><td>3</td><td>Al-Olabi, Aleppo</td><td>Launched under new developer rules</td></tr>
+            <tr><td>4</td><td>Eleven projects in Hama, including Hama Park</td><td>Launched; work reported to have started at Hama Park</td></tr>
+            <tr><td>5</td><td>Damascus Gate, about US$26B (Jobar, Qaboun, eastern Bab Sharqi and part of Harasta)</td><td>Non-binding proposal; owners being consulted</td></tr>
           </tbody>
         </table>
       </div>
+      <p>Some of these sites carry housing, land and property-rights risks. See the <a href="/sectors/mega-projects#real-estate-projects">sources and confidence ratings</a>.</p>
     </section>
 
-    <section style="margin-top:24px">
-      <h2>Canada first</h2>
-      <ul class="small">
-        <li>Investment and related activity previously constrained by broad sectoral rules should be reassessed against the amended Syria Regulations — listings still bind. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC Syria sanctions</a>; <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener noreferrer">SOR/2011-114</a></li>
-        <li>Deal parties, developers, and beneficial owners must be screened; delistings announced in Feb 2026 do not clear every counterparty. <a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">GAC news release</a></li>
-        <li>Cross-border payments for materials, fees, or equity remain a practical choke point (analysis). See <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-directives.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC guidance</a> and <a href="/tools">Tools</a>.</li>
+    <section id="announcements">
+      <div class="section-head">
+        <h2>Recent announcements</h2>
+        <p class="plain"><strong>In plain terms:</strong> Syria is issuing licences and holding launches. Few of these projects are finished.</p>
+      </div>
+      <p>These come from the Syrian Investment Authority and Syria’s state news agency (SANA).</p>
+      <ul>
+        <li><strong>Beaumont Damascus:</strong> a development and real-estate licence lets the next steps begin (2 September 2026). <a href="https://invest.gov.sy/Home/GetNews/e5c4dc44-75f6-45bf-9e6e-ca670f0d4a58" target="_blank" rel="noopener">Syrian Investment Authority, Beaumont Damascus, 2 Sept 2026</a></li>
+        <li><strong>Al-Olabi, Aleppo:</strong> the first project under new real-estate developer rules. The authority also reports following about US$800M in Aleppo licences (28 September 2026). <a href="https://invest.gov.sy/Home/GetNews/515fd0e1-b8ad-4eae-9fc2-0173e1724da3" target="_blank" rel="noopener">Syrian Investment Authority, Al-Olabi Aleppo, 28 Sept 2026</a></li>
+        <li><strong>Other launches:</strong> repair of the Musalmiya cement plant (2 October 2026) and eleven investment projects in Hama (11 November 2026). <a href="https://invest.gov.sy/Home/News" target="_blank" rel="noopener">Syrian Investment Authority, news page</a></li>
+        <li><strong>Hama Park:</strong> the authority reports that work has started with Hama Governorate (29 November 2026). <a href="https://invest.gov.sy/Home/GetNews/6211fe21-60af-4261-a2ef-d24ce56e49b7" target="_blank" rel="noopener">Syrian Investment Authority, Hama Park, 29 Nov 2026</a></li>
+        <li><strong>Damascus Gate:</strong> Damascus Governorate proposes redeveloping Jobar, Qaboun, eastern Bab Sharqi and part of Harasta for about US$26B, with Qatar’s Assets Group, Egypt’s Hassan Allam Holding and Türkiye’s FTG Development. SANA reported that the offer is non-binding and owners have one month to object. The governor said it will not go ahead without the owners’ approval. If most object, the governorate said it would prepare zoning plans under existing law. A presidential meeting on 31 December 2026 reviewed residents’ needs. <a href="https://sana.sy/en/investment/2371438/" target="_blank" rel="noopener">SANA, Damascus Gate proposal, 25 Dec 2026</a>; <a href="https://sana.sy/en/syria/2372889/" target="_blank" rel="noopener">SANA, Damascus Gate review, 31 Dec 2026</a></li>
       </ul>
     </section>
 
-    <section style="margin-top:24px">
-      <h2>Reconstruction demand (primary)</h2>
-      <p class="small">World Bank reconstruction best estimate includes <strong>US$75B residential</strong> + <strong>US$59B non-residential</strong> + <strong>US$82B infrastructure</strong> within an overall <strong>US$216B</strong> best estimate (range $140–345B) —
-        <a href="https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion" target="_blank" rel="noopener noreferrer">World Bank, 21 October 2025</a>.
-        Use this as demand framing for <strong>construction and reconstruction services</strong> — not a Canadian project pipeline.
-      </p>
-      <p class="small"><strong>Competition context (secondary):</strong> Gulf capital packages already include large real-estate and infrastructure components; Canada is unlikely to lead mega-capital and may enter via subcontracted services —
-        <a href="https://www.reuters.com/world/middle-east/saudi-arabia-announces-64-billion-syria-investments-2025-07-24/" target="_blank" rel="noopener noreferrer">Reuters, 24 July 2025</a>.
-      </p>
-      <p class="small"><strong>Canadian contribution mode:</strong> project management, specialty trades, building systems, materials supply chains — avoid land-title speculation narratives.</p>
-    </section>
-
-    <section style="margin-top:24px">
-      <h2>SIA stage notes (licence / launch ≠ CapEx complete)</h2>
-      <p class="small">Syrian Investment Authority announcements show active licensing — treat as stage colour, not Canadian clearance and not Figures KPIs:</p>
-      <ul class="small">
-        <li><strong>Beaumont Damascus</strong> — development / real-estate investment licence enabling execution steps (<time datetime="2026-09-02">2 September 2026</time>).
-          <a href="https://invest.gov.sy/Home/GetNews/e5c4dc44-75f6-45bf-9e6e-ca670f0d4a58" target="_blank" rel="noopener noreferrer">SIA</a>
-        </li>
-        <li><strong>Al-Olabi Aleppo</strong> — first project under the new real-estate developer regime; SIA also reports following an ~US$800M Aleppo licence pack (<time datetime="2026-09-28">28 September 2026</time>).
-          <a href="https://invest.gov.sy/Home/GetNews/515fd0e1-b8ad-4eae-9fc2-0173e1724da3" target="_blank" rel="noopener noreferrer">SIA</a>
-        </li>
-        <li><strong>Industrial / governorate launches</strong> — Musalmiya cement rehab launch (<time datetime="2026-10-02">2 October 2026</time>); Hama 11-project investment launch pack (<time datetime="2026-11-11">11 November 2026</time>) — ceremony / contract launch, not CapEx-complete megas.
-          <a href="https://invest.gov.sy/Home/News" target="_blank" rel="noopener noreferrer">SIA news hub</a>
-        </li>
-        <li><strong>Hama Park</strong> — within the Hama launch pack, SIA reports executive works starting in cooperation with Hama Governorate (<time datetime="2026-11-29">29 November 2026</time>) — announcement → execution step, still not CapEx-complete.
-          <a href="https://invest.gov.sy/Home/GetNews/6211fe21-60af-4261-a2ef-d24ce56e49b7" target="_blank" rel="noopener noreferrer">SIA</a>
-        </li>
-        <li><strong>Damascus Gate</strong> — Damascus Governorate proposal (~US$26bn) for Jobar, Qaboun, eastern Bab Sharqi and part of Harasta, with Qatar’s Assets Group, Egypt’s Hassan Allam Holding and Türkiye’s FTG Development. SANA reported the offer is non-binding and owners have a one-month objection right. The Damascus governor said the project will not proceed without owner approval; if a majority object, the governorate said it would prepare zoning plans under existing legislation. A <time datetime="2026-12-31">31 December 2026</time> presidential meeting reviewed residents’ needs. This is consultation, not signed CapEx.
-          <a href="https://sana.sy/en/investment/2371438/" target="_blank" rel="noopener noreferrer">SANA, 25 Dec 2026</a>;
-          <a href="https://sana.sy/en/syria/2372889/" target="_blank" rel="noopener noreferrer">SANA, 31 Dec 2026</a>.
-        </li>
-      </ul>
-      <p class="small">Deal-stage ranking and opacity caveats: <a href="/sectors/mega-projects">mega-projects &amp; bids</a>.</p>
-    </section>
-
-    <section style="margin-top:24px">
-      <h2>Sector snapshot</h2>
-      <p class="small">Paraphrased market context for scoping only — original wording; not a reprint of the Investor Guide.</p>
-      <ul class="small">
-        <li>Underlying housing demand is often described as deep, while investability stays selective and execution-led.</li>
-        <li>Pricing can be fragmented: listing expectations may diverge from liquid, financeable demand.</li>
-        <li>Land ownership, documentation quality, and informal practices are first-order risks — not footnotes.</li>
-        <li>Near-term activity in secondary research often clusters around rehabilitation, contracting, and service-led entry rather than large land plays alone.</li>
-        <li>Entry models discussed include service provision, joint ventures with local partners, PPP/BOT/BOO for larger schemes, selective direct development, and materials supply chains.</li>
-        <li>Multi-agency approvals can stretch timelines; plan diligence around sequencing, not just headline need.</li>
+    <section id="market">
+      <div class="section-head">
+        <h2>What the market looks like</h2>
+        <p class="plain"><strong>In plain terms:</strong> demand for homes is deep, but only some projects can be financed and delivered.</p>
+      </div>
+      <ul>
+        <li>Asking prices can be far from what buyers can pay or finance.</li>
+        <li>Land ownership, poor records and informal practices are major risks.</li>
+        <li>Near-term activity is mostly repairs, contracting and services rather than large land purchases.</li>
+        <li>Common ways in are service contracts, joint ventures with local partners, public–private partnerships for larger projects, selective development and supplying materials.</li>
+        <li>Approvals from several agencies can take a long time, so plan the order of steps early.</li>
       </ul>
     </section>
 
-    <section class="panel" style="margin-top:24px">
-      <h3>Source box</h3>
-      <p class="small"><strong>Secondary source:</strong> U.S. Department of State–funded <em>Doing Business in Syria</em> Investor Guide — Real Estate Sector (April 2026; Creative Associates International / Karam Shaar Advisory Limited). Informational only — not Canadian legal advice. Embassy business page (when available): <a href="https://sy.usembassy.gov/business/" target="_blank" rel="noopener noreferrer">sy.usembassy.gov/business</a>. Reuse policy: <a href="/references#secondary-us">References — Secondary US</a>.</p>
-      <p class="small"><strong>Syrian institutional:</strong> SIA licence / launch notes above — <a href="/references#mega-projects">References — Mega-projects</a> (SIA items). Demand framing: <a href="/sectors/contribution">contribution ranking</a>.</p>
-      <p class="small">Further reading (research corpus, not hosted here): Investors Handbook in the same guide series.</p>
+    <section id="sources">
+      <div class="section-head">
+        <h2>About the sources</h2>
+        <p class="plain"><strong>In plain terms:</strong> Canadian and World Bank sources come first. Project news comes from Syrian authorities.</p>
+      </div>
+      <p>The market background here is paraphrased from <em>Doing Business in Syria</em>, an investor guide to real estate funded by the US State Department (April 2026, written by Creative Associates International and Karam Shaar Advisory Limited). It is not Canadian legal advice, and we do not host the PDF. See the <a href="https://sy.usembassy.gov/business/" target="_blank" rel="noopener">US Embassy in Syria, business page</a> and <a href="/references#secondary-us">how we use these guides</a>.</p>
+      <p>See <a class="tap" href="/references#mega-projects">all sources for these projects</a>.</p>
     </section>
 
-    <section class="grid-2" style="margin-top:28px">
-      <article class="panel">
-        <h3>Next step</h3>
-        <p class="small">Screen counterparties and document the ownership chain before any JV or rehab scope.</p>
-        <p class="small links"><a href="/tools">Open screening assistant</a></p>
-      </article>
-      <article class="panel">
-        <h3>Need triage?</h3>
-        <p class="small">Informational support request — not a legal clinic.</p>
-        <p class="small links"><a href="/support">Request support</a></p>
-      </article>
+    <section id="next">
+      <h2>Next step</h2>
+      <p>Check your partners and document who owns the land before you agree to a joint venture.</p>
+      <div class="hero-cta"><a class="btn btn-primary" href="/tools">Check your case</a><a class="btn" href="/support">Request support</a></div>
     </section>
+    </div>
   </main>
 
-  <footer>
+  <!-- footer -->
+  <footer class="site-footer">
     <div class="wrap">
       <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">SyriaInsight</div>
+          <p>An independent research initiative on Canada–Syria sanctions and economic access. It is not currently a CRA-registered charity (CRA is the Canada Revenue Agency).</p>
+        </div>
         <div>
-          <div class="footer-brand">SyriaInsight.ca</div>
-          <p class="small">Public-interest research on Canada–Syria sanctions and economic access. SyriaInsight.ca is an independent research initiative and is not currently a CRA-registered charity.</p>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="/sectors">Sectors</a></li>
+            <li><a href="/sanctions">Sanctions</a></li>
+            <li><a href="/figures">Figures</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/glossary">Glossary</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Explore</strong>
-          <a href="/sectors">Economic sectors</a>
-          <a href="/sanctions">Sanctions landscape</a>
-          <a href="/faq">FAQ</a>
-          <a href="/tools">Screening assistant</a>
-          <a href="/support">Request support</a>
+        <div>
+          <h2>Get help</h2>
+          <ul>
+            <li><a href="/tools">Screening assistant</a></li>
+            <li><a href="/support">Request support</a></li>
+            <li><a href="mailto:hello@syriainsight.ca">Email us</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Trust</strong>
-          <a href="/about">Methodology</a>
-          <a href="/privacy">Privacy</a>
-          <a href="/references">References</a>
-          <a href="/changelog">Changelog</a>
+        <div>
+          <h2>How we work</h2>
+          <ul>
+            <li><a href="/about">Methodology</a></li>
+            <li><a href="/references">References</a></li>
+            <li><a href="/changelog">Changelog</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer-legal">
-        Informational guidance only — not legal advice; no lawyer–client relationship.
-        Content last reviewed: <time datetime="2027-01-01">1 January 2027</time>.
-        Prefer primary sources: Global Affairs Canada, Justice Laws, and Canada Gazette.
+        <p><strong>Not legal advice.</strong> SyriaInsight publishes research to support decisions. It does not clear transactions, confirm that a bank will process them, or create a lawyer–client relationship. Check official Government of Canada sources and speak to qualified counsel before you act.</p>
+        <p>Last reviewed <time datetime="2027-01-01">1 January 2027</time>.</p>
       </div>
     </div>
   </footer>
+
+  <dialog class="search" id="search" aria-label="Search the site">
+    <div class="search-bar">
+      <label for="searchInput">Search SyriaInsight
+        <input id="searchInput" type="text" inputmode="search" autocomplete="off" enterkeyhint="search"/>
+      </label>
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg></button>
+    </div>
+    <p class="search-status" id="searchStatus" role="status"></p>
+    <ul class="search-results" id="searchResults"></ul>
+  </dialog>
+  <!-- /footer -->
+  <script src="/js/search-index.js"></script>
   <script src="/js/site.js"></script>
 </body>
 </html>

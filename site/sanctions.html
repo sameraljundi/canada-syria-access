@@ -22,7 +22,7 @@
   <meta name="twitter:image" content="https://syriainsight.ca/images/share.png"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="darkreader-lock"/>
-  <meta name="theme-color" content="#f4f6f7"/>
+  <meta name="theme-color" content="#ffffff"/>
   <script>
     (function () {
       var d = document.documentElement, t;
@@ -32,85 +32,95 @@
       d.dataset.theme = t;
     })();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="preload" href="/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/css/styles.css"/>
 </head>
 <body>
-  <div class="disclaimer-bar"><div class="wrap"><strong>Not legal advice.</strong> Public research and decision-support only. Verify against official Government of Canada sources and consult qualified counsel for transactions.</div></div>
-  <header>
-    <div class="wrap top">
+  <!-- header -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
       <a class="brand" href="/">
-        <div class="logo" aria-hidden="true">SI</div>
-        <div>
-          <div class="brand-name">SyriaInsight</div>
-          <div class="meta">Canada–Syria Sanctions &amp; Economic Access</div>
-        </div>
+        <span class="brand-mark" aria-hidden="true">SI</span>
+        <span>
+          <span class="brand-name">SyriaInsight</span>
+          <span class="brand-sub">Canada–Syria sanctions and economic access</span>
+        </span>
       </a>
-      <nav id="siteNav" aria-label="Primary">
-        <a href="/">Home</a>
-        <a href="/sanctions" aria-current="page">Sanctions</a>
-        <a href="/faq">FAQ</a>
-        <a href="/sectors">Sectors</a>
-        <a href="/tools">Tools</a>
-        <a href="/figures">Figures</a>
-        <a href="/support">Support</a>
-        <a href="/about">About</a>
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <ul>
+          <li><a href="/sectors">Sectors</a></li>
+          <li><a href="/sanctions" aria-current="page">Sanctions</a></li>
+          <li><a href="/tools">Tools</a></li>
+          <li><a href="/figures">Figures</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+        <a class="btn" href="/support">Support</a>
       </nav>
-      <button type="button" class="toggle" id="themeBtn" aria-label="Switch theme"><span class="to-dark">Dark</span><span class="to-light">Light</span></button>
-      <button type="button" class="toggle menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <button type="button" class="icon-btn" id="searchBtn" aria-label="Search the site" title="Search the site"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-search"/></svg></button>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Switch theme">
+        <svg class="icon i-moon" aria-hidden="true"><use href="/images/icons.svg#i-moon"/></svg>
+        <svg class="icon i-sun" aria-hidden="true"><use href="/images/icons.svg#i-sun"/></svg>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <svg class="icon i-open" aria-hidden="true"><use href="/images/icons.svg#i-menu"/></svg>
+        <svg class="icon i-close" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg>
+      </button>
     </div>
   </header>
+  <!-- /header -->
 
-  <main class="wrap page-hero">
-    <section class="hero">
-      <p class="eyebrow">Sanctions &amp; legal landscape</p>
-      <h1>What Canada changed — and what still matters</h1>
-      <p class="lead">Canada repealed broad sectoral prohibitions in February 2026 while retaining targeted sanctions against listed persons and entities. This page is the legal baseline for the rest of the site.</p>
-      <p class="updated">Last reviewed: <time datetime="2026-12-31">31 December 2026</time> · Figures as announced Feb 2026 · Enabling Act renamed 16 Dec 2026 · U.S. overlay refresh</p>
+  <main id="main">
+    <section class="page-hero wrap">
+      <h1>Canada’s Syria sanctions: what changed and what remains</h1>
+      <p class="plain"><strong>In plain terms:</strong> in February 2026 Canada ended most of its bans on trade, investment and financial services with Syria. Dealing with the people and organizations on its sanctions list, called Schedule 1, is still banned.</p>
+      <p class="updated">Last reviewed <time datetime="2026-12-31">31 December 2026</time>.</p>
+      <p class="limits">Research only. It is not legal advice, and it does not clear any transaction.</p>
       <nav class="anchor-nav" aria-label="On this page">
         <a href="#overview">Overview</a>
         <a href="#timeline">Timeline</a>
-        <a href="#us-overlay">U.S. overlay</a>
-        <a href="#eased">Eased vs restricted</a>
-        <a href="#sources">Official sources</a>
+        <a href="#us-overlay">US rules</a>
+        <a href="#eased">Eased and kept</a>
+        <a href="#sources">Sources</a>
       </nav>
     </section>
 
-    <div class="callout risk">
-      <strong>Cross-jurisdiction &amp; banking notice:</strong> SyriaInsight summarizes Canadian sanctions rules under the <em>Global Sanctions and Special Economic Measures Act (Sergei Magnitsky Law No. 2)</em> — formerly the <em>Special Economic Measures Act</em> (SEMA) — and related Canadian sources. Foreign regimes (including US OFAC, EU, and UK measures) and bank institutional policies operate independently and may block activity that is lawful under Canadian rules.
-      See <a href="/sectors/aml-cft-kyc">AML / CFT / KYC</a> and
-      <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/essential-informations-essentielles.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC — Essential information</a>.
+    <div class="wrap inner">
+    <div class="callout">
+      <strong>Cross-jurisdiction and banking notice:</strong> this site explains Canadian sanctions rules. They come from the <em>Global Sanctions and Special Economic Measures Act (Sergei Magnitsky Law No. 2)</em> — formerly the <em>Special Economic Measures Act</em> (SEMA) — and related Canadian laws. The United States, through its Office of Foreign Assets Control (OFAC), the European Union, the United Kingdom and every bank set their own rules. Any of them may block something Canada allows. See the <a href="/sectors/aml-cft-kyc">due-diligence brief</a> and
+      <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/essential-informations-essentielles.aspx?lang=eng" target="_blank" rel="noopener noreferrer">Global Affairs Canada, essential information on sanctions</a>.
     </div>
 
     <section id="overview">
       <div class="section-head">
         <h2>Overview</h2>
-        <p>The practical challenge is no longer only “is Syria completely sanctioned?” — it is whether a specific activity is lawful under Canadian law, processable by banks, and defensible under residual listings and AML/CTF controls.</p>
+        <p class="plain"><strong>In plain terms:</strong> most activity is legal again in Canada. You still have to check the names, the goods, other countries’ rules and your bank.</p>
       </div>
       <div class="callout">
-        <strong>Important:</strong> Legal permission under Canadian sectoral easing does <em>not</em> guarantee that a bank, insurer, or donor will process the activity. Operational over-compliance remains common.
+        <strong>Legal does not mean it will go through.</strong> A bank, insurer or donor can still refuse something Canada allows. Many stay more cautious than the law requires. The <a href="/glossary">glossary</a> explains the terms used here.
       </div>
       <div class="grid-2">
         <div class="panel">
-          <h3>What moved</h3>
-          <ul class="small">
-            <li>Broad prohibitions on many imports, exports, investment, and financial services were repealed (with limited exceptions such as certain chemicals). <a class="source-link" href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC Syria page</a></li>
-            <li>Activities previously covered only by the temporary General Permit (Syria) were made lawful under the amended regulations; the permit expired on 23 February 2026. <a class="source-link" href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC Syria page</a></li>
-            <li>Canada removed <strong>24 entities</strong> and <strong>one individual</strong> from the Syria Regulations to reduce barriers to economic activity with state-affiliated actors in recovery-critical sectors. <a class="source-link" href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">GAC news release</a>; <a class="source-link" href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">Backgrounder</a></li>
-            <li>On <strong>16 December 2026</strong>, Bill C-219 (S.C. 2026, c. 28) received Royal Assent. The enabling statute’s short title is now the <em>Global Sanctions and Special Economic Measures Act (Sergei Magnitsky Law No. 2)</em>. This site still uses <strong>SEMA</strong> as the familiar shorthand. The Syria Regulations keep the SOR/2011-114 title. <a class="source-link" href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC Syria page</a>; <a class="source-link" href="https://www.parl.ca/documentviewer/en/45-1/bill/C-219/royal-assent" target="_blank" rel="noopener noreferrer">C-219 Royal Assent</a></li>
+          <h3>What changed</h3>
+          <ul>
+            <li>Canada repealed its broad bans on many imports, exports, investments and financial services. Certain chemicals are still restricted. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">Global Affairs Canada, Syria sanctions</a></li>
+            <li>Activities previously covered only by the temporary General Permit (Syria) were made lawful under the amended regulations; the permit expired on 23 February 2026. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">Global Affairs Canada, Syria sanctions</a></li>
+            <li>Canada removed <strong>24 entities</strong> and <strong>one individual</strong> from the Syria Regulations to make it easier to deal with state-linked bodies in sectors that matter for recovery. <a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">Global Affairs Canada announcement, Feb 2026</a>; <a href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">Global Affairs Canada, names removed and added, Feb 2026</a></li>
+            <li>On <strong>16 December 2026</strong>, Bill C-219 (S.C. 2026, c. 28) received Royal Assent. The law behind the regulations is now called the <em>Global Sanctions and Special Economic Measures Act (Sergei Magnitsky Law No. 2)</em>. This site keeps the familiar short form, SEMA. The Syria Regulations keep their number, SOR/2011-114. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">Global Affairs Canada, Syria sanctions</a>; <a href="https://www.parl.ca/documentviewer/en/45-1/bill/C-219/royal-assent" target="_blank" rel="noopener noreferrer">Parliament of Canada, Bill C-219</a></li>
           </ul>
         </div>
         <div class="panel">
           <h3>What remains</h3>
-          <ul class="small">
-            <li>Targeted prohibitions continue to apply to listed individuals and entities under Schedule 1. <a class="source-link" href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener noreferrer">Justice Laws — SOR/2011-114</a></li>
-            <li>Listing criteria were updated to address gross and systematic human rights violations and conduct undermining Syria’s peace, security, or stability; six individuals were listed under the new criteria. <a class="source-link" href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">GAC news release</a></li>
-            <li>C-219 also widened the enabling Act’s listing grounds (including transnational repression) and raised certain penalties. That is a statute-level change. It does <strong>not</strong> by itself add names to Syria Schedule 1. Justice Laws consolidation of SOR/2011-114 remains current to <time datetime="2026-12-07">7 December 2026</time> and last amended <time datetime="2026-02-13">13 February 2026</time>. <a class="source-link" href="https://www.parl.ca/documentviewer/en/45-1/bill/C-219/royal-assent" target="_blank" rel="noopener noreferrer">C-219 Royal Assent</a>; <a class="source-link" href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener noreferrer">Justice Laws — SOR/2011-114</a></li>
-            <li>As announced in February 2026: <strong>32 entities</strong> and <strong>230 individuals</strong> remained sanctioned under Schedule 1. Re-check the live list before acting. <a class="source-link" href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">GAC news release</a></li>
-            <li>Cross-jurisdiction exposure (United States, European Union, United Kingdom) can still block a transaction that is lawful under Canadian sectoral rules. This point is operational analysis, not a quotation of Canadian statute.</li>
-            <li>U.S. overlay is independent of Canadian Schedule 1. Comprehensive U.S. Syria sanctions were largely unwound after Executive Order 14312 (30 June 2025) and Congress repealed the Caesar Act on 18 December 2025, but remaining U.S. person/entity designations and some export controls still bind U.S. touchpoints. See <a href="#us-overlay">U.S. overlay</a>.</li>
+          <ul>
+            <li>Dealing with anyone on Schedule 1 is still prohibited unless an exception or permit applies. <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener noreferrer">Justice Laws, Syria Regulations and Schedule 1</a></li>
+            <li>Canada added new grounds for listing: gross and systematic human rights violations, and conduct undermining Syria’s peace, security, or stability; six individuals were listed on those grounds. <a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">Global Affairs Canada announcement, Feb 2026</a></li>
+            <li>Bill C-219 also widened the grounds for listing in the Act (including transnational repression) and raised certain penalties. It did not add names to Schedule 1. The Syria Regulations on the Justice Laws site were current to 7 December 2026 and last amended on 13 February 2026. <a href="https://www.parl.ca/documentviewer/en/45-1/bill/C-219/royal-assent" target="_blank" rel="noopener noreferrer">Parliament of Canada, Bill C-219</a>; <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener noreferrer">Justice Laws, Syria Regulations and Schedule 1</a></li>
+            <li>As announced in February 2026: <strong>32 entities</strong> and <strong>230 individuals</strong> remained sanctioned under Schedule 1. Check the current list before you act. <a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">Global Affairs Canada announcement, Feb 2026</a></li>
+            <li>US, EU and UK rules can still block a deal that Canada allows. This is our analysis, not a quotation of Canadian law.</li>
+            <li>US law is separate from Canada’s Schedule 1. The main US sanctions program ended after Executive Order 14312 (30 June 2025) and Congress repealed the Caesar Act on 18 December 2025, but some US listings and export controls still apply to deals with a US link. See <a href="#us-overlay">what US rules still cover</a>.</li>
           </ul>
         </div>
       </div>
@@ -118,151 +128,174 @@
 
     <section id="timeline">
       <div class="section-head">
-        <h2>Timeline</h2>
-        <p>Key Canadian milestones, plus labelled U.S. overlay dates. Always confirm effective dates on Justice Laws, Canada Gazette, and (for U.S. law) Federal Register / State Department notices. U.S. overlay dates do not change Canadian Schedule 1.</p>
+        <h2>Timeline of sanctions changes</h2>
+        <p class="plain"><strong>In plain terms:</strong> what Canada and the United States changed since 2025, in date order. US changes do not affect Canada’s list.</p>
       </div>
       <div class="timeline">
-        <div class="timeline-item"><span class="dot"></span><div><strong>Feb–Mar 2025:</strong> General Permit (Syria) issued for specified humanitarian, stabilization, and democratization-related activities (initially six months).<br/><a class="source-link" href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">GAC Syria sanctions page</a></div></div>
-        <div class="timeline-item"><span class="dot"></span><div><strong>30 Jun 2025 (US overlay):</strong> President Trump issued Executive Order 14312, which revoked six Assad-era Syria sanctions executive orders and terminated the related national emergency. The Syrian Sanctions Regulations were later removed from the U.S. Code of Federal Regulations (26 August 2025). This is <strong>U.S. law / foreign overlay</strong>. Remaining U.S. designations under other authorities, including E.O. 13894 as amended, still require screening where U.S. touchpoints exist.<br/><a class="source-link" href="https://www.federalregister.gov/documents/2025/07/03/2025-12506/providing-for-the-revocation-of-syria-sanctions" target="_blank" rel="noopener">Federal Register — E.O. 14312</a>; <a class="source-link" href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener">U.S. State — Syria sanctions</a></div></div>
-        <div class="timeline-item"><span class="dot"></span><div><strong>Aug 2025:</strong> General Permit validity extended to 23 February 2026.<br/><a class="source-link" href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Backgrounder</a></div></div>
-        <div class="timeline-item"><span class="dot"></span><div><strong>5 Dec 2025:</strong> Canada removed Syria from the List of Foreign State Supporters of Terrorism under the <em>State Immunity Act</em> and removed Hay’at Tahrir al-Sham (HTS) from the List of Terrorist Entities under the Criminal Code. Official materials state these steps were in line with decisions by allies including the United Kingdom and the United States. This is <strong>not</strong> a substitute for Schedule 1 screening under the Syria Regulations.<br/><a class="source-link" href="https://www.canada.ca/en/global-affairs/news/2025/12/canada-announces-measures-related-to-syria.html" target="_blank" rel="noopener">Canada.ca — 5 Dec 2025</a>; <a class="source-link" href="https://gazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors251-eng.html" target="_blank" rel="noopener">Canada Gazette — SOR/2025-251</a></div></div>
-        <div class="timeline-item"><span class="dot"></span><div><strong>18 Dec 2025 (US overlay):</strong> Congress repealed the Caesar Syria Civilian Protection Act of 2019 in the FY2026 National Defense Authorization Act (P.L. 119-60, §8369). The repeal removes mandatory Caesar Act secondary-sanctions exposure for certain foreign-person dealings with the Government of Syria and specified sectors. It requires 180-day presidential reports for four years; if two consecutive reports cannot certify the statutory conditions, the President <em>may consider</em> targeted sanctions under existing authorities. There is no automatic snapback. This is U.S. statute, not Canadian clearance.<br/><a class="source-link" href="https://www.congress.gov/bill/119th-congress/senate-bill/1071/text/pl" target="_blank" rel="noopener">Congress.gov — P.L. 119-60</a>; <a class="source-link" href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener">U.S. State — Syria sanctions</a></div></div>
-        <div class="timeline-item"><span class="dot"></span><div><strong>13–18 Feb 2026:</strong> Amendments to the Special Economic Measures (Syria) Regulations — sectoral easing, delistings, new listing criteria, and new designations.<br/><a class="source-link" href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Ministerial announcement</a></div></div>
-        <div class="timeline-item"><span class="dot"></span><div><strong>23 Feb 2026:</strong> General Permit (Syria) expires; covered activities already made lawful under the amended regulations.<br/><a class="source-link" href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">GAC Syria sanctions page</a></div></div>
-        <div class="timeline-item"><span class="dot"></span><div><strong>24 Aug 2026 (US overlay):</strong> The United States rescinded Syria’s designation as a State Sponsor of Terrorism, effective 24 August 2026. This is <strong>U.S. law / foreign overlay</strong> — not a change to Canadian Schedule 1 counts, PCMLTFA duties, or FATF grey-list status. It may reduce some correspondent / USD-clearing friction for corridors that treated SST as a hard stop (<em>operational analysis</em>). Remaining U.S. person/entity designations and Canadian listings still require screening.<br/><a class="source-link" href="https://www.federalregister.gov/documents/2026/08/31/2026-17653/rescission-of-the-state-sponsor-of-terrorism-determination-regarding-syria" target="_blank" rel="noopener">Federal Register — SST rescission</a>; <a class="source-link" href="https://www.state.gov/releases/office-of-the-spokesperson/2026/07/initiating-rescission-process-of-syrias-designation-as-a-state-sponsor-of-terrorism" target="_blank" rel="noopener">U.S. State — Jul 2026 process notice</a></div></div>
-        <div class="timeline-item"><span class="dot"></span><div><strong>8 Dec 2026 (US overlay):</strong> Commerce’s Bureau of Industry and Security final rule, effective 8 December 2026 and published 10 December 2026, removed Syria from EAR Country Groups E:1 and D:5 and added Syria to Country Group B. EAR99 items generally no longer require a U.S. licence for export or reexport to Syria unless another control applies (restricted end user or end use). Remaining Commerce Control List, chemical/biological, missile-technology, and Part 744 controls still apply. Syria is not eligible for licence exceptions LVS, GBS, or TSR. This is U.S. export-control law, not Canadian clearance.<br/><a class="source-link" href="https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations" target="_blank" rel="noopener">Federal Register — BIS Syria country-group rule</a>; <a class="source-link" href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener">U.S. State — Syria sanctions</a></div></div>
-        <div class="timeline-item"><span class="dot"></span><div><strong>16 Dec 2026:</strong> Bill C-219 received Royal Assent (S.C. 2026, c. 28). SEMA’s short title became the <em>Global Sanctions and Special Economic Measures Act (Sergei Magnitsky Law No. 2)</em>. Listing grounds, tabling, forfeiture timing, and summary penalties were amended at the enabling-statute level. GAC states it is updating sanctions webpages. The February 2026 Syria Regulations package and as-announced Schedule 1 counts are unchanged on this review. Justice Laws consolidation of the Act and Syria Regulations was still current to 7 December 2026 at review.<br/><a class="source-link" href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/index.aspx?lang=eng" target="_blank" rel="noopener">GAC Canadian sanctions hub</a>; <a class="source-link" href="https://www.parl.ca/documentviewer/en/45-1/bill/C-219/royal-assent" target="_blank" rel="noopener">C-219 Royal Assent</a>; <a class="source-link" href="https://www.parl.ca/LEGISINFO/en/bill/45-1/c-219?view=details" target="_blank" rel="noopener">LEGISinfo C-219</a></div></div>
+        <div class="timeline-item"><span class="dot"></span><div><strong>Feb–Mar 2025:</strong> General Permit (Syria) issued for specified humanitarian, stabilization, and democratization-related activities (initially six months).<br/><a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, Syria sanctions</a></div></div>
+        <div class="timeline-item"><span class="dot"></span><div><strong>30 Jun 2025 (US law):</strong> President Trump issued Executive Order 14312, which revoked six Assad-era Syria sanctions executive orders and terminated the related national emergency. The Syrian Sanctions Regulations were later removed from the US Code of Federal Regulations (26 August 2025). This is US law. Names listed under other US orders, including Executive Order 13894 as amended, still need checking where a deal has a US link.<br/><a href="https://www.federalregister.gov/documents/2025/07/03/2025-12506/providing-for-the-revocation-of-syria-sanctions" target="_blank" rel="noopener">US Executive Order 14312, June 2025</a>; <a href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener">US State Department, Syria sanctions</a></div></div>
+        <div class="timeline-item"><span class="dot"></span><div><strong>Aug 2025:</strong> General Permit validity extended to 23 February 2026.<br/><a href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada, names removed and added, Feb 2026</a></div></div>
+        <div class="timeline-item"><span class="dot"></span><div><strong>5 Dec 2025:</strong> Canada removed Syria from the List of Foreign State Supporters of Terrorism under the <em>State Immunity Act</em> and removed Hay’at Tahrir al-Sham (HTS) from the List of Terrorist Entities under the Criminal Code. The government said these steps were in line with decisions by allies including the United Kingdom and the United States. You still need to check Schedule 1 of the Syria Regulations.<br/><a href="https://www.canada.ca/en/global-affairs/news/2025/12/canada-announces-measures-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada announcement, 5 Dec 2025</a>; <a href="https://gazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors251-eng.html" target="_blank" rel="noopener">Canada Gazette, state supporters of terrorism order, Dec 2025</a></div></div>
+        <div class="timeline-item"><span class="dot"></span><div><strong>18 Dec 2025 (US law):</strong> Congress repealed the Caesar Syria Civilian Protection Act of 2019 in the FY2026 National Defense Authorization Act (P.L. 119-60, §8369). The repeal removes the threat of mandatory US sanctions on certain dealings by non-US persons with the Government of Syria and specified sectors. It requires 180-day presidential reports for four years; if two consecutive reports cannot certify the statutory conditions, the President <em>may consider</em> targeted sanctions under existing authorities. The sanctions do not come back automatically. This is US law and does not change Canadian law.<br/><a href="https://www.congress.gov/bill/119th-congress/senate-bill/1071/text/pl" target="_blank" rel="noopener">US Congress, Public Law 119-60</a>; <a href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener">US State Department, Syria sanctions</a></div></div>
+        <div class="timeline-item"><span class="dot"></span><div><strong>13–18 Feb 2026:</strong> Amendments to the Special Economic Measures (Syria) Regulations: Canada eased its bans, removed names, added new grounds for listing, and listed new names.<br/><a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada announcement, Feb 2026</a></div></div>
+        <div class="timeline-item"><span class="dot"></span><div><strong>23 Feb 2026:</strong> General Permit (Syria) expires; covered activities already made lawful under the amended regulations.<br/><a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, Syria sanctions</a></div></div>
+        <div class="timeline-item"><span class="dot"></span><div><strong>24 Aug 2026 (US law):</strong> The United States rescinded Syria’s designation as a State Sponsor of Terrorism, effective 24 August 2026. This is US law. It does not change Canada’s Schedule 1, Canadian anti-money-laundering duties, or Syria’s place on the international money-laundering “grey list”. It may make US-dollar payments easier at banks that treated the designation as a hard stop (our analysis). Names still listed by the US or Canada need checking.<br/><a href="https://www.federalregister.gov/documents/2026/08/31/2026-17653/rescission-of-the-state-sponsor-of-terrorism-determination-regarding-syria" target="_blank" rel="noopener">US notice ending the terrorism-sponsor designation, Aug 2026</a>; <a href="https://www.state.gov/releases/office-of-the-spokesperson/2026/07/initiating-rescission-process-of-syrias-designation-as-a-state-sponsor-of-terrorism" target="_blank" rel="noopener">US State Department notice, 8 July 2026</a></div></div>
+        <div class="timeline-item"><span class="dot"></span><div><strong>8 Dec 2026 (US law):</strong> a final rule from the US Commerce Department’s Bureau of Industry and Security, effective 8 December 2026 and published 10 December 2026, moved Syria to a less restricted country group (from E:1 and D:5 to B) in the US Export Administration Regulations (EAR). Goods outside the US Commerce Control List, known as EAR99 items, generally no longer need a US licence for Syria unless another control applies, such as a restricted end user or end use. Controls on listed goods, chemical, biological and missile technology, and restricted users and uses (Part 744) still apply. Syria is not eligible for licence exceptions LVS, GBS or TSR. This is US export law and does not change Canadian law.<br/><a href="https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations" target="_blank" rel="noopener">US Commerce Department rule on Syria exports, Dec 2026</a>; <a href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener">US State Department, Syria sanctions</a></div></div>
+        <div class="timeline-item"><span class="dot"></span><div><strong>16 Dec 2026:</strong> Bill C-219 received Royal Assent (S.C. 2026, c. 28). SEMA became the <em>Global Sanctions and Special Economic Measures Act (Sergei Magnitsky Law No. 2)</em>. It changed the grounds for listing, reporting to Parliament, forfeiture timing and some penalties. The February 2026 Syria changes and the announced Schedule 1 counts stayed the same. When we checked, the Justice Laws versions of the Act and the regulations were current to 7 December 2026.<br/><a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/index.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, Canadian sanctions home page</a>; <a href="https://www.parl.ca/documentviewer/en/45-1/bill/C-219/royal-assent" target="_blank" rel="noopener">Parliament of Canada, Bill C-219</a>; <a href="https://www.parl.ca/LEGISINFO/en/bill/45-1/c-219?view=details" target="_blank" rel="noopener">Parliament of Canada, Bill C-219 progress</a></div></div>
       </div>
     </section>
 
     <section id="us-overlay">
       <div class="section-head">
-        <h2>U.S. overlay (foreign law)</h2>
-        <p>What the United States changed, and what still binds U.S. touchpoints. This is not Canadian Schedule 1 clearance.</p>
-      </div>
-      <div class="callout risk">
-        <strong>U.S. law is not Canadian law.</strong> Compliance with U.S. easing does not ensure Canadian compliance, and Canadian sectoral easing does not neutralize remaining U.S. designations, export controls, or bank policy.
-        <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/essential-informations-essentielles.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC — Essential information</a>.
+        <h2>What US rules still cover</h2>
+        <p class="plain"><strong>In plain terms:</strong> the United States has ended most of its Syria sanctions, but some names and exports are still restricted. Meeting US rules does not mean you meet Canadian ones, and the reverse is also true.</p>
       </div>
       <div class="grid-2">
         <div class="panel">
-          <h3>What the United States moved</h3>
-          <ul class="small">
-            <li><strong>30 June 2025:</strong> E.O. 14312 revoked the comprehensive Assad-era Syria sanctions programme. State reports the Syrian Sanctions Regulations (31 CFR part 542) were removed from the CFR on 26 August 2025. <a class="source-link" href="https://www.whitehouse.gov/presidential-actions/2025/06/providing-for-the-revocation-of-syria-sanctions/" target="_blank" rel="noopener noreferrer">White House — E.O. 14312</a>; <a class="source-link" href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener noreferrer">U.S. State — Syria sanctions</a></li>
-            <li><strong>18 December 2025:</strong> Congress repealed the Caesar Act in P.L. 119-60. Reporting continues; there is no automatic snapback. <a class="source-link" href="https://www.congress.gov/bill/119th-congress/senate-bill/1071/text/pl" target="_blank" rel="noopener noreferrer">Congress.gov — P.L. 119-60</a></li>
-            <li><strong>24 August 2026:</strong> The United States rescinded Syria’s State Sponsor of Terrorism designation. <a class="source-link" href="https://www.federalregister.gov/documents/2026/08/31/2026-17653/rescission-of-the-state-sponsor-of-terrorism-determination-regarding-syria" target="_blank" rel="noopener noreferrer">Federal Register — SST rescission</a></li>
-            <li><strong>8 December 2026:</strong> BIS eased EAR controls: Syria off Country Groups E:1 and D:5, onto Country Group B; EAR99 generally no licence required unless another control applies. <a class="source-link" href="https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations" target="_blank" rel="noopener noreferrer">Federal Register — BIS rule</a></li>
+          <h3>What the US changed</h3>
+          <ul>
+            <li><strong>30 June 2025:</strong> Executive Order 14312 ended the main Assad-era sanctions program. The State Department reports the Syrian Sanctions Regulations were removed from US federal rules on 26 August 2025. <a href="https://www.whitehouse.gov/presidential-actions/2025/06/providing-for-the-revocation-of-syria-sanctions/" target="_blank" rel="noopener noreferrer">White House, Executive Order 14312</a>; <a href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener noreferrer">US State Department, Syria sanctions</a></li>
+            <li><strong>18 December 2025:</strong> Congress repealed the Caesar Act in P.L. 119-60. Reports to Congress continue, and the sanctions do not come back automatically. <a href="https://www.congress.gov/bill/119th-congress/senate-bill/1071/text/pl" target="_blank" rel="noopener noreferrer">US Congress, Public Law 119-60</a></li>
+            <li><strong>24 August 2026:</strong> The United States rescinded Syria’s State Sponsor of Terrorism designation. <a href="https://www.federalregister.gov/documents/2026/08/31/2026-17653/rescission-of-the-state-sponsor-of-terrorism-determination-regarding-syria" target="_blank" rel="noopener noreferrer">US notice ending the terrorism-sponsor designation, Aug 2026</a></li>
+            <li><strong>8 December 2026:</strong> the Commerce Department eased export controls. Goods outside its Commerce Control List generally need no licence for Syria unless another control applies. <a href="https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations" target="_blank" rel="noopener noreferrer">US Commerce Department rule on Syria exports, Dec 2026</a></li>
           </ul>
         </div>
         <div class="panel">
-          <h3>What still remains under U.S. law</h3>
-          <ul class="small">
-            <li>List-based designations remain on Bashar al-Assad and associates, human-rights abusers, Captagon traffickers, and other destabilizing actors, including under E.O. 13894 as amended. Screen the SDN List where U.S. persons, banks, or USD clearing are involved. <a class="source-link" href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener noreferrer">U.S. State — Syria sanctions</a></li>
-            <li>The 2003 Syria Accountability and Lebanese Sovereignty Restoration Act remains on the books. State describes current commercial relief as resting on waivers, not repeal. S. 3172, which would repeal that Act and the 2012 Syria Human Rights Accountability Act, was reported from committee and placed on the Senate calendar on 27 July 2026; it is <strong>not enacted</strong> on this review. <a class="source-link" href="https://www.congress.gov/bill/119th-congress/senate-bill/3172" target="_blank" rel="noopener noreferrer">Congress.gov — S. 3172</a></li>
-            <li>EAR controls still apply to listed CCL items, chemical/biological and missile-technology reasons, advanced computing items, and Part 744 end-use/end-user restrictions, including Entity List parties. <a class="source-link" href="https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations" target="_blank" rel="noopener noreferrer">Federal Register — BIS rule</a></li>
-            <li>Presidential Determination 2027-05 (20 November 2026) found Syria eligible to receive U.S. defense articles and services. That is military-assistance eligibility, <strong>not</strong> a sanctions repeal and <strong>not</strong> Canadian clearance. <a class="source-link" href="https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles" target="_blank" rel="noopener noreferrer">Federal Register — PD 2027-05</a></li>
+          <h3>What the US still restricts</h3>
+          <ul>
+            <li>Sanctions remain on Bashar al-Assad and associates, human-rights abusers, Captagon traffickers, and other destabilizing actors. Check the US list of Specially Designated Nationals (SDN) where US people, US banks or US-dollar payments are involved. <a href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener noreferrer">US State Department, Syria sanctions</a></li>
+            <li>The 2003 Syria Accountability and Lebanese Sovereignty Restoration Act is still law. The State Department says current relief rests on waivers, not repeal. Senate Bill 3172, which would repeal that Act and the 2012 Syria Human Rights Accountability Act, was reported from committee and placed on the Senate calendar on 27 July 2026; it had not become law when we checked. <a href="https://www.congress.gov/bill/119th-congress/senate-bill/3172" target="_blank" rel="noopener noreferrer">US Congress, Senate Bill 3172</a></li>
+            <li>Export controls still apply to goods on the Commerce Control List, chemical, biological and missile technology, advanced computing, and restricted users and uses, including companies on the US Entity List. <a href="https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations" target="_blank" rel="noopener noreferrer">US Commerce Department rule on Syria exports, Dec 2026</a></li>
+            <li>Presidential Determination 2027-05 (20 November 2026) found Syria eligible to receive US defense articles and services. That concerns military assistance. It does not repeal any sanctions. <a href="https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles" target="_blank" rel="noopener noreferrer">US Presidential Determination 2027-05, Nov 2026</a></li>
           </ul>
         </div>
       </div>
-      <p class="small" style="margin-top:16px">Lawful under remaining U.S. overlay is still not bankable. Correspondent banks may decline activity for institutional policy, remaining designations, or AML/CFT risk appetite (<em>operational analysis</em>).</p>
+      <p>Even where US law allows a payment, a bank may refuse it because of its own policy, a US listing, or its limits on anti-money-laundering (AML) and counter-terrorist-financing (CFT) risk (our analysis).</p>
     </section>
 
     <section id="eased">
       <div class="section-head">
-        <h2>Eased vs restricted</h2>
-        <p>A practical framing — not a substitute for reading the regulations or screening lists.</p>
+        <h2>What Canada eased and kept</h2>
+        <p class="plain"><strong>In plain terms:</strong> a quick comparison. Read the regulations before you rely on it.</p>
       </div>
       <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Eased vs restricted">
         <table class="table">
           <thead>
-            <tr><th>Topic</th><th>Direction after Feb 2026</th><th>Still watch</th></tr>
+            <tr><th>Topic</th><th>Since February 2026</th><th>What to watch</th></tr>
           </thead>
           <tbody>
             <tr>
-              <td>Broad trade / investment / many financial services</td>
-              <td>Sectoral prohibitions largely repealed</td>
-              <td>Exceptions (e.g. certain chemicals); bank internal policy</td>
+              <td>Trade, investment and many financial services</td>
+              <td>Most bans repealed</td>
+              <td>Certain chemicals; your bank’s own policy</td>
             </tr>
             <tr>
-              <td>Listed persons &amp; entities</td>
-              <td>Some delisted (incl. major state-affiliated actors in recovery sectors)</td>
-              <td>Dealings with remaining Schedule 1 listings</td>
+              <td>People and organizations on the list</td>
+              <td>Some removed, including major state-linked bodies</td>
+              <td>Everyone still on Schedule 1</td>
             </tr>
             <tr>
-              <td>Humanitarian / early recovery</td>
-              <td>Broader Canadian legal room after permanent easing</td>
-              <td>Donor rules, counterpart risk, documentation</td>
+              <td>Aid and early recovery</td>
+              <td>More room under Canadian law</td>
+              <td>Donor rules, partner checks, records</td>
             </tr>
             <tr>
-              <td>New designations</td>
-              <td>Criteria expanded (human rights / stability); C-219 added enabling-Act grounds including transnational repression</td>
-              <td>Fresh listings can appear without sectoral bans returning; re-check Schedule 1</td>
+              <td>New listings</td>
+              <td>More grounds for listing: human rights, stability and, since Bill C-219, transnational repression</td>
+              <td>New names can appear at any time; check Schedule 1 again</td>
             </tr>
             <tr>
-              <td>U.S. overlay (foreign law)</td>
-              <td>Comprehensive programme unwound (E.O. 14312); Caesar Act repealed; SST rescinded; EAR country-group easing (8 Dec 2026)</td>
-              <td>Remaining SDN listings; waived-not-repealed 2003 Act; remaining CCL / end-user controls; S. 3172 not enacted</td>
+              <td>US law</td>
+              <td>Main program ended; Caesar Act repealed; terrorism-sponsor designation ended; export rules eased (8 Dec 2026)</td>
+              <td>Names still on the US list; the 2003 Act, waived but not repealed; remaining export controls</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p class="small" style="margin-top:16px">Canada–United States–European Union comparison: planned for a later briefing. Until then, treat foreign-law exposure as a separate screening step. Table rows above summarize official Canadian easing; they are not a substitute for the regulations. See <a href="/references">References</a>.</p>
+      <p>Treat US, EU and UK rules as a separate check.</p>
     </section>
 
     <section id="sources">
       <div class="section-head">
         <h2>Official sources</h2>
-        <p>Primary Canadian references for this page (full list on <a href="/references">References</a>).</p>
+        <p class="plain"><strong>In plain terms:</strong> the documents this page relies on. The <a href="/references">References page</a> has the full list.</p>
       </div>
-      <ul class="small">
-        <li class="links"><a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">Global Affairs Canada — Canadian Sanctions Related to Syria</a></li>
-        <li class="links"><a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/index.aspx?lang=eng" target="_blank" rel="noopener noreferrer">Global Affairs Canada — Canadian sanctions hub (C-219 / Act rename notice)</a></li>
-        <li class="links"><a href="https://www.parl.ca/documentviewer/en/45-1/bill/C-219/royal-assent" target="_blank" rel="noopener noreferrer">Parliament of Canada — Bill C-219 Royal Assent (S.C. 2026, c. 28)</a></li>
-        <li class="links"><a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener noreferrer">Justice Laws — Special Economic Measures (Syria) Regulations (SOR/2011-114)</a></li>
-        <li class="links"><a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">Canada.ca — Minister Anand announces amendments (February 2026)</a></li>
-        <li class="links"><a href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">Canada.ca — Backgrounder: Amendments to sanctions related to Syria</a></li>
-        <li class="links"><a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-directives.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC — Sanctions information and guidance</a></li>
+      <ul>
+        <li class="links"><a class="tap" href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">Global Affairs Canada, Syria sanctions</a></li>
+        <li class="links"><a class="tap" href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/index.aspx?lang=eng" target="_blank" rel="noopener noreferrer">Global Affairs Canada, Canadian sanctions home page</a></li>
+        <li class="links"><a class="tap" href="https://www.parl.ca/documentviewer/en/45-1/bill/C-219/royal-assent" target="_blank" rel="noopener noreferrer">Parliament of Canada, Bill C-219</a></li>
+        <li class="links"><a class="tap" href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener noreferrer">Justice Laws, Syria Regulations and Schedule 1</a></li>
+        <li class="links"><a class="tap" href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">Global Affairs Canada announcement, Feb 2026</a></li>
+        <li class="links"><a class="tap" href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">Global Affairs Canada, names removed and added, Feb 2026</a></li>
+        <li class="links"><a class="tap" href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-directives.aspx?lang=eng" target="_blank" rel="noopener noreferrer">Global Affairs Canada, sanctions guidance</a></li>
       </ul>
-      <p class="small" style="margin-top:12px"><strong>Foreign primary (U.S. overlay only):</strong>
-        <a href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener noreferrer">U.S. State — Syria sanctions</a>;
-        <a href="https://www.federalregister.gov/documents/2025/07/03/2025-12506/providing-for-the-revocation-of-syria-sanctions" target="_blank" rel="noopener noreferrer">E.O. 14312</a>;
-        <a href="https://www.congress.gov/bill/119th-congress/senate-bill/1071/text/pl" target="_blank" rel="noopener noreferrer">P.L. 119-60</a>;
-        <a href="https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations" target="_blank" rel="noopener noreferrer">BIS 8 Dec 2026 rule</a>.
-        Full list: <a href="/references#foreign-us-sst">References — U.S. overlay</a>.
+      <p>US sources:
+        <a href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener noreferrer">US State Department, Syria sanctions</a>;
+        <a href="https://www.federalregister.gov/documents/2025/07/03/2025-12506/providing-for-the-revocation-of-syria-sanctions" target="_blank" rel="noopener noreferrer">US Executive Order 14312, June 2025</a>;
+        <a href="https://www.congress.gov/bill/119th-congress/senate-bill/1071/text/pl" target="_blank" rel="noopener noreferrer">US Congress, Public Law 119-60</a>;
+        <a href="https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations" target="_blank" rel="noopener noreferrer">US Commerce Department rule on Syria exports, Dec 2026</a>.
+        See <a href="/references#foreign-us-sst">all US sources</a>.
       </p>
     </section>
+  
+    </div>
   </main>
 
-    <footer>
+  <!-- footer -->
+  <footer class="site-footer">
     <div class="wrap">
       <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">SyriaInsight</div>
+          <p>An independent research initiative on Canada–Syria sanctions and economic access. It is not currently a CRA-registered charity (CRA is the Canada Revenue Agency).</p>
+        </div>
         <div>
-          <div class="footer-brand">SyriaInsight.ca</div>
-          <p class="small">Public-interest research on Canada–Syria sanctions and economic access. SyriaInsight.ca is an independent research initiative and is not currently a CRA-registered charity.</p>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="/sectors">Sectors</a></li>
+            <li><a href="/sanctions">Sanctions</a></li>
+            <li><a href="/figures">Figures</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/glossary">Glossary</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Explore</strong>
-          <a href="/sanctions">Sanctions landscape</a>
-          <a href="/faq">FAQ</a>
-          <a href="/tools">Screening assistant</a>
-          <a href="/figures">Syria in Figures</a>
-          <a href="/support">Request support</a>
+        <div>
+          <h2>Get help</h2>
+          <ul>
+            <li><a href="/tools">Screening assistant</a></li>
+            <li><a href="/support">Request support</a></li>
+            <li><a href="mailto:hello@syriainsight.ca">Email us</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Trust</strong>
-          <a href="/about">Methodology</a>
-          <a href="/privacy">Privacy</a>
-          <a href="/references">References</a>
-          <a href="/changelog">Changelog</a>
+        <div>
+          <h2>How we work</h2>
+          <ul>
+            <li><a href="/about">Methodology</a></li>
+            <li><a href="/references">References</a></li>
+            <li><a href="/changelog">Changelog</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer-legal">
-        Informational guidance only — not legal advice; no lawyer–client relationship.
-        Content last reviewed: <time datetime="2026-12-31">31 December 2026</time>.
-        Prefer primary sources: Global Affairs Canada, Justice Laws, and Canada Gazette.
+        <p><strong>Not legal advice.</strong> SyriaInsight publishes research to support decisions. It does not clear transactions, confirm that a bank will process them, or create a lawyer–client relationship. Check official Government of Canada sources and speak to qualified counsel before you act.</p>
+        <p>Last reviewed <time datetime="2026-12-31">31 December 2026</time>.</p>
       </div>
     </div>
   </footer>
+
+  <dialog class="search" id="search" aria-label="Search the site">
+    <div class="search-bar">
+      <label for="searchInput">Search SyriaInsight
+        <input id="searchInput" type="text" inputmode="search" autocomplete="off" enterkeyhint="search"/>
+      </label>
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg></button>
+    </div>
+    <p class="search-status" id="searchStatus" role="status"></p>
+    <ul class="search-results" id="searchResults"></ul>
+  </dialog>
+  <!-- /footer -->
+  <script src="/js/search-index.js"></script>
   <script src="/js/site.js"></script>
 </body>
 </html>

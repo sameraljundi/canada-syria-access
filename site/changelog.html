@@ -22,7 +22,7 @@
   <meta name="twitter:image" content="https://syriainsight.ca/images/share.png"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="darkreader-lock"/>
-  <meta name="theme-color" content="#f4f6f7"/>
+  <meta name="theme-color" content="#ffffff"/>
   <script>
     (function () {
       var d = document.documentElement, t;
@@ -32,313 +32,357 @@
       d.dataset.theme = t;
     })();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="preload" href="/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/css/styles.css"/>
 </head>
 <body>
-  <div class="disclaimer-bar"><div class="wrap"><strong>Not legal advice.</strong> Public research and decision-support only. Verify against official Government of Canada sources and consult qualified counsel for transactions.</div></div>
-  <header>
-    <div class="wrap top">
+  <!-- header -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
       <a class="brand" href="/">
-        <div class="logo" aria-hidden="true">SI</div>
-        <div>
-          <div class="brand-name">SyriaInsight</div>
-          <div class="meta">Canada–Syria Sanctions &amp; Economic Access</div>
-        </div>
+        <span class="brand-mark" aria-hidden="true">SI</span>
+        <span>
+          <span class="brand-name">SyriaInsight</span>
+          <span class="brand-sub">Canada–Syria sanctions and economic access</span>
+        </span>
       </a>
-      <nav id="siteNav" aria-label="Primary">
-        <a href="/">Home</a>
-        <a href="/sanctions">Sanctions</a>
-        <a href="/faq">FAQ</a>
-        <a href="/sectors">Sectors</a>
-        <a href="/tools">Tools</a>
-        <a href="/figures">Figures</a>
-        <a href="/support">Support</a>
-        <a href="/about">About</a>
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <ul>
+          <li><a href="/sectors">Sectors</a></li>
+          <li><a href="/sanctions">Sanctions</a></li>
+          <li><a href="/tools">Tools</a></li>
+          <li><a href="/figures">Figures</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+        <a class="btn" href="/support">Support</a>
       </nav>
-      <button type="button" class="toggle" id="themeBtn" aria-label="Switch theme"><span class="to-dark">Dark</span><span class="to-light">Light</span></button>
-      <button type="button" class="toggle menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <button type="button" class="icon-btn" id="searchBtn" aria-label="Search the site" title="Search the site"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-search"/></svg></button>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Switch theme">
+        <svg class="icon i-moon" aria-hidden="true"><use href="/images/icons.svg#i-moon"/></svg>
+        <svg class="icon i-sun" aria-hidden="true"><use href="/images/icons.svg#i-sun"/></svg>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <svg class="icon i-open" aria-hidden="true"><use href="/images/icons.svg#i-menu"/></svg>
+        <svg class="icon i-close" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg>
+      </button>
     </div>
   </header>
+  <!-- /header -->
 
-  <main class="wrap page-hero">
-    <section class="hero">
-      <p class="eyebrow">Trust</p>
+  <main id="main">
+    <section class="page-hero wrap">
       <h1>Content change log</h1>
-      <p class="lead">A public record of material site-content updates. This is research transparency — not a legal bulletin, not a substitute for official Government of Canada notices, and not a notice of regulatory change.</p>
-      <p class="updated">Log reviewed: <time datetime="2027-01-01">1 January 2027</time></p>
+      <p class="plain"><strong>In plain terms:</strong> what we changed on this site, and when. The newest change is first.</p>
+      <p class="updated">Last reviewed <time datetime="2027-01-01">1 January 2027</time>.</p>
+      <p class="limits">This is a record of our own edits. It is not a notice of a change in the law.</p>
     </section>
 
-    <div class="callout">
-      <strong>How to use:</strong> For current law and list status, always check
-      <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC — Syria sanctions</a>
-      and
-      <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener noreferrer">SOR/2011-114</a>.
-      Maintainer source of truth: <code>docs/CONTENT_CHANGELOG.md</code> in the project repository.
-    </div>
+    <div class="wrap inner">
+    <section>
+      <p>For the current law and sanctions list, check <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, Syria sanctions</a> and <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener">Justice Laws, Syria Regulations and Schedule 1</a>. Older entries use short forms. The <a href="/glossary">glossary</a> explains them.</p>
+    </section>
+    <article>
+      <h2><time datetime="2027-01-01">1 January 2027</time> — New navigation, home page, glossary and plain-language wording</h2>
+      <ul>
+        <li><strong>Pages:</strong> every page, and a new <a href="/glossary">glossary</a>.</li>
+        <li><strong>Finding your way:</strong> the menu has six items and a Support button. You can search the whole site. The home page starts with two actions, the Schedule 1 counts and a first step for investors, banks, NGOs and policy teams.</li>
+        <li><strong>Wording:</strong> pages and sections open with a line in plain terms, and abbreviations are spelled out the first time a page uses them. Links to sources say who published them and, where it helps, when.</li>
+        <li><strong>Legal notice:</strong> it now appears once in the footer, with a short line near the top of each page that needs one.</li>
+        <li><strong>What did not change:</strong> the facts, counts, sources and review dates are the same. FAQ answers keep their wording, apart from spelled-out abbreviations and source names. The privacy notice has a new summary line at the top, and its terms are the same.</li>
+        <li><strong>Sources:</strong> none added or removed.</li>
+      </ul>
+    </article>
 
-    <article class="panel" style="margin-top:24px">
-      <h3><time datetime="2027-01-01">1 January 2027</time> — Count corrected to 230, real support form, new screening questions</h3>
-      <ul class="small">
-        <li><strong>Pages:</strong> <a href="/">Home</a>; <a href="/faq#q6">FAQ</a>; <a href="/sanctions">Sanctions</a>; <a href="/figures">Figures</a>; <a href="/sectors/investment">Investment</a>; <a href="/sectors/compliance">Compliance tooling</a>; <a href="/sectors/contribution">Contribution ranking</a>; <a href="/sectors/banking">Banking</a>; <a href="/tools">Screening assistant</a>; <a href="/support">Support</a>; <a href="/privacy">Privacy</a>.</li>
+    <article>
+      <h2><time datetime="2027-01-01">1 January 2027</time> — Count corrected to 230, real support form, new screening questions</h2>
+      <ul>
+        <li><strong>Pages:</strong> <a class="tap" href="/">Home</a>; <a class="tap" href="/faq#q6">FAQ</a>; <a class="tap" href="/sanctions">Sanctions</a>; <a class="tap" href="/figures">Figures</a>; <a class="tap" href="/sectors/investment">Investment</a>; <a class="tap" href="/sectors/compliance">Compliance tooling</a>; <a class="tap" href="/sectors/contribution">Contribution ranking</a>; <a class="tap" href="/sectors/banking">Banking</a>; <a class="tap" href="/tools">Screening assistant</a>; <a class="tap" href="/support">Support</a>; <a class="tap" href="/privacy">Privacy</a>.</li>
         <li><strong>Correction:</strong> We showed 229 individuals on Schedule 1 as announced in February 2026. The Global Affairs Canada release says 230. The official count did not change.</li>
         <li><strong>Support:</strong> The form now sends your request through Formspree instead of opening your email app. The privacy notice explains where it goes, and its effective date is now 1 January 2027.</li>
         <li><strong>Screening assistant:</strong> No answers are pre-selected, and all five questions are needed for a result. If you have not checked the sanctions list, or are unsure about US, EU or UK links, the result is now “needs review.” Aid work by NGOs with a US, EU or UK link now gets the same result.</li>
-        <li><strong>Sources:</strong> <a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">GAC news release, February 2026</a>; <a href="https://gazette.gc.ca/rp-pr/p2/2026/2026-02-25/html/sor-dors23-eng.html" target="_blank" rel="noopener noreferrer">Canada Gazette, SOR/2026-23</a>.</li>
+        <li><strong>Sources:</strong> <a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada announcement, Feb 2026</a>; <a href="https://gazette.gc.ca/rp-pr/p2/2026/2026-02-25/html/sor-dors23-eng.html" target="_blank" rel="noopener">Canada Gazette, February 2026 amendments</a>.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2027-01-01">1 January 2027</time> — WASH pipe supply, Decree 250, Sham Cash licensing, IDA pipeline notes</h3>
-      <ul class="small">
-        <li><strong>Pages:</strong> <a href="/sectors/wash">WASH</a>; <a href="/sectors/energy#oil">Energy — oil</a>; <a href="/sectors/banking">Banking</a>; <a href="/sectors/contribution#r6">Contribution ranking</a> (`#r6`, `#r7`); <a href="/figures#wb-ida">Figures — WB IDA</a> (pipeline notes only); <a href="/references#syria-local">References — Syrian local colour</a>.</li>
+    <article>
+      <h2><time datetime="2027-01-01">1 January 2027</time> — WASH pipe supply, Decree 250, Sham Cash licensing, IDA pipeline notes</h2>
+      <ul>
+        <li><strong>Pages:</strong> <a href="/sectors/wash">WASH</a>; <a href="/sectors/energy#oil">Energy — oil</a>; <a href="/sectors/banking">Banking</a>; <a href="/sectors/contribution#r6">Contribution ranking</a> (ranks 6 and 7); <a href="/figures#wb-ida">Figures — WB IDA</a> (pipeline notes only); <a href="/references#syria-local">References — Syrian local colour</a>.</li>
         <li><strong>Summary:</strong> SANA 1 January 2027 pipe-supply statement added as WASH colour: about 420 km claimed delivered to utilities; supply is not installed networks. Decree 250 / Syrian Petroleum Company US$20M initial capital added as oil-sector corporate-law colour. Sham Cash remains short of a reported preliminary or final electronic-payments licence. Figures pipeline notes add Integrated Education Recovery (P515981; Board date listed 21 January 2027) and Sy.R.I.A. (P520667; Board date listed 22 September 2027). IDA table and US$491M sum unchanged. Schedule 1 as-announced counts unchanged. Lawful ≠ bankable.</li>
-        <li><strong>Sources:</strong> <a href="https://sana.sy/en/syria/2373066/" target="_blank" rel="noopener noreferrer">SANA pipe supply, 1 Jan 2027</a>; <a href="https://sana.sy/en/presidency/2372819/" target="_blank" rel="noopener noreferrer">SANA Decree 250, 31 Dec 2026</a>; <a href="https://sana.sy/en/economic/2372809/" target="_blank" rel="noopener noreferrer">SANA Sham Cash, 31 Dec 2026</a>; <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P515981" target="_blank" rel="noopener noreferrer">WB P515981</a>; <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P520667" target="_blank" rel="noopener noreferrer">WB P520667</a>.</li>
+        <li><strong>Sources:</strong> <a href="https://sana.sy/en/syria/2373066/" target="_blank" rel="noopener">SANA, water pipe deliveries, 1 Jan 2027</a>; <a href="https://sana.sy/en/presidency/2372819/" target="_blank" rel="noopener">SANA, Decree 250 on the oil company, 31 Dec 2026</a>; <a href="https://sana.sy/en/economic/2372809/" target="_blank" rel="noopener">SANA, Sham Cash licence, 31 Dec 2026</a>; <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P515981" target="_blank" rel="noopener">World Bank, education project P515981</a>; <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P520667" target="_blank" rel="noopener">World Bank, income support project P520667</a>.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2027-01-01">1 January 2027</time> — IsDB–SFD US$90M deposit for Syria arrears</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2027-01-01">1 January 2027</time> — IsDB–SFD US$90M deposit for Syria arrears</h2>
+      <ul>
         <li><strong>Pages:</strong> <a href="/figures#wb-ida">Figures — WB IDA</a> (other-financing paragraph only); <a href="/references#wb-ida">References — WB IDA</a>.</li>
         <li><strong>Summary:</strong> Replaced the IsDB “talks only” line with the 31 December 2026 IsDB–Saudi Fund for Development US$90M investment deposit. Labelled as temporary bridge financing to help settle Syria’s arrears to IsDB, so the Bank can resume sovereign financing. Not an IDA Board grant, not added to the US$491M IDA sum, and not a confirmed project approval. Schedule 1 as-announced counts unchanged. No new IDA Board row.</li>
-        <li><strong>Sources:</strong> <a href="https://www.isdb.org/news/isdb-and-sfd-sign-us90-million-investment-deposit-agreement-to-help-resume-development-financing-in-syria-and-support-its-recovery" target="_blank" rel="noopener noreferrer">IsDB, 31 Dec 2026</a>; <a href="https://www.spa.gov.sa/N2769187" target="_blank" rel="noopener noreferrer">SPA, 31 Dec 2026</a>.</li>
+        <li><strong>Sources:</strong> <a href="https://www.isdb.org/news/isdb-and-sfd-sign-us90-million-investment-deposit-agreement-to-help-resume-development-financing-in-syria-and-support-its-recovery" target="_blank" rel="noopener">Islamic Development Bank, 31 Dec 2026</a>; <a href="https://www.spa.gov.sa/N2769187" target="_blank" rel="noopener">Saudi Press Agency, 31 Dec 2026</a>.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2027-01-01">1 January 2027</time> — Decree 252 / wheat loans, Decree 254, Damascus T2 detail</h3>
-      <ul class="small">
-        <li><strong>Pages:</strong> <a href="/sectors/agri-food">Agri-food</a>; <a href="/sectors/contribution#r5">Contribution ranking</a>; <a href="/faq#q15">FAQ Q15</a>; <a href="/sectors/investment#market-entry">Investment</a>; <a href="/sectors/mega-projects">Mega-projects</a>; <a href="/references#syria-agri">References — Syrian agri local law</a>.</li>
+    <article>
+      <h2><time datetime="2027-01-01">1 January 2027</time> — Decree 252 / wheat loans, Decree 254, Damascus T2 detail</h2>
+      <ul>
+        <li><strong>Pages:</strong> <a class="tap" href="/sectors/agri-food">Agri-food</a>; <a class="tap" href="/sectors/contribution#r5">Contribution ranking</a>; <a class="tap" href="/faq#q15">FAQ Q15</a>; <a class="tap" href="/sectors/investment#market-entry">Investment</a>; <a class="tap" href="/sectors/mega-projects">Mega-projects</a>; <a class="tap" href="/references#syria-agri">References — Syrian agri local law</a>.</li>
         <li><strong>Summary:</strong> Decree 252 listed farm-machinery customs exemption and the Ministry of Agriculture wheat qard hasan programme added as Syrian local-law colour. Decree 254 added as two-year licensed-plant industrial machinery customs colour. Damascus Terminal 2 remains a claimed trial opening on 11 January 2027; extra SANA capacity / first-flight / T1-rehab detail added. Loan and duty figures stay off Figures KPIs. STAR remains pipeline. T2 is not treated as opened. Lawful ≠ bankable.</li>
-        <li><strong>Sources:</strong> <a href="https://sana.sy/en/economic/2372842/" target="_blank" rel="noopener noreferrer">SANA Decree 252</a>; <a href="https://sana.sy/en/economic/2372833/" target="_blank" rel="noopener noreferrer">SANA wheat loans</a>; <a href="https://sana.sy/en/economic/2372858/" target="_blank" rel="noopener noreferrer">SANA Decree 254</a>; <a href="https://sana.sy/en/syria/2372216/" target="_blank" rel="noopener noreferrer">SANA T2, 28 Dec 2026</a>.</li>
+        <li><strong>Sources:</strong> <a href="https://sana.sy/en/economic/2372842/" target="_blank" rel="noopener">SANA, Decree 252 on farm machinery, 31 Dec 2026</a>; <a href="https://sana.sy/en/economic/2372833/" target="_blank" rel="noopener">SANA, wheat loans, 31 Dec 2026</a>; <a href="https://sana.sy/en/economic/2372858/" target="_blank" rel="noopener">SANA, Decree 254 on industrial machinery, 31 Dec 2026</a>; <a href="https://sana.sy/en/syria/2372216/" target="_blank" rel="noopener">SANA, airport Terminal 2, 28 Dec 2026</a>.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2027-01-01">1 January 2027</time> — Zain operating claim, Damascus Gate proposal, industrial MoUs</h3>
-      <ul class="small">
-        <li><strong>Pages:</strong> <a href="/sectors/mega-projects">Mega-projects</a>; <a href="/sectors/telecom">Telecom</a>; <a href="/sectors/real-estate">Real estate</a>; <a href="/references#mega-projects">References — Mega-projects</a>.</li>
+    <article>
+      <h2><time datetime="2027-01-01">1 January 2027</time> — Zain operating claim, Damascus Gate proposal, industrial MoUs</h2>
+      <ul>
+        <li><strong>Pages:</strong> <a class="tap" href="/sectors/mega-projects">Mega-projects</a>; <a class="tap" href="/sectors/telecom">Telecom</a>; <a class="tap" href="/sectors/real-estate">Real estate</a>; <a class="tap" href="/references#mega-projects">References — Mega-projects</a>.</li>
         <li><strong>Summary:</strong> Zain Syria → SANA-claimed MTN network takeover on 1 Jan 2027; brand launch pending. Damascus Gate (~US$26bn) listed as a non-binding proposal with an owner objection window; kept off the started Top 10. Industrial list adds Al-Fayhaa white cement and TALCO / Al Jouf MoUs. Ministry industrial-licence snapshot published as as-of colour, not a Figures KPI. SETS highway supervision award listed; construction start not confirmed. Lawful ≠ bankable; started ≠ de-risked.</li>
-        <li><strong>Sources:</strong> <a href="https://sana.sy/en/economic/2372974/" target="_blank" rel="noopener noreferrer">SANA, 1 Jan 2027</a>; <a href="https://www.zain.com/en/press-release/zain-syria-license-agreement" target="_blank" rel="noopener noreferrer">Zain Group, 23 Dec 2026</a>; <a href="https://sana.sy/en/investment/2371438/" target="_blank" rel="noopener noreferrer">SANA Damascus Gateway, 25 Dec 2026</a>; <a href="https://sana.sy/en/syria/2372889/" target="_blank" rel="noopener noreferrer">SANA, 31 Dec 2026</a>; <a href="https://sana.sy/en/economic/2369014/" target="_blank" rel="noopener noreferrer">SANA industrial licences, 16 Dec 2026</a>; <a href="https://www.mot.gov.sy/news/3418" target="_blank" rel="noopener noreferrer">MoT, 17 Nov 2026</a>; <a href="https://www.argaam.com/en/article/articledetail/id/1830181" target="_blank" rel="noopener noreferrer">Argaam / Tadawul Al-Fayhaa</a>.</li>
+        <li><strong>Sources:</strong> <a href="https://sana.sy/en/economic/2372974/" target="_blank" rel="noopener">SANA, Zain takeover, 1 Jan 2027</a>; <a href="https://www.zain.com/en/press-release/zain-syria-license-agreement" target="_blank" rel="noopener">Zain Group, licence agreement, 23 Dec 2026</a>; <a href="https://sana.sy/en/investment/2371438/" target="_blank" rel="noopener">SANA, Damascus Gate proposal, 25 Dec 2026</a>; <a href="https://sana.sy/en/syria/2372889/" target="_blank" rel="noopener">SANA, Damascus Gate review, 31 Dec 2026</a>; <a href="https://sana.sy/en/economic/2369014/" target="_blank" rel="noopener">SANA, industrial licences, 16 Dec 2026</a>; <a href="https://www.mot.gov.sy/news/3418" target="_blank" rel="noopener">Syrian Ministry of Transport, Deir ez-Zor road, 17 Nov 2026</a>; <a href="https://www.argaam.com/en/article/articledetail/id/1830181" target="_blank" rel="noopener">Argaam, Al-Fayhaa plant opening, 24 July 2025</a>.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-12-31">31 December 2026</time> — U.S. overlay: E.O. 14312, Caesar repeal, SST, and Dec 2026 BIS easing</h3>
-      <ul class="small">
-        <li><strong>Pages:</strong> <a href="/sanctions#us-overlay">Sanctions — U.S. overlay</a>; <a href="/faq#cross-border">FAQ Q10 / Q18–Q19</a>; <a href="/sectors/aml-cft-kyc">AML / CFT / KYC</a>; <a href="/sectors/banking">Banking</a>; <a href="/sectors/telecom">Telecom</a>; <a href="/sectors/energy">Energy</a>; <a href="/references#foreign-us-sst">References — U.S. overlay</a>.</li>
+    <article>
+      <h2><time datetime="2026-12-31">31 December 2026</time> — U.S. overlay: E.O. 14312, Caesar repeal, SST, and Dec 2026 BIS easing</h2>
+      <ul>
+        <li><strong>Pages:</strong> <a class="tap" href="/sanctions#us-overlay">Sanctions — U.S. overlay</a>; <a class="tap" href="/faq#cross-border">FAQ Q10 / Q18–Q19</a>; <a class="tap" href="/sectors/aml-cft-kyc">AML / CFT / KYC</a>; <a class="tap" href="/sectors/banking">Banking</a>; <a class="tap" href="/sectors/telecom">Telecom</a>; <a class="tap" href="/sectors/energy">Energy</a>; <a class="tap" href="/references#foreign-us-sst">References — U.S. overlay</a>.</li>
         <li><strong>Summary:</strong> Documented the U.S. Syria overlay stack as foreign law: E.O. 14312 (30 Jun 2025); Caesar Act repeal (18 Dec 2025, P.L. 119-60); SST rescission (24 Aug 2026); BIS EAR country-group easing (effective 8 Dec 2026). Remaining SDN designations and remaining export controls still bind U.S. touchpoints. The 2003 Syria Accountability Act is treated as waived, not repealed. S. 3172 is not enacted. Presidential Determination 2027-05 is military-assistance eligibility, not a sanctions repeal. Canadian Schedule 1 as-announced counts unchanged. Lawful ≠ bankable.</li>
-        <li><strong>Sources:</strong> <a href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener noreferrer">U.S. State — Syria sanctions</a>; <a href="https://www.federalregister.gov/documents/2025/07/03/2025-12506/providing-for-the-revocation-of-syria-sanctions" target="_blank" rel="noopener noreferrer">E.O. 14312</a>; <a href="https://www.congress.gov/bill/119th-congress/senate-bill/1071/text/pl" target="_blank" rel="noopener noreferrer">P.L. 119-60</a>; <a href="https://www.federalregister.gov/documents/2026/08/31/2026-17653/rescission-of-the-state-sponsor-of-terrorism-determination-regarding-syria" target="_blank" rel="noopener noreferrer">Federal Register SST</a>; <a href="https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations" target="_blank" rel="noopener noreferrer">BIS 8 Dec 2026</a>; <a href="https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles" target="_blank" rel="noopener noreferrer">PD 2027-05</a>; <a href="https://ofac.treasury.gov/media/934736/download?inline" target="_blank" rel="noopener noreferrer">OFAC Dec 2026 advisory</a>; <a href="https://www.congress.gov/bill/119th-congress/senate-bill/3172" target="_blank" rel="noopener noreferrer">S. 3172</a> (not enacted).</li>
+        <li><strong>Sources:</strong> <a href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener">US State Department, Syria sanctions</a>; <a href="https://www.federalregister.gov/documents/2025/07/03/2025-12506/providing-for-the-revocation-of-syria-sanctions" target="_blank" rel="noopener">US Executive Order 14312, June 2025</a>; <a href="https://www.congress.gov/bill/119th-congress/senate-bill/1071/text/pl" target="_blank" rel="noopener">US Congress, Public Law 119-60</a>; <a href="https://www.federalregister.gov/documents/2026/08/31/2026-17653/rescission-of-the-state-sponsor-of-terrorism-determination-regarding-syria" target="_blank" rel="noopener">US notice ending the terrorism-sponsor designation, Aug 2026</a>; <a href="https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations" target="_blank" rel="noopener">US Commerce Department rule on Syria exports, Dec 2026</a>; <a href="https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles" target="_blank" rel="noopener">US Presidential Determination 2027-05, Nov 2026</a>; <a href="https://ofac.treasury.gov/media/934736/download?inline" target="_blank" rel="noopener">US Treasury, sanctions relief for Syria, Dec 2026</a>; <a href="https://www.congress.gov/bill/119th-congress/senate-bill/3172" target="_blank" rel="noopener">US Congress, Senate Bill 3172</a> (not enacted).</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-12-31">31 December 2026</time> — C-219 enabling-Act rename + Damascus T2 trial-opening claim</h3>
-      <ul class="small">
-        <li><strong>Pages:</strong> <a href="/sanctions">Sanctions</a>; <a href="/faq">FAQ</a>; <a href="/sectors/aml-cft-kyc">AML / CFT / KYC</a>; <a href="/figures#wb-ida">Figures — WB IDA</a>; <a href="/sectors/mega-projects">Mega-projects</a>; <a href="/references">References</a>.</li>
+    <article>
+      <h2><time datetime="2026-12-31">31 December 2026</time> — C-219 enabling-Act rename + Damascus T2 trial-opening claim</h2>
+      <ul>
+        <li><strong>Pages:</strong> <a class="tap" href="/sanctions">Sanctions</a>; <a class="tap" href="/faq">FAQ</a>; <a class="tap" href="/sectors/aml-cft-kyc">AML / CFT / KYC</a>; <a class="tap" href="/figures#wb-ida">Figures — WB IDA</a>; <a class="tap" href="/sectors/mega-projects">Mega-projects</a>; <a class="tap" href="/references">References</a>.</li>
         <li><strong>Summary:</strong> C-219 renamed the enabling Act (SEMA kept as shorthand); Schedule 1 as-announced counts unchanged. Damascus airport → T2 trial opening claimed 11 Jan 2027 (not full concession delivery). STAR and railway remain pipeline. No new SOR; no new IDA Board row.</li>
-        <li><strong>Sources:</strong> <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC Syria</a>; <a href="https://www.parl.ca/documentviewer/en/45-1/bill/C-219/royal-assent" target="_blank" rel="noopener noreferrer">C-219 Royal Assent</a>; <a href="https://sana.sy/en/syria/2372216/" target="_blank" rel="noopener noreferrer">SANA, 28 Dec 2026</a>; <a href="https://www.mot.gov.sy/news/3436" target="_blank" rel="noopener noreferrer">MoT railway prep</a>; WB P515346 / P517871.</li>
+        <li><strong>Sources:</strong> <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, Syria sanctions</a>; <a href="https://www.parl.ca/documentviewer/en/45-1/bill/C-219/royal-assent" target="_blank" rel="noopener">Parliament of Canada, Bill C-219</a>; <a href="https://sana.sy/en/syria/2372216/" target="_blank" rel="noopener">SANA, airport Terminal 2, 28 Dec 2026</a>; <a href="https://www.mot.gov.sy/news/3436" target="_blank" rel="noopener">Syrian Ministry of Transport, railway studies, 7 Dec 2026</a>; WB P515346 / P517871.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-12-04">4 December 2026</time> — UCC early works + Hama Park execution</h3>
-      <ul class="small">
-        <li><strong>Pages:</strong> <a href="/sectors/mega-projects">Mega-projects</a>; <a href="/sectors/energy">Energy</a>; <a href="/sectors/real-estate">Real estate</a>; <a href="/references#mega-projects">References</a>.</li>
+    <article>
+      <h2><time datetime="2026-12-04">4 December 2026</time> — UCC early works + Hama Park execution</h2>
+      <ul>
+        <li><strong>Pages:</strong> <a class="tap" href="/sectors/mega-projects">Mega-projects</a>; <a class="tap" href="/sectors/energy">Energy</a>; <a class="tap" href="/sectors/real-estate">Real estate</a>; <a class="tap" href="/references#mega-projects">References</a>.</li>
         <li><strong>Summary:</strong> UCC ~5 GW stage → MoEnergy early works / site prep at all four agreed sites (still not plants online); Hama Park reported moving to execution within the Hama launch pack (SIA 29 Nov). No new SOR; no new IDA Board row.</li>
-        <li><strong>Sources:</strong> <a href="https://moenergy.gov.sy/en/news/initial-phase-begins-for-power-generation-projects-in-deir-ez-zor-and-rural-aleppo-1" target="_blank" rel="noopener noreferrer">MoEnergy, 2 Jul 2026</a>; <a href="https://invest.gov.sy/Home/GetNews/6211fe21-60af-4261-a2ef-d24ce56e49b7" target="_blank" rel="noopener noreferrer">SIA Hama Park, 29 Nov 2026</a>.</li>
+        <li><strong>Sources:</strong> <a href="https://moenergy.gov.sy/en/news/initial-phase-begins-for-power-generation-projects-in-deir-ez-zor-and-rural-aleppo-1" target="_blank" rel="noopener">Syrian Ministry of Energy, power sites, 2 July 2026</a>; <a href="https://invest.gov.sy/Home/GetNews/6211fe21-60af-4261-a2ef-d24ce56e49b7" target="_blank" rel="noopener">Syrian Investment Authority, Hama Park, 29 Nov 2026</a>.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-11-26">26 November 2026</time> — Per-sector project lists on mega hub</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2026-11-26">26 November 2026</time> — Per-sector project lists on mega hub</h2>
+      <ul>
         <li><strong>Pages:</strong> <a href="/sectors/mega-projects#by-sector">Mega-projects — By sector</a>; Energy / Real estate / Telecom embeds; Banking institutional note; draft matrix.</li>
         <li><strong>Summary:</strong> Cross-sector Top 10 retained; added up-to-10 sector tables (Energy 4, Transport 6, Real estate 4, Telecom 2, Industrial 2) without padding; banking explained as institutional not CapEx Top 10.</li>
         <li><strong>Sources:</strong> Existing mega/SIA/WB cites; Enab Aleppo airport (secondary); research matrix in repo draft.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-11-26">26 November 2026</time> — Secondary Syria business intel (Karam Shaar, Enab, Syria Report, OBG)</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2026-11-26">26 November 2026</time> — Secondary Syria business intel (Karam Shaar, Enab, Syria Report, OBG)</h2>
+      <ul>
         <li><strong>Pages:</strong> <a href="/sectors/banking">Banking</a>; <a href="/sectors/mega-projects">Mega-projects</a>; <a href="/references#secondary-syria-business">References — Syria business intel</a>; monitoring checklist.</li>
         <li><strong>Summary:</strong> Added secondary business-intel monitoring tier; banking private-bank capital-limits cite (Karam Shaar); UCC power financing colour (Enab); Gulf roads ~US$646M / 1,124 km as Syria Report secondary lead; Arada/Alabbar kept demoted. No new SOR or IDA Board row.</li>
-        <li><strong>Sources:</strong> <a href="https://karamshaar.com/our-work/blog/can-syrias-private-banks-actually-shoulder-the-burden-of-financing-economic-development/" target="_blank" rel="noopener noreferrer">Karam Shaar</a>; <a href="https://english.enabbaladi.net/archives/2026/08/jpmorgans-7-billion-financing-for-syrias-largest-deal/" target="_blank" rel="noopener noreferrer">Enab Baladi</a>; <a href="https://syria-report.com/gulf-firms-secure-usd-646-million-in-contracts-to-rehabilitate-1124-km-of-roads/" target="_blank" rel="noopener noreferrer">Syria Report</a>; OBG Syria 2026; SBG Business Review (monitor).</li>
+        <li><strong>Sources:</strong> <a href="https://karamshaar.com/our-work/blog/can-syrias-private-banks-actually-shoulder-the-burden-of-financing-economic-development/" target="_blank" rel="noopener">Karam Shaar Advisory, Syria’s private banks, 31 March 2026</a>; <a href="https://english.enabbaladi.net/archives/2026/08/jpmorgans-7-billion-financing-for-syrias-largest-deal/" target="_blank" rel="noopener">Enab Baladi, power project financing, Aug 2026</a>; <a href="https://syria-report.com/gulf-firms-secure-usd-646-million-in-contracts-to-rehabilitate-1124-km-of-roads/" target="_blank" rel="noopener">Syria Report, road contracts, 3 Nov 2026</a>; OBG Syria 2026; SBG Business Review (monitor).</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-11-26">26 November 2026</time> — Thorough refresh (FATF Oct, WB visit/STARRT, SIA stages)</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2026-11-26">26 November 2026</time> — Thorough refresh (FATF Oct, WB visit/STARRT, SIA stages)</h2>
+      <ul>
         <li><strong>Pages:</strong> <a href="/sectors/aml-cft-kyc">AML / CFT / KYC</a>; <a href="/sectors/banking">Banking</a>; <a href="/figures#wb-ida">Figures — WB IDA</a>; <a href="/sectors/mega-projects">Mega-projects</a>; <a href="/sectors/real-estate">Real estate</a>; References; Sanctions review date.</li>
         <li><strong>Summary:</strong> FATF grey-list cite → 30 Oct 2026; CBS Strategy 2026–30 AML/KYC + correspondent/SWIFT as ops colour only; WB 18 Nov reconfirm US$491M five grants + STARRT MDTF / CPF (no new Board row); STAR agri ~US$175M kept pipeline; EU ~€620M / IsDB–EIB–IFC talks as non-IDA context; SIA stage notes (airport visit, Beaumont, Al-Olabi, Musalmiya, Hama pack) without MoU inflation. No new SOR; Schedule 1 as-announced Feb 2026 unchanged.</li>
-        <li><strong>Sources:</strong> <a href="https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-october-2026.html" target="_blank" rel="noopener noreferrer">FATF 30 Oct 2026</a>; <a href="https://www.cb.gov.sy/downloads/files/1778057803.PDF" target="_blank" rel="noopener noreferrer">CBS strategy</a>; <a href="https://www.worldbank.org/en/news/press-release/2026/11/18/world-bank-managing-director-in-damascus-a-long-term-partnership-for-syria-s-recov" target="_blank" rel="noopener noreferrer">WB 18 Nov 2026</a>; <a href="https://invest.gov.sy/Home/News" target="_blank" rel="noopener noreferrer">SIA news</a>; MoA STAR prep; EU 9 Jan 2026 package note.</li>
+        <li><strong>Sources:</strong> <a href="https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-october-2026.html" target="_blank" rel="noopener">Financial Action Task Force, countries under increased monitoring, 30 Oct 2026</a>; <a href="https://www.cb.gov.sy/downloads/files/1778057803.PDF" target="_blank" rel="noopener">Central Bank of Syria, strategy 2026–2030 (PDF)</a>; <a href="https://www.worldbank.org/en/news/press-release/2026/11/18/world-bank-managing-director-in-damascus-a-long-term-partnership-for-syria-s-recov" target="_blank" rel="noopener">World Bank, Damascus visit, 18 Nov 2026</a>; <a href="https://invest.gov.sy/Home/News" target="_blank" rel="noopener">Syrian Investment Authority, news page</a>; MoA STAR prep; EU 9 Jan 2026 package note.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-09-27">27 September 2026</time> — Tartous MHC milestone + daily-monitor review bump</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2026-09-27">27 September 2026</time> — Tartous MHC milestone + daily-monitor review bump</h2>
+      <ul>
         <li><strong>Pages:</strong> <a href="/sectors/mega-projects">Mega-projects</a>; References; last-reviewed on Sanctions, Figures, AML, Banking.</li>
         <li><strong>Summary:</strong> DP World Tartus — three MHCs delivered 17 Aug 2026 (company ~40% capacity claim labelled). Daily monitor: no new SOR package; no new Board IDA row.</li>
-        <li><strong>Sources:</strong> <a href="https://www.dpworld.com/en/news/dp-world-advances-syrias-economic-recovery-through-port-of-tartous-modernisation" target="_blank" rel="noopener noreferrer">DP World, 17 August 2026</a>.</li>
+        <li><strong>Sources:</strong> <a href="https://www.dpworld.com/en/news/dp-world-advances-syrias-economic-recovery-through-port-of-tartous-modernisation" target="_blank" rel="noopener">DP World, three cranes, 17 Aug 2026</a>.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-09-04">4 September 2026</time> — Cross-jurisdiction refresh (US SST + Canada Dec 2025 + AML/WB)</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2026-09-04">4 September 2026</time> — Cross-jurisdiction refresh (US SST + Canada Dec 2025 + AML/WB)</h2>
+      <ul>
         <li><strong>Pages:</strong> <a href="/sanctions#timeline">Sanctions timeline</a>; <a href="/faq#cross-border">FAQ Q18–Q19</a>; <a href="/sectors/aml-cft-kyc">AML / CFT / KYC</a>; <a href="/sectors/banking">Banking</a>; Figures review date; <a href="/references#foreign-us-sst">References — US SST</a>.</li>
         <li><strong>Summary:</strong> U.S. State Sponsor of Terrorism rescission (24 Aug 2026) as foreign overlay; Canada Dec 2025 State Immunity / HTS delisting with Canada.ca primary; WB FS IDA AML/FIU capacity cross-link without claiming FATF grey-list exit. Schedule 1 as-announced Feb 2026 counts unchanged.</li>
-        <li><strong>Sources:</strong> <a href="https://www.federalregister.gov/documents/2026/08/31/2026-17653/rescission-of-the-state-sponsor-of-terrorism-determination-regarding-syria" target="_blank" rel="noopener noreferrer">Federal Register SST</a>; <a href="https://www.state.gov/releases/office-of-the-spokesperson/2026/07/initiating-rescission-process-of-syrias-designation-as-a-state-sponsor-of-terrorism" target="_blank" rel="noopener noreferrer">State Jul 2026</a>; <a href="https://www.canada.ca/en/global-affairs/news/2025/12/canada-announces-measures-related-to-syria.html" target="_blank" rel="noopener noreferrer">Canada.ca 5 Dec 2025</a>; <a href="https://gazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors251-eng.html" target="_blank" rel="noopener noreferrer">SOR/2025-251</a>; <a href="https://www.worldbank.org/en/news/press-release/2026/08/07/syria-world-bank-approves-us-100-million-grant-for-financial-sector-modernization" target="_blank" rel="noopener noreferrer">WB FS 7 Aug 2026</a>.</li>
+        <li><strong>Sources:</strong> <a href="https://www.federalregister.gov/documents/2026/08/31/2026-17653/rescission-of-the-state-sponsor-of-terrorism-determination-regarding-syria" target="_blank" rel="noopener">US notice ending the terrorism-sponsor designation, Aug 2026</a>; <a href="https://www.state.gov/releases/office-of-the-spokesperson/2026/07/initiating-rescission-process-of-syrias-designation-as-a-state-sponsor-of-terrorism" target="_blank" rel="noopener">US State Department notice, 8 July 2026</a>; <a href="https://www.canada.ca/en/global-affairs/news/2025/12/canada-announces-measures-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada announcement, 5 Dec 2025</a>; <a href="https://gazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors251-eng.html" target="_blank" rel="noopener">Canada Gazette, state supporters of terrorism order, Dec 2025</a>; <a href="https://www.worldbank.org/en/news/press-release/2026/08/07/syria-world-bank-approves-us-100-million-grant-for-financial-sector-modernization" target="_blank" rel="noopener">World Bank, financial sector grant, 7 Aug 2026</a>.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-08-08">8 August 2026</time> — Homepage economic-access refresh</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2026-08-08">8 August 2026</time> — Homepage economic-access refresh</h2>
+      <ul>
         <li><strong>Pages:</strong> <a href="/">Home</a>; light CSS hero tweak.</li>
         <li><strong>Summary:</strong> Economic-access research hub framing; removed sanctions KPI strip from first viewport; Research you can use cards; Start here leads with Sectors; legal baseline below fold.</li>
         <li><strong>Sources:</strong> Existing GAC announcement links in legal baseline.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-08-08">8 August 2026</time> — WB Financial Sector Modernization $100M</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2026-08-08">8 August 2026</time> — WB Financial Sector Modernization $100M</h2>
+      <ul>
         <li><strong>Pages:</strong> <a href="/figures#wb-ida">Figures — WB IDA</a> (fifth row); banking brief; References.</li>
         <li><strong>Summary:</strong> Promoted US$100M Financial Sector Modernization grant (Board 6 Aug / PR 7 Aug 2026) from pipeline to confirmed. Not SWIFT reconnect; not Canadian bank clearance. Railway remains pipeline.</li>
-        <li><strong>Sources:</strong> <a href="https://www.worldbank.org/en/news/press-release/2026/08/07/syria-world-bank-approves-us-100-million-grant-for-financial-sector-modernization" target="_blank" rel="noopener noreferrer">World Bank, 7 August 2026</a>.</li>
+        <li><strong>Sources:</strong> <a href="https://www.worldbank.org/en/news/press-release/2026/08/07/syria-world-bank-approves-us-100-million-grant-for-financial-sector-modernization" target="_blank" rel="noopener">World Bank, financial sector grant, 7 Aug 2026</a>.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-08-08">8 August 2026</time> — World Bank IDA grants on Figures</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2026-08-08">8 August 2026</time> — World Bank IDA grants on Figures</h2>
+      <ul>
         <li><strong>Pages:</strong> <a href="/figures#wb-ida">Figures — WB IDA</a>; WASH and contribution notes; banking cross-link; References.</li>
         <li><strong>Summary:</strong> Board-approved IDA grants table (electricity $146M; PFM $20M; water $150M; health $75M). $216bn remains a cost frame. Financial-sector ~$100M held pending WB primary.</li>
         <li><strong>Sources:</strong> World Bank press releases; WB Syria country page; Finances One.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-07-23">23 July 2026</time> — Mega-projects &amp; bids research brief</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2026-07-23">23 July 2026</time> — Mega-projects &amp; bids research brief</h2>
+      <ul>
         <li><strong>Pages:</strong> <a href="/sectors/mega-projects">Mega-projects &amp; bids</a> (new); Sectors hub; banking, energy, telecom, real-estate, contribution, investment, FAQ cross-links; Tools/Support sector field; References.</li>
         <li><strong>Summary:</strong> Ranked deals that have actually started (ops / CapEx / concession / tender / MoU). Investor Guides for sector-context paraphrase only — not deal evidence. Dropped ceremony MoUs, Starlink, TAV≠energy, WB $216bn-as-deal.</li>
         <li><strong>Sources:</strong> DP World; AD Ports; SANA; Tadawul; Reuters; AP; skeptic secondary (WINEP / Forbes / ARI); WB cost frame; <em>Doing Business in Syria</em> attribution.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-07-23">23 July 2026</time> — Compliance audit fixes</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2026-07-23">23 July 2026</time> — Compliance audit fixes</h2>
+      <ul>
         <li><strong>Pages:</strong> sitewide footers; Tools; Home; Sanctions; FAQ; Privacy; 404; gate docs; CI.</li>
         <li><strong>Summary:</strong> Removed developer roadmap copy; definitive independent-research / not-currently-charity footer; Changelog on all Trust footers; renamed Screening assistant; OFAC/foreign-regime callouts; Privacy Formspree/Vercel + cross-border disclosure.</li>
         <li><strong>Sources:</strong> GAC Essential information; existing GoC baseline.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-07-22">22 July 2026</time> — AML / CFT / KYC decision brief</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2026-07-22">22 July 2026</time> — AML / CFT / KYC decision brief</h2>
+      <ul>
         <li><strong>Pages:</strong> <a href="/sectors/aml-cft-kyc">AML / CFT / KYC</a> (new); Sectors hub; banking, compliance, FAQ Q16/Q23, investment, contribution cross-links; Tools/Support sector field; References.</li>
         <li><strong>Summary:</strong> Canadian-first obligations &amp; friction briefing (SEMA ≠ AML ≠ CFT; GAC FAQ bankability; FATF grey list; KYC/BO; checklist). Distinct from RegTech compliance tooling.</li>
         <li><strong>Sources:</strong> GAC FAQ / Essential information; SOR/2026-23; PCMLTFA / PCMLTFR; Criminal Code s. 83.03; FINTRAC; FATF; EU/UK overlay; Cassels labelled secondary.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-07-22">22 July 2026</time> — Sectors PR2: compliance, agri-food, WASH briefs</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2026-07-22">22 July 2026</time> — Sectors PR2: compliance, agri-food, WASH briefs</h2>
+      <ul>
         <li><strong>Pages:</strong> <a href="/sectors/compliance">Compliance</a>, <a href="/sectors/agri-food">Agri-food</a>, <a href="/sectors/wash">WASH</a>; Sectors hub; contribution ranking links; Tools/Support sector fields.</li>
         <li><strong>Summary:</strong> Dedicated briefs for contribution ranks #3, #5, and #7; banking cross-link to compliance tooling; no SWIFT-reconnect claim; agri chemicals diligence; WASH via World Bank infrastructure demand class.</li>
         <li><strong>Sources:</strong> GAC / SOR; FAO GIEWS; World Bank; StatCan (Daily + 16-511 taxonomy); Cassels labelled secondary.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-07-22">22 July 2026</time> — Contribution ranking (research-report ingest)</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2026-07-22">22 July 2026</time> — Contribution ranking (research-report ingest)</h2>
+      <ul>
         <li><strong>Pages:</strong> <a href="/sectors/contribution">Contribution ranking</a> (new); <a href="/sectors">Sectors hub</a>; energy, telecom, and real-estate briefs enriched; References.</li>
         <li><strong>Summary:</strong> Ranked research on where Canadians may contribute (method + top 7 + dropped claims); power-first energy cites (World Bank / StatCan); telecom SOR monitoring-data repeal; construction demand via WB residential/non-res splits. Agri, WASH, and compliance tooling briefs still forthcoming.</li>
         <li><strong>Sources:</strong> World Bank; StatCan; FAO GIEWS; GAC / SOR/2026-23; Cassels and Reuters as labelled secondary.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-07-22">22 July 2026</time> — Canadian investment lens under Sectors</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2026-07-22">22 July 2026</time> — Canadian investment lens under Sectors</h2>
+      <ul>
         <li><strong>Pages:</strong> <a href="/sectors/investment">Investment (2026)</a> (new); <a href="/sectors">Sectors hub</a>; FAQ Q13 cross-link; CI smoke checks.</li>
         <li><strong>Summary:</strong> Canadian-first investment briefing ingested under Sectors: SEMA easing, residual listings, lawful ≠ processable, sector cross-links, local-law market-entry caveats (no tax % / no DTA claim), checklist + short investor FAQ.</li>
         <li><strong>Sources:</strong> GAC Syria; SOR/2011-114; Canada Gazette SOR/2026-23; February 2026 GAC announcements; secondary Investor Guides (paraphrase + attribution only).</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-07-22">22 July 2026</time> — Canadians doing business with Syria FAQ</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2026-07-22">22 July 2026</time> — Canadians doing business with Syria FAQ</h2>
+      <ul>
         <li><strong>Pages:</strong> <a href="/faq">FAQ</a> (new); sitewide nav/footer; Home “Start here”; FAQ accordion styles; CI smoke checks.</li>
         <li><strong>Summary:</strong> Twenty-five questions on SEMA easing, Schedule 1 / delistings, trade and services, investment caveats, banking friction (lawful ≠ bankable), cross-border analysis, NGO vs commercial, and compliance — with primary GoC citations; not legal clearance.</li>
         <li><strong>Sources:</strong> GAC Syria; SOR/2011-114; Canada Gazette SOR/2026-23; February 2026 GAC news release and backgrounder; GAC sanctions guidance.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-07-19">19 July 2026</time> — Tools/Support economic sector field + public changelog</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2026-07-19">19 July 2026</time> — Tools/Support economic sector field + public changelog</h2>
+      <ul>
         <li><strong>Pages:</strong> Tools, Support, site script, this changelog, About, References.</li>
         <li><strong>Summary:</strong> Harmonized audience Segment values; added required Economic sector field aligned to Investor Guide sectors (banking, energy, telecom, real estate, humanitarian, cross-cutting); Tools results link to related sector briefs; Support intake includes sector; published this change log.</li>
         <li><strong>Sources:</strong> GAC / SOR unchanged as legal baseline; secondary Investor Guides remain paraphrase-only.</li>
       </ul>
     </article>
 
-    <article class="panel" style="margin-top:16px">
-      <h3><time datetime="2026-07-19">19 July 2026</time> — Business sector briefs (guides reuse)</h3>
-      <ul class="small">
+    <article>
+      <h2><time datetime="2026-07-19">19 July 2026</time> — Business sector briefs (guides reuse)</h2>
+      <ul>
         <li><strong>Pages:</strong> <a href="/sectors">Sectors hub</a>; banking, energy, telecom, and real-estate briefs; References (Secondary — US).</li>
         <li><strong>Summary:</strong> Canadian-first sector briefs; paraphrase + attribution for State-funded <em>Doing Business in Syria</em> Investor Guides; no guide PDFs on the public site.</li>
         <li><strong>Sources:</strong> GAC Syria sanctions, SOR/2011-114, February 2026 GAC announcements; secondary Investor Guides (April 2026).</li>
       </ul>
     </article>
 
-    <p class="small links" style="margin-top:28px"><a href="/about#research">Methodology</a> · <a href="/references">References</a></p>
+    <section><p class="links"><a class="tap" href="/about#research">How we research</a> · <a class="tap" href="/references">References</a></p></section>
+    </div>
   </main>
 
-  <footer>
+  <!-- footer -->
+  <footer class="site-footer">
     <div class="wrap">
       <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">SyriaInsight</div>
+          <p>An independent research initiative on Canada–Syria sanctions and economic access. It is not currently a CRA-registered charity (CRA is the Canada Revenue Agency).</p>
+        </div>
         <div>
-          <div class="footer-brand">SyriaInsight.ca</div>
-          <p class="small">Public-interest research on Canada–Syria sanctions and economic access. SyriaInsight.ca is an independent research initiative and is not currently a CRA-registered charity.</p>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="/sectors">Sectors</a></li>
+            <li><a href="/sanctions">Sanctions</a></li>
+            <li><a href="/figures">Figures</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/glossary">Glossary</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Explore</strong>
-          <a href="/sanctions">Sanctions landscape</a>
-          <a href="/faq">FAQ</a>
-          <a href="/tools">Screening assistant</a>
-          <a href="/figures">Syria in Figures</a>
-          <a href="/support">Request support</a>
+        <div>
+          <h2>Get help</h2>
+          <ul>
+            <li><a href="/tools">Screening assistant</a></li>
+            <li><a href="/support">Request support</a></li>
+            <li><a href="mailto:hello@syriainsight.ca">Email us</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Trust</strong>
-          <a href="/about">Methodology</a>
-          <a href="/privacy">Privacy</a>
-          <a href="/references">References</a>
-          <a href="/changelog">Changelog</a>
+        <div>
+          <h2>How we work</h2>
+          <ul>
+            <li><a href="/about">Methodology</a></li>
+            <li><a href="/references">References</a></li>
+            <li><a href="/changelog">Changelog</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer-legal">
-        Informational guidance only — not legal advice; no lawyer–client relationship.
-        Content last reviewed: <time datetime="2027-01-01">1 January 2027</time>.
-        Prefer primary sources: Global Affairs Canada, Justice Laws, and Canada Gazette.
+        <p><strong>Not legal advice.</strong> SyriaInsight publishes research to support decisions. It does not clear transactions, confirm that a bank will process them, or create a lawyer–client relationship. Check official Government of Canada sources and speak to qualified counsel before you act.</p>
+        <p>Last reviewed <time datetime="2027-01-01">1 January 2027</time>.</p>
       </div>
     </div>
   </footer>
+
+  <dialog class="search" id="search" aria-label="Search the site">
+    <div class="search-bar">
+      <label for="searchInput">Search SyriaInsight
+        <input id="searchInput" type="text" inputmode="search" autocomplete="off" enterkeyhint="search"/>
+      </label>
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg></button>
+    </div>
+    <p class="search-status" id="searchStatus" role="status"></p>
+    <ul class="search-results" id="searchResults"></ul>
+  </dialog>
+  <!-- /footer -->
+  <script src="/js/search-index.js"></script>
   <script src="/js/site.js"></script>
 </body>
 </html>

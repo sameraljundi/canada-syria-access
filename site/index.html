@@ -22,7 +22,7 @@
   <meta name="twitter:image" content="https://syriainsight.ca/images/share.png"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="darkreader-lock"/>
-  <meta name="theme-color" content="#f4f6f7"/>
+  <meta name="theme-color" content="#ffffff"/>
   <script>
     (function () {
       var d = document.documentElement, t;
@@ -32,9 +32,8 @@
       d.dataset.theme = t;
     })();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="preload" href="/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/css/styles.css"/>
   <script type="application/ld+json">
 {
@@ -66,156 +65,217 @@
   </script>
 </head>
 <body>
-  <div class="disclaimer-bar"><div class="wrap"><strong>Not legal advice.</strong> Public research and decision-support only. Verify against official Government of Canada sources and consult qualified counsel for transactions.</div></div>
-  <header>
-    <div class="wrap top">
+  <!-- header -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
       <a class="brand" href="/">
-        <div class="logo" aria-hidden="true">SI</div>
-        <div>
-          <div class="brand-name">SyriaInsight</div>
-          <div class="meta">Canada–Syria Sanctions &amp; Economic Access</div>
-        </div>
+        <span class="brand-mark" aria-hidden="true">SI</span>
+        <span>
+          <span class="brand-name">SyriaInsight</span>
+          <span class="brand-sub">Canada–Syria sanctions and economic access</span>
+        </span>
       </a>
-      <nav id="siteNav" aria-label="Primary">
-        <a href="/" aria-current="page">Home</a>
-        <a href="/sanctions">Sanctions</a>
-        <a href="/faq">FAQ</a>
-        <a href="/sectors">Sectors</a>
-        <a href="/tools">Tools</a>
-        <a href="/figures">Figures</a>
-        <a href="/support">Support</a>
-        <a href="/about">About</a>
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <ul>
+          <li><a href="/sectors">Sectors</a></li>
+          <li><a href="/sanctions">Sanctions</a></li>
+          <li><a href="/tools">Tools</a></li>
+          <li><a href="/figures">Figures</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+        <a class="btn" href="/support">Support</a>
       </nav>
-      <button type="button" class="toggle" id="themeBtn" aria-label="Switch theme"><span class="to-dark">Dark</span><span class="to-light">Light</span></button>
-      <button type="button" class="toggle menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <button type="button" class="icon-btn" id="searchBtn" aria-label="Search the site" title="Search the site"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-search"/></svg></button>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Switch theme">
+        <svg class="icon i-moon" aria-hidden="true"><use href="/images/icons.svg#i-moon"/></svg>
+        <svg class="icon i-sun" aria-hidden="true"><use href="/images/icons.svg#i-sun"/></svg>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <svg class="icon i-open" aria-hidden="true"><use href="/images/icons.svg#i-menu"/></svg>
+        <svg class="icon i-close" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg>
+      </button>
     </div>
   </header>
+  <!-- /header -->
 
-  <main>
+  <main id="main">
     <section class="hero wrap">
-      <p class="eyebrow">SyriaInsight.ca</p>
-      <h1>Canada–Syria economic access, with clear residual risk</h1>
-      <p class="lead">Research on where Canadian-facing activity may emerge after SEMA easing — sectors, deals, banking friction, and official Canadian rules. Not clearance.</p>
-      <div class="cta">
-        <a class="btn primary" href="/sectors">Explore sectors</a>
-        <a class="btn" href="/tools">Use the screening assistant</a>
+      <div class="hero-grid">
+        <div>
+          <h1><span>Canada has eased its Syria sanctions.</span> <span>Check what still applies to you.</span></h1>
+          <p class="lead">SyriaInsight is independent research for Canadian investors, banks, non-governmental organizations (NGOs) and policy teams. It explains the current rules in plain language and links to the official sources.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-large" href="/tools">Check your case</a>
+            <a class="btn btn-large" href="/faq">Read the FAQ</a>
+          </div>
+          <p class="hero-note">Five questions, answered in your browser. Your answers are not sent to us.</p>
+        </div>
+
+        <section class="figures" aria-labelledby="figures-title">
+          <div class="figures-head">
+            <div class="figures-title">
+              <h2 id="figures-title">Who Canada still sanctions</h2>
+              <p class="reviewed">Counts reviewed <time datetime="2027-01-01">1 January 2027</time></p>
+            </div>
+            <p>Schedule 1 is the list of people and organizations that Canadians generally may not deal with. Each square is one name.</p>
+          </div>
+          <dl>
+            <div class="count">
+              <dt>individuals on Schedule 1</dt>
+              <dd>230</dd>
+              <dd class="marks" aria-hidden="true"><svg viewBox="0 0 397 57" class="filled"><line x2="397" y1="3.5" y2="3.5"/><line x2="397" y1="13.5" y2="13.5"/><line x2="397" y1="23.5" y2="23.5"/><line x2="397" y1="33.5" y2="33.5"/><line x2="397" y1="43.5" y2="43.5"/><line x2="297" y1="53.5" y2="53.5"/></svg></dd>
+            </div>
+            <div class="count">
+              <dt>entities on Schedule 1</dt>
+              <dd>32</dd>
+              <dd class="marks" aria-hidden="true"><svg viewBox="0 0 397 7" class="filled"><line x2="317" y1="3.5" y2="3.5"/></svg></dd>
+            </div>
+            <div class="count count-removed">
+              <dt>entities removed from the list (delisted)</dt>
+              <dd>24</dd>
+              <dd class="marks" aria-hidden="true"><svg viewBox="0 0 397 7" class="hollow"><path d="m.6 .6h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8zm10 0h5.8v5.8h-5.8z"/></svg></dd>
+            </div>
+          </dl>
+          <p class="figures-note">Counts as announced on 18 February 2026. Names can be added or removed, so check the current list before you act.</p>
+          <ul class="source-list" aria-label="Sources">
+            <li><a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener">Current Schedule 1, Justice Laws<svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-external"/></svg></a></li>
+            <li><a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada announcement, Feb 2026<svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-external"/></svg></a></li>
+            <li><a href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Names of the delisted entities, Feb 2026<svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-external"/></svg></a></li>
+          </ul>
+        </section>
       </div>
-      <p class="updated">Content last reviewed: <time datetime="2026-08-08">8 August 2026</time></p>
+      <p class="limits">Research and decision support only. It is not legal advice or clearance, and a bank may still refuse a lawful payment.</p>
     </section>
 
-    <section class="wrap">
+    <section class="section wrap" aria-labelledby="paths-title">
       <div class="section-head">
-        <h2>Who this is for</h2>
-        <p>Built around the jobs Canadian institutions actually need to complete.</p>
+        <h2 id="paths-title">Start with your role</h2>
+        <p class="plain"><strong>In plain terms:</strong> pick the one closest to yours. Each link opens the page with your first task.</p>
       </div>
-      <div class="grid-4">
-        <article class="audience"><span class="badge">Investors</span><h3>Scope sectors and deal stage</h3><p class="small">Rank contribution lanes, check mega-deal realism, and pressure-test bankability before capital moves.</p></article>
-        <article class="audience"><span class="badge">Banks</span><h3>Process or escalate</h3><p class="small">Frame onboarding and payment review with SEMA, AML/CFT, and institutional-policy context — lawful ≠ processable.</p></article>
-        <article class="audience"><span class="badge">NGOs</span><h3>Move aid and recovery funds</h3><p class="small">Use checklists and triage support to reduce avoidable banking refusals on recovery work.</p></article>
-        <article class="audience"><span class="badge">Policy</span><h3>Track access and residual risk</h3><p class="small">Monitor how Canadian easing interacts with listings, foreign overlays, and operational bottlenecks.</p></article>
-      </div>
+      <ul class="paths">
+        <li><a class="path" href="/sectors/investment#checklist">
+          <h3>Investors</h3>
+          <p>Find out whether a deal is allowed, and whether it can be paid for.</p>
+          <span class="path-go">Use the investor checklist<svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-arrow"/></svg></span>
+        </a></li>
+        <li><a class="path" href="/sectors/aml-cft-kyc">
+          <h3>Banks</h3>
+          <p>Decide whether to process, escalate or decline a client or payment.</p>
+          <span class="path-go">Open the due-diligence brief<svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-arrow"/></svg></span>
+        </a></li>
+        <li><a class="path" href="/faq#ngo">
+          <h3>NGOs</h3>
+          <p>Plan aid and recovery transfers that are less likely to be refused.</p>
+          <span class="path-go">Read the NGO answers<svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-arrow"/></svg></span>
+        </a></li>
+        <li><a class="path" href="/sanctions#timeline">
+          <h3>Policy</h3>
+          <p>Follow what Canada and the United States changed, and what they kept.</p>
+          <span class="path-go">See the timeline since 2025<svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-arrow"/></svg></span>
+        </a></li>
+      </ul>
     </section>
 
-    <section class="wrap">
+    <section class="section wrap" aria-labelledby="checks-title">
       <div class="section-head">
-        <h2>Research you can use</h2>
-        <p>Published briefs — demand, deals, diligence, and institutional financing. Not investment advice.</p>
+        <h2 id="checks-title">Three checks before money or goods move</h2>
+        <p class="plain"><strong>In plain terms:</strong> something can be legal in Canada and still fail, because other countries and your own bank set their own rules.</p>
       </div>
-      <div class="grid-2">
-        <a class="panel" href="/sectors/contribution" style="text-decoration:none;color:inherit">
-          <h3>Contribution ranking</h3>
-          <p class="small">Where Syrian recovery demand, Canadian capability, and post–February 2026 SEMA room may align.</p>
-        </a>
-        <a class="panel" href="/sectors/mega-projects" style="text-decoration:none;color:inherit">
-          <h3>Mega-projects &amp; bids</h3>
-          <p class="small">Deals that have actually started — ops, CapEx, concessions, awards, and live tenders. Started ≠ de-risked.</p>
-        </a>
-        <a class="panel" href="/sectors" style="text-decoration:none;color:inherit">
-          <h3>Sector briefs</h3>
-          <p class="small">Banking, energy, telecom, real estate, agri-food, WASH, compliance tooling, and more.</p>
-        </a>
-        <a class="panel" href="/figures#wb-ida" style="text-decoration:none;color:inherit">
-          <h3>World Bank IDA grants</h3>
-          <p class="small">Board-approved IDA financing after arrears clearance — cost frames and grants, not Canadian clearance.</p>
-        </a>
-        <a class="panel" href="/sectors/aml-cft-kyc" style="text-decoration:none;color:inherit">
-          <h3>AML / CFT / KYC</h3>
-          <p class="small">SEMA ≠ AML ≠ CFT; FATF grey-list friction; practical diligence for Canadian parties.</p>
-        </a>
-        <a class="panel" href="/sectors/investment" style="text-decoration:none;color:inherit">
-          <h3>Investment lens</h3>
-          <p class="small">Canadian-first checklist on SEMA easing, Schedule 1, and lawful ≠ bankable.</p>
-        </a>
-      </div>
+      <ol class="checks">
+        <li class="check">
+          <h3>Canadian law</h3>
+          <p>In February 2026 Canada repealed most of its Syria bans on trade, investment and financial services under the Special Economic Measures Act (SEMA). Dealing with anyone on Schedule 1 is still prohibited unless an exception or permit applies. Controls on certain chemicals also remain.</p>
+          <a class="check-link" href="/sanctions#eased">What Canada eased and kept</a>
+        </li>
+        <li class="check">
+          <h3>Other countries’ laws</h3>
+          <p>The United States, European Union and United Kingdom run their own sanctions. The US has ended most of its Syria program, but some listed names and export controls remain. They can reach a Canadian deal through a supplier, a partner or a US-dollar payment.</p>
+          <a class="check-link" href="/sanctions#us-overlay">What US rules still cover</a>
+        </li>
+        <li class="check">
+          <h3>Your bank</h3>
+          <p>A bank can refuse a lawful payment because of its own policy, or its duties on anti-money-laundering (AML) and counter-terrorist financing (CFT). Ask early whether it will handle your payment route.</p>
+          <a class="check-link" href="/faq#q16">Why banks refuse lawful payments</a>
+        </li>
+      </ol>
+      <p class="aside-note">Parliament renamed SEMA in December 2026. It is now the Global Sanctions and Special Economic Measures Act. This site keeps the familiar short form.</p>
     </section>
 
-    <section class="wrap">
+    <section class="section wrap" aria-labelledby="briefs-title">
       <div class="section-head">
-        <h2>Start here</h2>
-        <p>Three solid paths for a first visit.</p>
+        <h2 id="briefs-title">Research briefs</h2>
+        <p class="plain"><strong>In plain terms:</strong> longer reading on where recovery work is happening, who is paying for it, and where Canadians could fit in.</p>
       </div>
-      <div class="grid-3">
-        <a class="panel" href="/sectors" style="text-decoration:none;color:inherit">
-          <h3>Sectors &amp; economic access</h3>
-          <p class="small">Hub for contribution ranking, mega-projects, sector briefs, and investment context.</p>
-        </a>
-        <a class="panel" href="/tools" style="text-decoration:none;color:inherit">
-          <h3>Screening assistant</h3>
-          <p class="small">A rule-based first pass with explicit limits and official source links — not legal clearance.</p>
-        </a>
-        <a class="panel" href="/sanctions" style="text-decoration:none;color:inherit">
-          <h3>Sanctions landscape</h3>
-          <p class="small">What Canada eased, what remains listed, and how foreign regimes still bind.</p>
-        </a>
-      </div>
-    </section>
-
-    <section class="wrap" style="margin-bottom:48px">
-      <div class="section-head">
-        <h2>Legal baseline</h2>
-        <p>Announcement snapshot — not a live list scrape. Re-check official sources before acting.</p>
-      </div>
-      <div class="callout">
-        <strong>As announced February 2026:</strong> <strong>32</strong> entities and <strong>230</strong> individuals remained on Schedule 1; <strong>24</strong> entities were delisted; broad sectoral trade/investment/services prohibitions were repealed.
-        <a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">GAC news</a> ·
-        <a href="/sanctions">Sanctions landscape</a> ·
-        <a href="/figures">Syria in Figures</a>
-      </div>
+      <ul class="briefs">
+        <li><a class="brief" href="/sectors/contribution"><h3>Where Canadians could contribute</h3><p>Seven sectors ranked by recovery need and Canadian capability.</p><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-arrow"/></svg></a></li>
+        <li><a class="brief" href="/sectors/mega-projects"><h3>Mega-projects and tenders</h3><p>Which large deals are operating, which are signed, and which are only announced.</p><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-arrow"/></svg></a></li>
+        <li><a class="brief" href="/sectors/banking"><h3>Banking and payments</h3><p>Payment routes, remittances and why transfers stall.</p><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-arrow"/></svg></a></li>
+        <li><a class="brief" href="/sectors/energy"><h3>Energy and power</h3><p>Supply gaps, repair work and the risks of taking part.</p><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-arrow"/></svg></a></li>
+        <li><a class="brief" href="/figures#wb-ida"><h3>World Bank grants</h3><p>Five grants approved since June 2025, worth US$491 million in total.</p><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-arrow"/></svg></a></li>
+        <li><a class="brief" href="/sectors"><h3>All sector briefs</h3><p>Telecom, real estate, agri-food, water and compliance tools.</p><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-arrow"/></svg></a></li>
+      </ul>
     </section>
   </main>
 
-  <footer>
+
+  <!-- footer -->
+  <footer class="site-footer">
     <div class="wrap">
       <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">SyriaInsight</div>
+          <p>An independent research initiative on Canada–Syria sanctions and economic access. It is not currently a CRA-registered charity (CRA is the Canada Revenue Agency).</p>
+        </div>
         <div>
-          <div class="footer-brand">SyriaInsight.ca</div>
-          <p class="small">Public-interest research on Canada–Syria sanctions and economic access. SyriaInsight.ca is an independent research initiative and is not currently a CRA-registered charity.</p>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="/sectors">Sectors</a></li>
+            <li><a href="/sanctions">Sanctions</a></li>
+            <li><a href="/figures">Figures</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/glossary">Glossary</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Explore</strong>
-          <a href="/sectors">Economic sectors</a>
-          <a href="/sectors/mega-projects">Mega-projects &amp; bids</a>
-          <a href="/sanctions">Sanctions landscape</a>
-          <a href="/faq">FAQ</a>
-          <a href="/tools">Screening assistant</a>
-          <a href="/figures">Syria in Figures</a>
-          <a href="/support">Request support</a>
+        <div>
+          <h2>Get help</h2>
+          <ul>
+            <li><a href="/tools">Screening assistant</a></li>
+            <li><a href="/support">Request support</a></li>
+            <li><a href="mailto:hello@syriainsight.ca">Email us</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Trust</strong>
-          <a href="/about">Methodology</a>
-          <a href="/privacy">Privacy</a>
-          <a href="/references">References</a>
-          <a href="/changelog">Changelog</a>
+        <div>
+          <h2>How we work</h2>
+          <ul>
+            <li><a href="/about">Methodology</a></li>
+            <li><a href="/references">References</a></li>
+            <li><a href="/changelog">Changelog</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer-legal">
-        Informational guidance only — not legal advice; no lawyer–client relationship.
-        Content last reviewed: <time datetime="2026-08-08">8 August 2026</time>.
-        Prefer primary sources: Global Affairs Canada, Justice Laws, and Canada Gazette.
+        <p><strong>Not legal advice.</strong> SyriaInsight publishes research to support decisions. It does not clear transactions, confirm that a bank will process them, or create a lawyer–client relationship. Check official Government of Canada sources and speak to qualified counsel before you act.</p>
+        <p>Last reviewed <time datetime="2026-08-08">8 August 2026</time>.</p>
       </div>
     </div>
   </footer>
+
+  <dialog class="search" id="search" aria-label="Search the site">
+    <div class="search-bar">
+      <label for="searchInput">Search SyriaInsight
+        <input id="searchInput" type="text" inputmode="search" autocomplete="off" enterkeyhint="search"/>
+      </label>
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg></button>
+    </div>
+    <p class="search-status" id="searchStatus" role="status"></p>
+    <ul class="search-results" id="searchResults"></ul>
+  </dialog>
+  <!-- /footer -->
+  <script src="/js/search-index.js"></script>
   <script src="/js/site.js"></script>
 </body>
 </html>

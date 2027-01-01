@@ -22,7 +22,7 @@
   <meta name="twitter:image" content="https://syriainsight.ca/images/share.png"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="darkreader-lock"/>
-  <meta name="theme-color" content="#f4f6f7"/>
+  <meta name="theme-color" content="#ffffff"/>
   <script>
     (function () {
       var d = document.documentElement, t;
@@ -32,15 +32,14 @@
       d.dataset.theme = t;
     })();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="preload" href="/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/css/styles.css"/>
   <script type="application/ld+json" id="articleData">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Banking & payments",
+  "headline": "Banking and payments",
   "description": "Why a Syria payment that is lawful in Canada can still be refused, where Syria’s banking sector stands, and which official sources to check first.",
   "url": "https://syriainsight.ca/sectors/banking",
   "mainEntityOfPage": "https://syriainsight.ca/sectors/banking",
@@ -64,143 +63,183 @@
   </script>
 </head>
 <body>
-  <div class="disclaimer-bar"><div class="wrap"><strong>Not legal advice.</strong> Public research and decision-support only. Verify against official Government of Canada sources and consult qualified counsel for transactions.</div></div>
-  <header>
-    <div class="wrap top">
+  <!-- header -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
       <a class="brand" href="/">
-        <div class="logo" aria-hidden="true">SI</div>
-        <div>
-          <div class="brand-name">SyriaInsight</div>
-          <div class="meta">Canada–Syria Sanctions &amp; Economic Access</div>
-        </div>
+        <span class="brand-mark" aria-hidden="true">SI</span>
+        <span>
+          <span class="brand-name">SyriaInsight</span>
+          <span class="brand-sub">Canada–Syria sanctions and economic access</span>
+        </span>
       </a>
-      <nav id="siteNav" aria-label="Primary">
-        <a href="/">Home</a>
-        <a href="/sanctions">Sanctions</a>
-        <a href="/faq">FAQ</a>
-        <a href="/sectors" aria-current="page">Sectors</a>
-        <a href="/tools">Tools</a>
-        <a href="/figures">Figures</a>
-        <a href="/support">Support</a>
-        <a href="/about">About</a>
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <ul>
+          <li><a href="/sectors" aria-current="page">Sectors</a></li>
+          <li><a href="/sanctions">Sanctions</a></li>
+          <li><a href="/tools">Tools</a></li>
+          <li><a href="/figures">Figures</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+        <a class="btn" href="/support">Support</a>
       </nav>
-      <button type="button" class="toggle" id="themeBtn" aria-label="Switch theme"><span class="to-dark">Dark</span><span class="to-light">Light</span></button>
-      <button type="button" class="toggle menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <button type="button" class="icon-btn" id="searchBtn" aria-label="Search the site" title="Search the site"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-search"/></svg></button>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Switch theme">
+        <svg class="icon i-moon" aria-hidden="true"><use href="/images/icons.svg#i-moon"/></svg>
+        <svg class="icon i-sun" aria-hidden="true"><use href="/images/icons.svg#i-sun"/></svg>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <svg class="icon i-open" aria-hidden="true"><use href="/images/icons.svg#i-menu"/></svg>
+        <svg class="icon i-close" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg>
+      </button>
     </div>
   </header>
+  <!-- /header -->
 
-  <main class="wrap page-hero">
-    <section class="hero">
-      <p class="eyebrow"><a href="/sectors">Sectors</a> · Banking &amp; payments</p>
-      <h1>Banking &amp; payments</h1>
-      <p class="lead">Canadian sanctions and bankability first; market context second. This brief is not legal advice and is not bankable clearance for any transaction.</p>
-      <p class="updated">Last reviewed: <time datetime="2027-01-01">1 January 2027</time> · U.S. overlay refresh · Sham Cash licensing colour</p>
+  <main id="main">
+    <section class="page-hero wrap">
+      <p class="crumb"><a class="tap" href="/sectors">All sector briefs</a></p>
+      <h1>Banking and payments</h1>
+      <p class="plain"><strong>In plain terms:</strong> Canada no longer bans most financial services with Syria. Money can still get stuck, because each bank makes its own decision.</p>
+      <p class="updated">Last reviewed <time datetime="2027-01-01">1 January 2027</time>.</p>
+      <p class="limits">Research only. It is not legal advice, and it does not clear any transaction.</p>
+      <nav class="anchor-nav" aria-label="On this page">
+        <a href="#rules">Canadian rules</a>
+        <a href="#market">The market</a>
+        <a href="#wallets">Digital wallets</a>
+        <a href="#capacity">Support for banks</a>
+        <a href="#sources">Sources</a>
+      </nav>
     </section>
 
-    <div class="callout">
-      <strong>Disclaimer:</strong> Informational research only. It does not interpret SOR/2011-114 for your facts, clear a payment, or replace counsel, compliance, or bank KYC decisions.
+    <div class="wrap inner">
+    <section id="rules">
+      <div class="section-head">
+        <h2>Canadian rules first</h2>
+        <p class="plain"><strong>In plain terms:</strong> the broad ban is gone. The sanctions list, your bank’s policy and other countries’ rules still apply.</p>
+      </div>
+      <ul>
+        <li>Canada repealed its broad bans in February 2026 and kept a list of sanctioned people and organizations, called Schedule 1. Check everyone involved against the current list. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, Syria sanctions</a>; <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener">Justice Laws, Syria Regulations and Schedule 1</a></li>
+        <li>In February 2026, 32 entities and 230 individuals remained on the list, and 24 entities were removed to help recovery. Check again before you act. <a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada announcement, Feb 2026</a></li>
+        <li>A lawful payment can still fail because of a bank between the two countries, money-laundering checks or another country’s rules (our analysis). Global Affairs Canada says institutions may block payments because of sanctions or their own policy. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/faq.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, sanctions FAQ</a></li>
+        <li>The main US sanctions program has ended, the Caesar Act was repealed on 18 December 2025, and the US ended Syria’s designation as a state sponsor of terrorism on 24 August 2026. This may make some banks more willing to handle US-dollar payments. Names still on US lists, and bank policy, still apply. None of this obliges a bank to process a payment. <a href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener">US State Department, Syria sanctions</a>; <a href="https://www.federalregister.gov/documents/2026/08/31/2026-17653/rescission-of-the-state-sponsor-of-terrorism-determination-regarding-syria" target="_blank" rel="noopener">US notice ending the terrorism-sponsor designation, Aug 2026</a></li>
+      </ul>
+      <p>Start with <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-directives.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, sanctions guidance</a> and the <a href="/tools">screening assistant</a>. The <a href="/sectors/aml-cft-kyc">due-diligence brief</a> explains what banks must check, and the <a href="/sectors/compliance">compliance tools brief</a> covers software and records. If your payment relates to a port or another large project, check <a href="/sectors/mega-projects">how far that project has got</a>.</p>
+    </section>
+
+    <section id="market">
+      <div class="section-head">
+        <h2>What the market looks like</h2>
+        <p class="plain"><strong>In plain terms:</strong> Syrian banks are small, lending is limited, and sending money in or out is the hardest part.</p>
+      </div>
+      <ul>
+        <li>Banks lend little compared with demand. Many people and businesses still lack accounts, ways to receive money from abroad, and working capital.</li>
+        <li>Karam Shaar Advisory says the combined capital of Syria’s private banks is about that of one mid-sized regional bank in Jordan or Tunisia. That limits how much development they can finance. <a href="https://karamshaar.com/our-work/blog/can-syrias-private-banks-actually-shoulder-the-burden-of-financing-economic-development/" target="_blank" rel="noopener">Karam Shaar Advisory, Syria’s private banks, 31 March 2026</a></li>
+        <li>Near-term openings are more often in small loans, financial technology, compliance tools and partnerships than in new full-service banks.</li>
+        <li>Links to foreign banks, cross-border payments and currency exchange are common sticking points, even where local demand is real.</li>
+        <li>An unstable currency and economy put pressure on banks and project schedules.</li>
+        <li>Good records matter as much as legal permission, because banks may decline lawful activity (our analysis). Check names and plan the payment route first.</li>
+      </ul>
+    </section>
+
+    <section id="wallets">
+      <div class="section-head">
+        <h2>Digital wallets: Sham Cash</h2>
+        <p class="plain"><strong>In plain terms:</strong> the digital wallet Sham Cash was moving toward a licence. No licence had been reported as of 31 December 2026.</p>
+      </div>
+      <p>Syria’s state news agency (SANA) reported on 31 December 2026 that Central Bank Governor Mohammad Safwat Raslan said the digital wallet Sham Cash had made progress toward a preliminary electronic-payments licence. Technical meetings were planned on the remaining legal, technical and regulatory requirements under Decision No. 1124. Finance Minister Mohammed Yisr Barnieh attended, with company representatives and the Syrian Sovereign Fund, which Raslan named as the owner. A preliminary licence would come once the requirements are met, and a final licence after that. <a href="https://sana.sy/en/economic/2372809/" target="_blank" rel="noopener">SANA, Sham Cash licence, 31 Dec 2026</a></p>
+      <p>Progress is not a licence, and it does not mean a Canadian bank will accept the wallet. Check the provider, its owner and any intermediaries first.</p>
+    </section>
+
+    <section id="capacity">
+      <div class="section-head">
+        <h2>Support for Syria’s banking system</h2>
+        <p class="plain"><strong>In plain terms:</strong> outside money is going into Syria’s payment systems and supervision. This does not reconnect Syrian banks to your bank.</p>
+      </div>
+      <ul>
+        <li><strong>World Bank.</strong> The Syria Financial Sector Modernization Project is a US$100M grant approved on 6 August 2026 and announced the next day. It pays for payment systems, the central bank and its financial intelligence unit, reviews of bank assets, and supervision. <a href="https://www.worldbank.org/en/news/press-release/2026/08/07/syria-world-bank-approves-us-100-million-grant-for-financial-sector-modernization" target="_blank" rel="noopener">World Bank, financial sector grant, 7 Aug 2026</a>. See <a href="/figures#wb-ida">all World Bank grants</a>.</li>
+        <li><strong>Central Bank of Syria.</strong> Its 2026–2030 strategy puts anti-money-laundering (AML) and counter-terrorist-financing (CFT) work, data on real owners and customer checks first. <a href="https://www.cb.gov.sy/downloads/files/1778057803.PDF" target="_blank" rel="noopener">Central Bank of Syria, strategy 2026–2030 (PDF)</a></li>
+        <li><strong>Links abroad.</strong> Some reports describe work to rebuild links with foreign banks and payment-messaging networks. Treat them as background, not as proof that payments through SWIFT (the payment-messaging network banks use) work.</li>
+        <li><strong>Grey list.</strong> The Financial Action Task Force still had Syria under increased monitoring on 30 October 2026. See the <a href="/sectors/aml-cft-kyc#grey-list">due-diligence brief</a>.</li>
+      </ul>
+      <p>We do not list ten large banking projects, because recovery here depends on institutions rather than private projects. See <a href="/sectors/mega-projects#by-sector">projects by sector</a>.</p>
+    </section>
+
+    <section id="sources">
+      <div class="section-head">
+        <h2>About the sources</h2>
+        <p class="plain"><strong>In plain terms:</strong> Canadian government sources come first. Market background comes from investor guides and research firms.</p>
+      </div>
+      <p>The market background here is paraphrased from <em>Doing Business in Syria</em>, an investor guide to the banking sector funded by the US State Department (April 2026, written by Creative Associates International and Karam Shaar Advisory Limited). It is not Canadian legal advice, and we do not host the PDF. See the <a href="https://sy.usembassy.gov/business/" target="_blank" rel="noopener">US Embassy in Syria, business page</a> and <a href="/references#secondary-us">how we use these guides</a>.</p>
+      <p>See <a class="tap" href="/references#syria-local">Syrian official sources</a> and <a class="tap" href="/references#secondary-syria-business">business research on Syria</a>.</p>
+    </section>
+
+    <section id="next">
+      <h2>Next step</h2>
+      <p>Check one payment or partnership against the main questions before you plan around it.</p>
+      <div class="hero-cta"><a class="btn btn-primary" href="/tools">Check your case</a><a class="btn" href="/support">Request support</a></div>
+    </section>
     </div>
-
-    <section style="margin-top:24px">
-      <h2>Canada first</h2>
-      <ul class="small">
-        <li>February 2026 amendments repealed broad sectoral prohibitions while retaining targeted listings under Schedule 1. Confirm counterparties against the live list. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC Syria sanctions</a>; <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener noreferrer">SOR/2011-114</a></li>
-        <li>As announced Feb 2026: 32 entities and 230 individuals remained listed; 24 entities were delisted to ease recovery-related activity — re-check before acting. <a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">GAC news release</a></li>
-        <li>Financial-services activity that is lawful under Canadian sectoral easing can still fail on correspondent banking, AML/CTF, or foreign-law exposure (operational analysis, not statute). GAC’s sanctions FAQ notes that FIs may block for sanctions <strong>or institutional policy</strong> —
-          <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/faq.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC sanctions FAQ</a>.
-          <strong>U.S. overlay:</strong> Comprehensive U.S. Syria sanctions were largely unwound after E.O. 14312; Congress repealed the Caesar Act on 18 December 2025; Syria’s State Sponsor of Terrorism designation was rescinded effective 24 August 2026. Those foreign-primary steps may ease some correspondent / USD appetite. Remaining U.S. SDN designations and bank policy still bind. This is <strong>not</strong> Canadian clearance and <strong>not</strong> a duty to process.
-          <a href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener noreferrer">U.S. State — Syria sanctions</a>;
-          <a href="https://www.federalregister.gov/documents/2026/08/31/2026-17653/rescission-of-the-state-sponsor-of-terrorism-determination-regarding-syria" target="_blank" rel="noopener noreferrer">Federal Register — SST rescission</a>.
-          Start with <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-directives.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC sanctions guidance</a> and the <a href="/tools">screening assistant</a>.
-          For obligations and grey-list framing, see the <a href="/sectors/aml-cft-kyc">AML / CFT / KYC brief</a>; for RegTech / screening workflows aimed at Canadian parties, see the <a href="/sectors/compliance">compliance tooling brief</a>.
-          Port and concession cashflows still need a processable rail — see <a href="/sectors/mega-projects">mega-projects &amp; bids</a> for deal-stage realism.</li>
-      </ul>
-    </section>
-
-    <section style="margin-top:24px">
-      <h2>Sector snapshot</h2>
-      <p class="small">Paraphrased market context for scoping only — original wording; not a reprint of the Investor Guide.</p>
-      <ul class="small">
-        <li>Intermediation is thin: limited lending relative to demand, with inclusion still low despite underlying need for accounts, remittances, and working capital.</li>
-        <li><strong>Private-bank capital scale (secondary):</strong> Karam Shaar Advisory notes that the combined capital of Syria’s private banks is on the order of a single mid-sized regional bank in Jordan or Tunisia — a structural limit on how much development finance private banks can shoulder without external rails and larger balance sheets.
-          <a href="https://karamshaar.com/our-work/blog/can-syrias-private-banks-actually-shoulder-the-burden-of-financing-economic-development/" target="_blank" rel="noopener noreferrer">Karam Shaar, 31 March 2026</a>.
-          This is market analysis, not Canadian clearance.</li>
-        <li>Near-term openings discussed in secondary research often centre on microfinance, fintech/compliance tooling, and partnerships rather than full-scale greenfield retail banks.</li>
-        <li>Correspondent access, cross-border payments, and FX convertibility remain common execution bottlenecks even when local demand is real.</li>
-        <li>Currency volatility and macro instability continue to pressure balance sheets and project timelines.</li>
-        <li>Reputation and documentation packs matter as much as legal permission: banks may decline lawful activity (analysis).</li>
-        <li>Any Canadian participant should treat list screening and payment structuring as first-order work, not afterthoughts.</li>
-      </ul>
-      <p class="small" style="margin-top:12px"><strong>Syrian payments-licensing colour (verify separately):</strong> SANA reported on <time datetime="2026-12-31">31 December 2026</time> that Central Bank of Syria Governor Mohammad Safwat Raslan said digital-wallet provider Sham Cash had made progress toward a <strong>preliminary</strong> electronic-payments operating licence. The bank planned technical meetings on outstanding legal, technical, and regulatory requirements under Decision No. 1124. Finance Minister Mohammed Yisr Barnieh attended with company representatives and the Syrian Sovereign Fund, which Raslan named as owner. The central bank aimed to issue a preliminary licence once remaining requirements were met; a final licence would follow. As of that statement, SANA did not report that a preliminary or final licence had been issued.
-        <a href="https://sana.sy/en/economic/2372809/" target="_blank" rel="noopener noreferrer">SANA, 31 December 2026</a>
-      </p>
-      <p class="small">Licensing progress is not a granted licence, not a Canadian payment-rail clearance, and not a SWIFT reconnect. Screen the provider, owner, and intermediaries before treating any Syrian wallet as a processable rail.</p>
-    </section>
-
-    <section class="panel" style="margin-top:24px">
-      <h3>Source box</h3>
-      <p class="small"><strong>Secondary source:</strong> U.S. Department of State–funded <em>Doing Business in Syria</em> Investor Guide — Banking Sector (April 2026; Creative Associates International / Karam Shaar Advisory Limited). Informational only — not Canadian legal advice. Embassy business page (when available): <a href="https://sy.usembassy.gov/business/" target="_blank" rel="noopener noreferrer">sy.usembassy.gov/business</a>. Reuse policy: <a href="/references#secondary-us">References — Secondary US</a>. Additional secondary: <a href="/references#secondary-syria-business">References — Syria business intel</a> (Karam Shaar private-banks brief).</p>
-      <p class="small"><strong>Institutional demand (World Bank IDA):</strong> Syria Financial Sector Modernization Project — <strong>US$100M</strong> IDA grant (Board 6 August 2026; PR 7 August 2026) for payments and core financial infrastructure, Central Bank / FIU capacity, asset-quality reviews, and supervisory / AML/CFT systems —
-        <a href="https://www.worldbank.org/en/news/press-release/2026/08/07/syria-world-bank-approves-us-100-million-grant-for-financial-sector-modernization" target="_blank" rel="noopener noreferrer">World Bank, 7 August 2026</a>.
-        This is Syrian-side public financing — <strong>not</strong> Canadian bank clearance and <strong>not</strong> a SWIFT reconnect. Lawful under Canadian SEMA easing still ≠ processable; see <a href="/sectors/aml-cft-kyc">AML / CFT / KYC</a>. Full IDA table: <a href="/figures#wb-ida">Figures — WB IDA</a>.
-      </p>
-      <p class="small"><strong>CBS payments licensing (Syrian primary):</strong> SANA, 31 December 2026 — Sham Cash preliminary-licence progress under Decision 1124; no licence issued on that statement. See <a href="/references#syria-local">References — Syrian local colour</a>.</p>
-      <p class="small"><strong>CBS strategy (Syrian primary):</strong> The Central Bank of Syria’s <em>Strategy 2026–2030</em> prioritises AML/CFT integrity, beneficial-ownership data, and KYC/e-KYC —
-        <a href="https://www.cb.gov.sy/downloads/files/1778057803.PDF" target="_blank" rel="noopener noreferrer">CBS strategy PDF</a> —
-        alongside World Bank FS capacity support. Secondary reporting on correspondent rebuilding / messaging-network reconnection is <strong>ops colour only</strong> — not a green-light SWIFT claim and not Canadian clearance. FATF still lists Syria under increased monitoring (30 October 2026) —
-        <a href="/sectors/aml-cft-kyc">AML / CFT / KYC</a>.
-      </p>
-      <p class="small"><strong>Why no CapEx Top 10 here:</strong> Banking recovery is institutional (IDA capacity, CBS strategy, correspondent friction) rather than a ranked list of private megas. See mega hub method note — we do not invent project rows to fill a quota.
-        <a href="/sectors/mega-projects#by-sector">mega-projects — By sector</a> ·
-        <a href="/figures#wb-ida">Figures — WB IDA</a>.
-      </p>
-      <p class="small">Further reading (research corpus, not hosted here): Investors Handbook in the same guide series.</p>
-    </section>
-
-    <section class="grid-2" style="margin-top:28px">
-      <article class="panel">
-        <h3>Next step</h3>
-        <p class="small">Run the rule-based assistant before scoping a payment or partnership.</p>
-        <p class="small links"><a href="/tools">Open screening assistant</a></p>
-      </article>
-      <article class="panel">
-        <h3>Need triage?</h3>
-        <p class="small">Informational support request — not a legal clinic.</p>
-        <p class="small links"><a href="/support">Request support</a></p>
-      </article>
-    </section>
   </main>
 
-  <footer>
+  <!-- footer -->
+  <footer class="site-footer">
     <div class="wrap">
       <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">SyriaInsight</div>
+          <p>An independent research initiative on Canada–Syria sanctions and economic access. It is not currently a CRA-registered charity (CRA is the Canada Revenue Agency).</p>
+        </div>
         <div>
-          <div class="footer-brand">SyriaInsight.ca</div>
-          <p class="small">Public-interest research on Canada–Syria sanctions and economic access. SyriaInsight.ca is an independent research initiative and is not currently a CRA-registered charity.</p>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="/sectors">Sectors</a></li>
+            <li><a href="/sanctions">Sanctions</a></li>
+            <li><a href="/figures">Figures</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/glossary">Glossary</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Explore</strong>
-          <a href="/sectors">Economic sectors</a>
-          <a href="/sanctions">Sanctions landscape</a>
-          <a href="/faq">FAQ</a>
-          <a href="/tools">Screening assistant</a>
-          <a href="/support">Request support</a>
+        <div>
+          <h2>Get help</h2>
+          <ul>
+            <li><a href="/tools">Screening assistant</a></li>
+            <li><a href="/support">Request support</a></li>
+            <li><a href="mailto:hello@syriainsight.ca">Email us</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Trust</strong>
-          <a href="/about">Methodology</a>
-          <a href="/privacy">Privacy</a>
-          <a href="/references">References</a>
-          <a href="/changelog">Changelog</a>
+        <div>
+          <h2>How we work</h2>
+          <ul>
+            <li><a href="/about">Methodology</a></li>
+            <li><a href="/references">References</a></li>
+            <li><a href="/changelog">Changelog</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer-legal">
-        Informational guidance only — not legal advice; no lawyer–client relationship.
-        Content last reviewed: <time datetime="2027-01-01">1 January 2027</time>.
-        Prefer primary sources: Global Affairs Canada, Justice Laws, and Canada Gazette.
+        <p><strong>Not legal advice.</strong> SyriaInsight publishes research to support decisions. It does not clear transactions, confirm that a bank will process them, or create a lawyer–client relationship. Check official Government of Canada sources and speak to qualified counsel before you act.</p>
+        <p>Last reviewed <time datetime="2027-01-01">1 January 2027</time>.</p>
       </div>
     </div>
   </footer>
+
+  <dialog class="search" id="search" aria-label="Search the site">
+    <div class="search-bar">
+      <label for="searchInput">Search SyriaInsight
+        <input id="searchInput" type="text" inputmode="search" autocomplete="off" enterkeyhint="search"/>
+      </label>
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg></button>
+    </div>
+    <p class="search-status" id="searchStatus" role="status"></p>
+    <ul class="search-results" id="searchResults"></ul>
+  </dialog>
+  <!-- /footer -->
+  <script src="/js/search-index.js"></script>
   <script src="/js/site.js"></script>
 </body>
 </html>

@@ -22,7 +22,7 @@
   <meta name="twitter:image" content="https://syriainsight.ca/images/share.png"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="darkreader-lock"/>
-  <meta name="theme-color" content="#f4f6f7"/>
+  <meta name="theme-color" content="#ffffff"/>
   <script>
     (function () {
       var d = document.documentElement, t;
@@ -32,15 +32,14 @@
       d.dataset.theme = t;
     })();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="preload" href="/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/css/styles.css"/>
   <script type="application/ld+json" id="articleData">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "WASH / water infrastructure services",
+  "headline": "Water, sanitation and hygiene (WASH)",
   "description": "Syria’s water and sanitation needs, World Bank funding and pipe supply, and where Canadian services may fit under the sanctions rules.",
   "url": "https://syriainsight.ca/sectors/wash",
   "mainEntityOfPage": "https://syriainsight.ca/sectors/wash",
@@ -64,132 +63,167 @@
   </script>
 </head>
 <body>
-  <div class="disclaimer-bar"><div class="wrap"><strong>Not legal advice.</strong> Public research and decision-support only. Verify against official Government of Canada sources and consult qualified counsel for transactions.</div></div>
-  <header>
-    <div class="wrap top">
+  <!-- header -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
       <a class="brand" href="/">
-        <div class="logo" aria-hidden="true">SI</div>
-        <div>
-          <div class="brand-name">SyriaInsight</div>
-          <div class="meta">Canada–Syria Sanctions &amp; Economic Access</div>
-        </div>
+        <span class="brand-mark" aria-hidden="true">SI</span>
+        <span>
+          <span class="brand-name">SyriaInsight</span>
+          <span class="brand-sub">Canada–Syria sanctions and economic access</span>
+        </span>
       </a>
-      <nav id="siteNav" aria-label="Primary">
-        <a href="/">Home</a>
-        <a href="/sanctions">Sanctions</a>
-        <a href="/faq">FAQ</a>
-        <a href="/sectors" aria-current="page">Sectors</a>
-        <a href="/tools">Tools</a>
-        <a href="/figures">Figures</a>
-        <a href="/support">Support</a>
-        <a href="/about">About</a>
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <ul>
+          <li><a href="/sectors" aria-current="page">Sectors</a></li>
+          <li><a href="/sanctions">Sanctions</a></li>
+          <li><a href="/tools">Tools</a></li>
+          <li><a href="/figures">Figures</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+        <a class="btn" href="/support">Support</a>
       </nav>
-      <button type="button" class="toggle" id="themeBtn" aria-label="Switch theme"><span class="to-dark">Dark</span><span class="to-light">Light</span></button>
-      <button type="button" class="toggle menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <button type="button" class="icon-btn" id="searchBtn" aria-label="Search the site" title="Search the site"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-search"/></svg></button>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Switch theme">
+        <svg class="icon i-moon" aria-hidden="true"><use href="/images/icons.svg#i-moon"/></svg>
+        <svg class="icon i-sun" aria-hidden="true"><use href="/images/icons.svg#i-sun"/></svg>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <svg class="icon i-open" aria-hidden="true"><use href="/images/icons.svg#i-menu"/></svg>
+        <svg class="icon i-close" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg>
+      </button>
     </div>
   </header>
+  <!-- /header -->
 
-  <main class="wrap page-hero">
-    <section class="hero">
-      <p class="eyebrow"><a href="/sectors">Sectors</a> · WASH</p>
-      <h1>WASH / water infrastructure services</h1>
-      <p class="lead">A coherent reconstruction-services lane under Canadian SEMA easing — demand class evidenced in World Bank infrastructure scope, with fewer Syria-specific Canadian deal precedents than power. Medium confidence. Not project or bank clearance.</p>
-      <p class="updated">Last reviewed: <time datetime="2027-01-01">1 January 2027</time> · Ranked #7 in <a href="/sectors/contribution#r7">contribution research</a> · Syrian pipe-supply colour</p>
+  <main id="main">
+    <section class="page-hero wrap">
+      <p class="crumb"><a class="tap" href="/sectors">All sector briefs</a></p>
+      <h1>Water, sanitation and hygiene (WASH)</h1>
+      <p class="plain"><strong>In plain terms:</strong> Syria’s water systems need major repairs, and the World Bank is paying for some of them. We found fewer examples of Canadian work here than in power.</p>
+      <p class="updated">Last reviewed <time datetime="2027-01-01">1 January 2027</time>. Ranked seventh in our <a href="/sectors/contribution#r7">contribution ranking</a>, with medium confidence.</p>
+      <p class="limits">Research only. It is not legal advice, and it does not clear any transaction.</p>
+      <nav class="anchor-nav" aria-label="On this page">
+        <a href="#rules">Canadian rules</a>
+        <a href="#need">The need</a>
+        <a href="#pipes">Pipe deliveries</a>
+        <a href="#sources">Sources</a>
+      </nav>
     </section>
 
-    <div class="callout">
-      <strong>Disclaimer:</strong> Informational research only. This page does not itemize a Canadian project pipeline, clear counterparties, or guarantee financing.
-    </div>
-
-    <section style="margin-top:24px">
-      <h2>Canada first</h2>
-      <ul class="small">
-        <li>Goods and investment sectoral prohibitions were largely repealed in February 2026; targeted Schedule 1 listings and residual controls still bind.
-          <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC Syria</a>;
-          <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener noreferrer">SOR/2011-114</a>
-        </li>
-        <li>Screen every implementing partner, contractor, and payment intermediary. Delistings in recovery-critical sectors do not clear ownership chains.
-          <a href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">GAC backgrounder</a>
-        </li>
-        <li>Project finance and correspondent banking friction remain material even when Canadian legal room expands (<em>operational analysis</em>). See <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-directives.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC guidance</a> and <a href="/tools">Tools</a>.</li>
+    <div class="wrap inner">
+    <section id="rules">
+      <div class="section-head">
+        <h2>Canadian rules first</h2>
+        <p class="plain"><strong>In plain terms:</strong> most water work is no longer banned. Check every partner, contractor and payment intermediary.</p>
+      </div>
+      <ul>
+        <li>Canada repealed most of its bans on goods and investment in February 2026. Its sanctions list, called Schedule 1, and some other restrictions still apply. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, Syria sanctions</a>; <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener">Justice Laws, Syria Regulations and Schedule 1</a></li>
+        <li>Removing some names from the list did not clear their owners or partners. <a href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada, names removed and added, Feb 2026</a></li>
+        <li>Project financing and foreign banking links are still hard, even where Canada allows the work (our analysis). <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-directives.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, sanctions guidance</a></li>
       </ul>
     </section>
 
-    <section style="margin-top:24px">
-      <h2>Demand &amp; capability</h2>
-      <p class="small"><strong>Demand class (World Bank):</strong> Reconstruction best estimate <strong>US$216B</strong> (range $140–345B), of which <strong>US$82B infrastructure</strong> — infrastructure rebuild scope discussed alongside power, transport, telecom, and <strong>WASH</strong> —
-        <a href="https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion" target="_blank" rel="noopener noreferrer">World Bank, 21 October 2025</a>.
-        Treat this as a demand category, not an itemized Canadian tender list. Assessment PDFs are not hosted on this site.
-      </p>
-      <p class="small"><strong>Approved IDA grant (institutional demand evidence):</strong> Syria Emergency Water Security and Resilient Services Project — <strong>US$150M</strong> IDA grant (Board 23 April 2026) for bulk water and climate-proof treatment in Idlib, Homs and Hama, plus Damascus wastewater rehabilitation —
-        <a href="https://www.worldbank.org/en/news/press-release/2026/04/23/syria-world-bank-approves-us-225-million-financing-to-restore-water-and-health-services" target="_blank" rel="noopener noreferrer">World Bank, 23 April 2026</a>.
-        This is Syrian-side public financing, not Canadian project clearance. Full IDA table:
-        <a href="/figures#wb-ida">Figures — WB IDA</a>.
-      </p>
-      <p class="small"><strong>Canadian capability signal (weak / not Syria-specific):</strong> Canada exported <strong>$20.2B</strong> environmental and clean technology products in <strong>2024</strong> —
-        <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260217/dq260217e-eng.htm" target="_blank" rel="noopener noreferrer">StatCan The Daily, 17 February 2026</a>.
-      </p>
-      <p class="small"><strong>Canadian contribution mode:</strong> water and WASH infrastructure services, engineering, and equipment supply where listings and payment rails allow — secondary to power-system services in contribution ranking.</p>
+    <section id="need">
+      <div class="section-head">
+        <h2>What Syria needs and what Canada offers</h2>
+        <p class="plain"><strong>In plain terms:</strong> the need is well documented. Evidence of Canadian sales to Syria is thin.</p>
+      </div>
+      <ul>
+        <li><strong>Need:</strong> the World Bank estimates rebuilding at US$216B (range US$140–345B), including US$82B for infrastructure. That covers power, transport, telecom and water. It is an estimate of need, not a list of contracts. <a href="https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion" target="_blank" rel="noopener">World Bank, reconstruction cost estimate, 21 Oct 2025</a></li>
+        <li><strong>Approved money:</strong> the World Bank approved a US$150M grant on 23 April 2026, called the Syria Emergency Water Security and Resilient Services Project. It pays for bulk water and climate-proof treatment in Idlib, Homs and Hama, and for wastewater repairs in Damascus. <a href="https://www.worldbank.org/en/news/press-release/2026/04/23/syria-world-bank-approves-us-225-million-financing-to-restore-water-and-health-services" target="_blank" rel="noopener">World Bank, water and health grants, 23 April 2026</a>. See <a href="/figures#wb-ida">World Bank grants</a>.</li>
+        <li><strong>Canadian strength:</strong> Canada exported $20.2B of environmental and clean technology products in 2024. This is a weak sign, and it is not specific to Syria. <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260217/dq260217e-eng.htm" target="_blank" rel="noopener">Statistics Canada, clean technology exports, 17 Feb 2026</a></li>
+        <li><strong>What fits Canadian firms:</strong> water and sanitation engineering, services and equipment, where names and payment check out. We rank this below power.</li>
+      </ul>
     </section>
 
-    <section style="margin-top:24px">
-      <h2>Syrian network-supply colour <span class="small">(verify separately)</span></h2>
-      <p class="small">Canadian SEMA easing does <strong>not</strong> answer Syrian utility delivery or installation questions. On <time datetime="2027-01-01">1 January 2027</time>, SANA reported that Energy Minister Mohammad al-Bashir said the Energy Ministry had begun delivering about <strong>420 km</strong> of drinking-water and sewer pipe to utilities nationwide. The reported quantities were <strong>381,544 m</strong> of drinking-water pipe, <strong>38,550 m</strong> of sewer pipe in various diameters, and <strong>210,083</strong> network components, distributed through the General Establishment for Drinking Water and Sanitation to water utilities in all governorates. The minister said deliveries would continue through 2027 to expand networks and replace damaged or worn-out sections.
-        <a href="https://sana.sy/en/syria/2373066/" target="_blank" rel="noopener noreferrer">SANA, 1 January 2027</a>
-      </p>
-      <p class="small">Pipe supply is <strong>not</strong> installed networks, household connections, or CapEx-complete WASH works. The 1 January statement did not name suppliers, give a governorate timetable, or report completed installations. These quantities stay off Figures KPIs. This is Syrian official colour, not Canadian export clearance and not Schedule 1 clearance.</p>
+    <section id="pipes">
+      <div class="section-head">
+        <h2>New pipe deliveries</h2>
+        <p class="plain"><strong>In plain terms:</strong> Syria has started delivering pipe to its water utilities. Delivered pipe is not a working network.</p>
+      </div>
+      <ul>
+        <li>Syria’s state news agency (SANA) reported on 1 January 2027 that Energy Minister Mohammad al-Bashir said about 420 km of drinking-water and sewer pipe was being delivered to utilities across the country.</li>
+        <li>The reported amounts were 381,544 m of drinking-water pipe, 38,550 m of sewer pipe and 210,083 network parts. The General Establishment for Drinking Water and Sanitation is distributing them to utilities in every governorate.</li>
+        <li>The minister said deliveries would continue through 2027 to expand networks and replace damaged sections. <a href="https://sana.sy/en/syria/2373066/" target="_blank" rel="noopener">SANA, water pipe deliveries, 1 Jan 2027</a></li>
+      </ul>
+      <p>SANA did not name suppliers, give a schedule by governorate or report finished installations. This does not clear a Canadian export.</p>
     </section>
 
-    <section class="panel" style="margin-top:24px">
-      <h3>Source box</h3>
-      <p class="small"><strong>Primary / institutional:</strong> GAC Syria; SOR/2011-114; World Bank reconstruction press release (21 October 2025); World Bank water IDA grant (23 April 2026); StatCan ECT Daily; SANA 1 January 2027 pipe-supply statement (Syrian official colour). See <a href="/references#wb-ida">References — WB IDA</a> and <a href="/references#syria-local">References — Syrian local colour</a>.</p>
-      <p class="small">Related: <a href="/sectors/energy">energy &amp; power brief</a> · <a href="/sectors/contribution">contribution ranking</a>.</p>
+    <section id="sources">
+      <div class="section-head">
+        <h2>About the sources</h2>
+        <p class="plain"><strong>In plain terms:</strong> Canadian and World Bank sources come first. Pipe figures come from Syria’s state news agency.</p>
+      </div>
+      <p>See <a class="tap" href="/references#wb-ida">World Bank sources</a> and <a class="tap" href="/references#syria-local">Syrian official sources</a>.</p>
     </section>
 
-    <section class="grid-2" style="margin-top:28px">
-      <article class="panel">
-        <h3>Next step</h3>
-        <p class="small">Screen counterparties and map payment rails before scoping a WASH services engagement.</p>
-        <p class="small links"><a href="/tools">Open screening assistant</a></p>
-      </article>
-      <article class="panel">
-        <h3>Need triage?</h3>
-        <p class="small">Informational support request — not a legal clinic.</p>
-        <p class="small links"><a href="/support">Request support</a></p>
-      </article>
+    <section id="next">
+      <h2>Next step</h2>
+      <p>Check your partners and the payment route before you plan a water project.</p>
+      <div class="hero-cta"><a class="btn btn-primary" href="/tools">Check your case</a><a class="btn" href="/support">Request support</a></div>
     </section>
+    </div>
   </main>
 
-  <footer>
+  <!-- footer -->
+  <footer class="site-footer">
     <div class="wrap">
       <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">SyriaInsight</div>
+          <p>An independent research initiative on Canada–Syria sanctions and economic access. It is not currently a CRA-registered charity (CRA is the Canada Revenue Agency).</p>
+        </div>
         <div>
-          <div class="footer-brand">SyriaInsight.ca</div>
-          <p class="small">Public-interest research on Canada–Syria sanctions and economic access. SyriaInsight.ca is an independent research initiative and is not currently a CRA-registered charity.</p>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="/sectors">Sectors</a></li>
+            <li><a href="/sanctions">Sanctions</a></li>
+            <li><a href="/figures">Figures</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/glossary">Glossary</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Explore</strong>
-          <a href="/sectors">Economic sectors</a>
-          <a href="/sanctions">Sanctions landscape</a>
-          <a href="/faq">FAQ</a>
-          <a href="/tools">Screening assistant</a>
-          <a href="/support">Request support</a>
+        <div>
+          <h2>Get help</h2>
+          <ul>
+            <li><a href="/tools">Screening assistant</a></li>
+            <li><a href="/support">Request support</a></li>
+            <li><a href="mailto:hello@syriainsight.ca">Email us</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Trust</strong>
-          <a href="/about">Methodology</a>
-          <a href="/privacy">Privacy</a>
-          <a href="/references">References</a>
-          <a href="/changelog">Changelog</a>
+        <div>
+          <h2>How we work</h2>
+          <ul>
+            <li><a href="/about">Methodology</a></li>
+            <li><a href="/references">References</a></li>
+            <li><a href="/changelog">Changelog</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer-legal">
-        Informational guidance only — not legal advice; no lawyer–client relationship.
-        Content last reviewed: <time datetime="2027-01-01">1 January 2027</time>.
-        Prefer primary sources: Global Affairs Canada, Justice Laws, and Canada Gazette.
+        <p><strong>Not legal advice.</strong> SyriaInsight publishes research to support decisions. It does not clear transactions, confirm that a bank will process them, or create a lawyer–client relationship. Check official Government of Canada sources and speak to qualified counsel before you act.</p>
+        <p>Last reviewed <time datetime="2027-01-01">1 January 2027</time>.</p>
       </div>
     </div>
   </footer>
+
+  <dialog class="search" id="search" aria-label="Search the site">
+    <div class="search-bar">
+      <label for="searchInput">Search SyriaInsight
+        <input id="searchInput" type="text" inputmode="search" autocomplete="off" enterkeyhint="search"/>
+      </label>
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg></button>
+    </div>
+    <p class="search-status" id="searchStatus" role="status"></p>
+    <ul class="search-results" id="searchResults"></ul>
+  </dialog>
+  <!-- /footer -->
+  <script src="/js/search-index.js"></script>
   <script src="/js/site.js"></script>
 </body>
 </html>

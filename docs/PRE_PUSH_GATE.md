@@ -33,12 +33,13 @@ flowchart TD
 - [ ] Spelling and clarity in Canadian English (`lang="en-CA"` where set)
 - [ ] Dates consistent (ISO in `<time datetime>` + readable “19 July 2026” style)
 - [ ] No developer-only or roadmap notes in public UI (examples: “Replace YOUR_FORM_ID”, “next sprint”, “TODO”, “later sprints”)
-- [ ] Sitewide disclaimer bar present: **Not legal advice**
+- [ ] **Not legal advice** appears once, in the footer, with one short line near the top of the page. Do not repeat it in every section
+- [ ] Each page spells out an abbreviation the first time it uses it, and source links say who published the document (never a bare “GAC”)
 - [ ] “Last reviewed” / snapshot dates bumped on pages whose content changed
 - [ ] Mobile check on Preview URL (nav, forms, tables)
 - [ ] 404 page still works for unknown paths
-- [ ] `npm run sync-seo` leaves no uncommitted changes (sitemap, FAQ structured data, brief dates)
-- [ ] **Global footer sync:** every public page footer Trust column includes Changelog (`/changelog`); Explore tool link says **Screening assistant** (not “Decision assistant”)
+- [ ] `npm run sync` leaves no uncommitted changes (header, footer, search index, sitemap, FAQ structured data, brief dates)
+- [ ] **Global footer sync:** the footer (`scripts/partials/footer.html`) links to Changelog (`/changelog`), and its tool link says **Screening assistant** (not “Decision assistant”)
 - [ ] Footer NPO line is definitive: independent research initiative / **not currently a CRA-registered charity** — no conditional “unless a registration number is published” template wording
 - [ ] User-facing tool name is **Screening assistant**
 

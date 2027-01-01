@@ -22,7 +22,7 @@
   <meta name="twitter:image" content="https://syriainsight.ca/images/share.png"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="darkreader-lock"/>
-  <meta name="theme-color" content="#f4f6f7"/>
+  <meta name="theme-color" content="#ffffff"/>
   <script>
     (function () {
       var d = document.documentElement, t;
@@ -32,15 +32,14 @@
       d.dataset.theme = t;
     })();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="preload" href="/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/css/styles.css"/>
   <script type="application/ld+json" id="articleData">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Syria mega-projects, deals & international bids",
+  "headline": "Mega-projects and tenders",
   "description": "Large Syrian projects ranked by stage, from operating sites to signed deals and open tenders, in energy, transport, real estate, telecom and industry.",
   "url": "https://syriainsight.ca/sectors/mega-projects",
   "mainEntityOfPage": "https://syriainsight.ca/sectors/mega-projects",
@@ -64,614 +63,376 @@
   </script>
 </head>
 <body>
-  <div class="disclaimer-bar"><div class="wrap"><strong>Not legal advice.</strong> Public research and decision-support only. Verify against official Government of Canada sources and consult qualified counsel for transactions.</div></div>
-  <header>
-    <div class="wrap top">
+  <!-- header -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
       <a class="brand" href="/">
-        <div class="logo" aria-hidden="true">SI</div>
-        <div>
-          <div class="brand-name">SyriaInsight</div>
-          <div class="meta">Canada–Syria Sanctions &amp; Economic Access</div>
-        </div>
+        <span class="brand-mark" aria-hidden="true">SI</span>
+        <span>
+          <span class="brand-name">SyriaInsight</span>
+          <span class="brand-sub">Canada–Syria sanctions and economic access</span>
+        </span>
       </a>
-      <nav id="siteNav" aria-label="Primary">
-        <a href="/">Home</a>
-        <a href="/sanctions">Sanctions</a>
-        <a href="/faq">FAQ</a>
-        <a href="/sectors" aria-current="page">Sectors</a>
-        <a href="/tools">Tools</a>
-        <a href="/figures">Figures</a>
-        <a href="/support">Support</a>
-        <a href="/about">About</a>
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <ul>
+          <li><a href="/sectors" aria-current="page">Sectors</a></li>
+          <li><a href="/sanctions">Sanctions</a></li>
+          <li><a href="/tools">Tools</a></li>
+          <li><a href="/figures">Figures</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+        <a class="btn" href="/support">Support</a>
       </nav>
-      <button type="button" class="toggle" id="themeBtn" aria-label="Switch theme"><span class="to-dark">Dark</span><span class="to-light">Light</span></button>
-      <button type="button" class="toggle menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <button type="button" class="icon-btn" id="searchBtn" aria-label="Search the site" title="Search the site"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-search"/></svg></button>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Switch theme">
+        <svg class="icon i-moon" aria-hidden="true"><use href="/images/icons.svg#i-moon"/></svg>
+        <svg class="icon i-sun" aria-hidden="true"><use href="/images/icons.svg#i-sun"/></svg>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <svg class="icon i-open" aria-hidden="true"><use href="/images/icons.svg#i-menu"/></svg>
+        <svg class="icon i-close" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg>
+      </button>
     </div>
   </header>
+  <!-- /header -->
 
-  <main class="wrap page-hero">
-    <section class="hero">
-      <p class="eyebrow"><a href="/sectors">Sectors</a> · Mega-projects</p>
-      <h1>Syria mega-projects, deals &amp; international bids</h1>
-      <p class="lead">Ranked research on deals that have actually <em>started</em> — operations, physical CapEx, signed concessions, licence awards, or live tenders — not pure intention. Cross-sector Top 10 plus <strong>per-sector lists (up to 10)</strong>; empty slots mean insufficient evidence, not padding. Not investment advice and not clearance for any Canadian person or bank.</p>
-      <p class="updated">Research as of: <time datetime="2027-01-01">1 January 2027</time></p>
+  <main id="main">
+    <section class="page-hero wrap">
+      <p class="crumb"><a class="tap" href="/sectors">All sector briefs</a></p>
+      <h1>Mega-projects and tenders</h1>
+      <p class="plain"><strong>In plain terms:</strong> this page shows which large deals in Syria are operating, which are signed, and which are only announced. A project that has started can still be risky.</p>
+      <p class="updated">Research as of <time datetime="2027-01-01">1 January 2027</time>.</p>
+      <p class="limits">Research only. It is not legal or investment advice, and listing a deal here does not clear anyone to take part.</p>
       <nav class="anchor-nav" aria-label="On this page">
-        <a href="#method">Method</a>
-        <a href="#ranking">Top 10</a>
-        <a href="#by-sector">By sector</a>
+        <a href="#method">How we ranked</a>
+        <a href="#ranking">Top ten</a>
         <a href="#energy">Energy</a>
         <a href="#transport">Transport</a>
         <a href="#real-estate-projects">Real estate</a>
         <a href="#telecom-projects">Telecom</a>
         <a href="#industrial">Industrial</a>
-        <a href="#stacks">Stage stacks</a>
-        <a href="#dropped">Dropped</a>
-        <a href="#canada">Canadian overlay</a>
+        <a href="#stacks">Stages</a>
+        <a href="#dropped">Left out</a>
+        <a href="#canada">For Canadians</a>
       </nav>
     </section>
 
-    <div class="callout risk">
-      <strong>Started ≠ de-risked.</strong> A signed concession or operating port does not clear Schedule 1 listings, AML/CFT duties, bank institutional policy, or foreign regimes (US OFAC, EU, UK).
-      See <a href="/sectors/aml-cft-kyc">AML / CFT / KYC</a> and
-      <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC Syria</a>.
-    </div>
-
-    <section id="method" style="margin-top:28px">
+    <div class="wrap inner">
+      <div class="callout"><p><strong>Started does not mean safe.</strong> A signed contract or a working port does not remove anyone from a sanctions list or satisfy money-laundering checks. Banks, the US Office of Foreign Assets Control (OFAC), the EU and the UK can still say no. See the <a href="/sectors/aml-cft-kyc">due-diligence brief</a> and <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, Syria sanctions</a>.</p></div>
+    <section id="method">
       <div class="section-head">
-        <h2>Method</h2>
-        <p>Five angles plus a skeptic pass. Every surviving finding required a URL and date; ceremony-only or single-sourced PR claims were demoted or dropped.</p>
+        <h2>How we ranked the deals</h2>
+        <p class="plain"><strong>In plain terms:</strong> we looked for proof that work has started. Claims without a link and a date, and ceremonies with nothing behind them, were dropped or ranked lower.</p>
       </div>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Method">
-        <table class="table">
-          <thead>
-            <tr><th>Angle</th><th>Focus</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>A1</td><td>Energy &amp; oil/gas</td></tr>
-            <tr><td>A2</td><td>Ports, airports, highways, logistics</td></tr>
-            <tr><td>A3</td><td>Real estate &amp; urban reconstruction</td></tr>
-            <tr><td>A4</td><td>Telecom &amp; digital infrastructure</td></tr>
-            <tr><td>A5</td><td>Open tenders / bids + deal-flow opacity</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="small" style="margin-top:12px"><strong>HIGH</strong> = multi-source + physical/operational activity · <strong>MEDIUM</strong> = credible signed/awarded deal without independent construction proof · <strong>LOW</strong> = MoU / single-source / flagged preliminary.</p>
-      <p class="small"><strong>Per-sector lists:</strong> same stage rules; <strong>up to 10</strong> rows — we do not invent rows to fill a quota. Banking / agri / WASH use institutional or IDA pipeline notes on those briefs, not forced CapEx Top 10s. Research matrix: <code>drafts/syria-sector-project-lists-2026-11.md</code> (repo).</p>
-    </section>
-
-    <section id="ranking" style="margin-top:28px">
-      <div class="section-head">
-        <h2>Cross-sector Top 10</h2>
-        <p>Most advanced deals across sectors. Confidence labels are research judgments, not legal opinions. Prefer company and wire primaries over blogs. Sector detail below.</p>
-      </div>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Cross-sector Top 10">
-        <table class="table">
-          <thead>
-            <tr><th>Rank</th><th>Finding</th><th>Confidence</th><th>Stage</th><th>Primary</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>1</td>
-              <td>DP World Tartus — ops + MHC CapEx (three cranes delivered Aug 2026)</td>
-              <td>High</td>
-              <td>Ops + CapEx</td>
-              <td class="links"><a href="https://www.dpworld.com/en/news/dp-world-commences-operations-at-tartus-port" target="_blank" rel="noopener noreferrer">DP World (12 Nov 2025)</a>; <a href="https://www.dpworld.com/en/news/dp-world-advances-port-of-tartous-modernisation-with-arrival-of-first-new-mobile-harbour-crane" target="_blank" rel="noopener noreferrer">first MHC (1 Jul 2026)</a>; <a href="https://www.dpworld.com/en/news/dp-world-advances-syrias-economic-recovery-through-port-of-tartous-modernisation" target="_blank" rel="noopener noreferrer">three MHCs (17 Aug 2026)</a></td>
-            </tr>
-            <tr>
-              <td>2</td>
-              <td>CMA CGM Latakia — concession + AD Ports 20% + dry ports</td>
-              <td>High</td>
-              <td>Ops + equity</td>
-              <td class="links"><a href="https://www.adportsgroup.com/en/news-and-media/2025/11/06/ad-ports-group-signs-agreement-with-cma-cgm-group-to-acquire-minority-stake-in-latakia-terminal" target="_blank" rel="noopener noreferrer">AD Ports (6 Nov 2025)</a>; <a href="https://www.reuters.com/world/middle-east/syria-signs-deal-with-cma-cgm-operate-two-dry-ports-state-media-says-2026-05-22/" target="_blank" rel="noopener noreferrer">Reuters dry ports</a></td>
-            </tr>
-            <tr>
-              <td>3</td>
-              <td>M5 / M45 highway corridor tenders</td>
-              <td>High <em>(as tender)</em></td>
-              <td>Open tender</td>
-              <td class="links"><a href="https://sana.sy/en/syria/2329459/" target="_blank" rel="noopener noreferrer">SANA (14 Jul 2026)</a></td>
-            </tr>
-            <tr>
-              <td>4</td>
-              <td>stc SilkLink — ~$800m fibre / data / landing JV</td>
-              <td>High <em>(as award)</em></td>
-              <td>Awarded</td>
-              <td class="links"><a href="https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=1&amp;anId=93001&amp;cs=7010&amp;locale=en" target="_blank" rel="noopener noreferrer">Tadawul (Feb 2026)</a></td>
-            </tr>
-            <tr>
-              <td>5</td>
-              <td>Zain Syria — MTN network takeover (~$747m licence)</td>
-              <td>Medium–High</td>
-              <td>Operating claimed 1 Jan 2027; Zain brand launch pending</td>
-              <td class="links"><a href="https://sana.sy/en/economic/2372974/" target="_blank" rel="noopener noreferrer">SANA (1 Jan 2027)</a>; <a href="https://www.zain.com/en/press-release/zain-syria-license-agreement" target="_blank" rel="noopener noreferrer">Zain Group (23 Dec 2026)</a></td>
-            </tr>
-            <tr>
-              <td>6</td>
-              <td>UCC-led ~5,000 MW power concessions</td>
-              <td>Medium–High</td>
-              <td>Early works / site prep (all four sites); financing colour</td>
-              <td class="links"><a href="https://moenergy.gov.sy/en/news/initial-phase-begins-for-power-generation-projects-in-deir-ez-zor-and-rural-aleppo-1" target="_blank" rel="noopener noreferrer">MoEnergy early works (2 Jul 2026)</a>; <a href="https://www.reuters.com/business/energy/syria-signs-7-billion-power-deal-with-qatars-ucc-holding-led-consortium-2025-05-29/" target="_blank" rel="noopener noreferrer">Reuters MoU (May 2025)</a>; <a href="https://english.enabbaladi.net/archives/2026/08/jpmorgans-7-billion-financing-for-syrias-largest-deal/" target="_blank" rel="noopener noreferrer">Enab Baladi financing colour (Aug 2026)</a></td>
-            </tr>
-            <tr>
-              <td>7</td>
-              <td>Damascus Int’l Airport ~$4bn concession</td>
-              <td>Medium–High</td>
-              <td>T2 trial opening claimed 11 Jan 2027; T1 rehab pending</td>
-              <td class="links"><a href="https://sana.sy/en/syria/2372216/" target="_blank" rel="noopener noreferrer">SANA (28 Dec 2026)</a>; <a href="https://www.whitecase.com/news/press-release/white-case-advises-landmark-us4-billion-damascus-international-airport" target="_blank" rel="noopener noreferrer">White &amp; Case (Dec 2025)</a>; <a href="https://invest.gov.sy/Home/GetNews/3c65b446-3762-464a-a916-0bd38ab7889c" target="_blank" rel="noopener noreferrer">SIA field visit (29 Sep 2026)</a></td>
-            </tr>
-            <tr>
-              <td>8</td>
-              <td>Haditha–Baniyas pipeline MoUs (Chevron/UCC/TI studies)</td>
-              <td>Medium</td>
-              <td>MoU / studies</td>
-              <td class="links"><a href="https://apnews.com/article/oil-iraq-pipeline-deal-582b42f21cb62cfe8dc6c8e73d1dcafa" target="_blank" rel="noopener noreferrer">AP (17 Jul 2026)</a></td>
-            </tr>
-            <tr>
-              <td>9</td>
-              <td>Chevron–UCC offshore Block 1 — site identified</td>
-              <td>Medium</td>
-              <td>MoU → site select</td>
-              <td class="links"><a href="https://www.reuters.com/business/energy/chevron-signs-initial-exploration-deal-syrian-waters-with-qatari-firm-2026-02-04/" target="_blank" rel="noopener noreferrer">Reuters (4 Feb 2026)</a></td>
-            </tr>
-            <tr>
-              <td>10</td>
-              <td>Marota City + Baramkeh/DFC early urban works</td>
-              <td>Medium</td>
-              <td>Construction</td>
-              <td><a href="https://english.aawsat.com/features/5298493-rebuilding-war-torn-syria-through-opaque-real-estate-development" target="_blank" rel="noopener noreferrer">Asharq Al-Awsat</a>; Enab Baladi DFC</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section id="by-sector" style="margin-top:28px">
-      <div class="section-head">
-        <h2>Projects by sector</h2>
-        <p>Same methodology as the cross-sector table. Rank within sector by stage confidence. Sector briefs link back here — do not treat these lists as Canadian clearance.</p>
-      </div>
-      <div class="callout">
-        <strong>Up to 10, not always 10.</strong> Telecom stays short on purpose. Licence / MoU / non-binding proposal rows stay labelled. Eagle Hills / Arada-scale headlines stay on the dropped list until CapEx or ops evidence. Damascus Gate is listed as a proposal, not started CapEx.
-      </div>
-    </section>
-
-    <section id="energy" style="margin-top:24px">
-      <div class="section-head">
-        <h2>Energy &amp; oil/gas <span class="small">(4 of 10)</span></h2>
-        <p>Power concessions and upstream MoUs — Canadian contribution mode remains service-led. Brief: <a href="/sectors/energy">Energy</a>.</p>
-      </div>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Energy &amp; oil/gas (4 of 10)">
-        <table class="table">
-          <thead>
-            <tr><th>#</th><th>Project</th><th>Confidence</th><th>Stage</th><th>Primary</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>1</td>
-              <td>UCC-led ~5,000 MW power</td>
-              <td>Medium–High</td>
-              <td>Early works / site prep (all four sites); financing colour</td>
-              <td class="links"><a href="https://moenergy.gov.sy/en/news/initial-phase-begins-for-power-generation-projects-in-deir-ez-zor-and-rural-aleppo-1" target="_blank" rel="noopener noreferrer">MoEnergy (2 Jul 2026)</a>; <a href="https://www.reuters.com/business/energy/syria-signs-7-billion-power-deal-with-qatars-ucc-holding-led-consortium-2025-05-29/" target="_blank" rel="noopener noreferrer">Reuters</a>; <a href="https://english.enabbaladi.net/archives/2026/08/jpmorgans-7-billion-financing-for-syrias-largest-deal/" target="_blank" rel="noopener noreferrer">Enab (financing)</a></td>
-            </tr>
-            <tr>
-              <td>2</td>
-              <td>WB Syria Electricity Emergency Project</td>
-              <td>High <em>(as IDA)</em></td>
-              <td>Board-approved grant US$146M</td>
-              <td class="links"><a href="https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development" target="_blank" rel="noopener noreferrer">WB, 25 Jun 2025</a> · <a href="/figures#wb-ida">Figures</a></td>
-            </tr>
-            <tr>
-              <td>3</td>
-              <td>Haditha–Baniyas pipeline MoUs</td>
-              <td>Medium</td>
-              <td>MoU / studies</td>
-              <td class="links"><a href="https://apnews.com/article/oil-iraq-pipeline-deal-582b42f21cb62cfe8dc6c8e73d1dcafa" target="_blank" rel="noopener noreferrer">AP, 17 Jul 2026</a></td>
-            </tr>
-            <tr>
-              <td>4</td>
-              <td>Chevron–UCC offshore Block 1</td>
-              <td>Medium</td>
-              <td>MoU → site select</td>
-              <td class="links"><a href="https://www.reuters.com/business/energy/chevron-signs-initial-exploration-deal-syrian-waters-with-qatari-firm-2026-02-04/" target="_blank" rel="noopener noreferrer">Reuters, 4 Feb 2026</a></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section id="transport" style="margin-top:28px">
-      <div class="section-head">
-        <h2>Transport — ports, airports, roads <span class="small">(7 of 10)</span></h2>
-        <p>Strongest CapEx/ops evidence on the site sits here.</p>
-      </div>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Transport — ports, airports, roads (7 of 10)">
-        <table class="table">
-          <thead>
-            <tr><th>#</th><th>Project</th><th>Confidence</th><th>Stage</th><th>Primary</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>1</td>
-              <td>DP World Tartus</td>
-              <td>High</td>
-              <td>Ops + MHC CapEx</td>
-              <td class="links"><a href="https://www.dpworld.com/en/news/dp-world-advances-syrias-economic-recovery-through-port-of-tartous-modernisation" target="_blank" rel="noopener noreferrer">DP World, 17 Aug 2026</a></td>
-            </tr>
-            <tr>
-              <td>2</td>
-              <td>CMA CGM Latakia + AD Ports + dry ports</td>
-              <td>High</td>
-              <td>Ops + equity</td>
-              <td><a href="https://www.adportsgroup.com/en/news-and-media/2025/11/06/ad-ports-group-signs-agreement-with-cma-cgm-group-to-acquire-minority-stake-in-latakia-terminal" target="_blank" rel="noopener noreferrer">AD Ports</a>; Reuters dry ports</td>
-            </tr>
-            <tr>
-              <td>3</td>
-              <td>Damascus Int’l Airport ~$4bn</td>
-              <td>Medium–High</td>
-              <td>T2 trial opening claimed 11 Jan 2027; T1 rehab pending</td>
-              <td class="links"><a href="https://sana.sy/en/syria/2372216/" target="_blank" rel="noopener noreferrer">SANA, 28 Dec 2026</a>; <a href="https://www.whitecase.com/news/press-release/white-case-advises-landmark-us4-billion-damascus-international-airport" target="_blank" rel="noopener noreferrer">White &amp; Case</a>; <a href="https://invest.gov.sy/Home/GetNews/3c65b446-3762-464a-a916-0bd38ab7889c" target="_blank" rel="noopener noreferrer">SIA 29 Sep</a></td>
-            </tr>
-            <tr>
-              <td>4</td>
-              <td>M5 / M45 highway corridor tenders</td>
-              <td>High <em>(as tender)</em></td>
-              <td>Open tender</td>
-              <td class="links"><a href="https://sana.sy/en/syria/2329459/" target="_blank" rel="noopener noreferrer">SANA, 14 Jul 2026</a></td>
-            </tr>
-            <tr>
-              <td>5</td>
-              <td>Gulf road rehab ~1,124 km / ~US$646M</td>
-              <td>Medium <em>(secondary)</em></td>
-              <td>Awards / signatures; many pre-start</td>
-              <td class="links"><a href="https://syria-report.com/gulf-firms-secure-usd-646-million-in-contracts-to-rehabilitate-1124-km-of-roads/" target="_blank" rel="noopener noreferrer">Syria Report, 3 Nov 2026</a></td>
-            </tr>
-            <tr>
-              <td>6</td>
-              <td>Aleppo airport rehab (Elaf / Saudi consortium)</td>
-              <td>Medium <em>(secondary)</em></td>
-              <td>Agreement; works claimed early 2027</td>
-              <td class="links"><a href="https://english.enabbaladi.net/archives/2026/09/saudi-fund-to-upgrade-aleppo-airport-for-over-2m-passengers/" target="_blank" rel="noopener noreferrer">Enab Baladi, 12 Sep 2026</a></td>
-            </tr>
-            <tr>
-              <td>7</td>
-              <td>Damascus–Deir ez-Zor highway (426 km; ministry ~US$320M project cost)</td>
-              <td>Medium–High <em>(as supervision award)</em></td>
-              <td>SETS supervision signed; construction start not confirmed by ministry</td>
-              <td class="links"><a href="https://www.mot.gov.sy/news/3418" target="_blank" rel="noopener noreferrer">MoT, 17 Nov 2026</a></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section id="real-estate-projects" style="margin-top:28px">
-      <div class="section-head">
-        <h2>Real estate &amp; construction <span class="small">(5 of 10)</span></h2>
-        <p>Licence / launch ≠ CapEx complete. Brief: <a href="/sectors/real-estate">Real estate</a>.</p>
-      </div>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Real estate &amp; construction (5 of 10)">
-        <table class="table">
-          <thead>
-            <tr><th>#</th><th>Project</th><th>Confidence</th><th>Stage</th><th>Primary</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>1</td>
-              <td>Marota City + Baramkeh/DFC</td>
-              <td>Medium</td>
-              <td>Construction</td>
-              <td class="links"><a href="https://english.aawsat.com/features/5298493-rebuilding-war-torn-syria-through-opaque-real-estate-development" target="_blank" rel="noopener noreferrer">Asharq Al-Awsat</a></td>
-            </tr>
-            <tr>
-              <td>2</td>
-              <td>Beaumont Damascus</td>
-              <td>Medium</td>
-              <td>Development licence / execution steps</td>
-              <td class="links"><a href="https://invest.gov.sy/Home/GetNews/e5c4dc44-75f6-45bf-9e6e-ca670f0d4a58" target="_blank" rel="noopener noreferrer">SIA, 2 Sep 2026</a></td>
-            </tr>
-            <tr>
-              <td>3</td>
-              <td>Al-Olabi Aleppo (+ ~US$800M licence-pack colour)</td>
-              <td>Medium</td>
-              <td>New RE regime launch</td>
-              <td class="links"><a href="https://invest.gov.sy/Home/GetNews/515fd0e1-b8ad-4eae-9fc2-0173e1724da3" target="_blank" rel="noopener noreferrer">SIA, 28 Sep 2026</a></td>
-            </tr>
-            <tr>
-              <td>4</td>
-              <td>Hama 11-project pack (Hama Park execution)</td>
-              <td>Medium</td>
-              <td>Launch pack; Hama Park execution claimed</td>
-              <td><a href="https://invest.gov.sy/Home/GetNews/6211fe21-60af-4261-a2ef-d24ce56e49b7" target="_blank" rel="noopener noreferrer">SIA Hama Park (29 Nov 2026)</a>; pack launch 11 Nov</td>
-            </tr>
-            <tr>
-              <td>5</td>
-              <td>Damascus Gate / بوابة دمشق (~US$26bn; Jobar, Qaboun, eastern Bab Sharqi, part of Harasta)</td>
-              <td>Low</td>
-              <td>Non-binding proposal; owner consultation; one-month objection window</td>
-              <td class="links"><a href="https://sana.sy/en/investment/2371438/" target="_blank" rel="noopener noreferrer">SANA (25 Dec 2026)</a>; <a href="https://sana.sy/en/syria/2371966/" target="_blank" rel="noopener noreferrer">SANA exhibition (27 Dec 2026)</a>; <a href="https://sana.sy/en/syria/2372889/" target="_blank" rel="noopener noreferrer">SANA presidential review (31 Dec 2026)</a></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section id="telecom-projects" style="margin-top:28px">
-      <div class="section-head">
-        <h2>Telecom &amp; digital <span class="small">(2 of 10)</span></h2>
-        <p>SilkLink remains award-stage. Zain operating handover is claimed; brand launch and 4G/5G upgrade are still ahead. Canadian niche = vendor/services. Brief: <a href="/sectors/telecom">Telecom</a>.</p>
-      </div>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Telecom &amp; digital (2 of 10)">
-        <table class="table">
-          <thead>
-            <tr><th>#</th><th>Project</th><th>Confidence</th><th>Stage</th><th>Primary</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>1</td>
-              <td>stc SilkLink ~$800m fibre / data / landing</td>
-              <td>High <em>(as award)</em></td>
-              <td>Awarded</td>
-              <td class="links"><a href="https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=1&amp;anId=93001&amp;cs=7010&amp;locale=en" target="_blank" rel="noopener noreferrer">Tadawul, Feb 2026</a></td>
-            </tr>
-            <tr>
-              <td>2</td>
-              <td>Zain Syria — MTN network takeover (~$747m licence)</td>
-              <td>Medium–High</td>
-              <td>Operating claimed 1 Jan 2027; Zain brand launch pending</td>
-              <td class="links"><a href="https://sana.sy/en/economic/2372974/" target="_blank" rel="noopener noreferrer">SANA, 1 Jan 2027</a>; <a href="https://www.zain.com/en/press-release/zain-syria-license-agreement" target="_blank" rel="noopener noreferrer">Zain Group, 23 Dec 2026</a></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="small" style="margin-top:8px">Starlink remains <a href="#dropped">dropped</a> (authorization required).</p>
-    </section>
-
-    <section id="industrial" style="margin-top:28px">
-      <div class="section-head">
-        <h2>Industrial <span class="small">(5 of 10)</span></h2>
-        <p>Stage-labelled plants and MoUs. Licence counts below are a ministry snapshot for the period through November 2026.</p>
-      </div>
-      <p class="small">Ministry of Industry snapshot via SANA, <time datetime="2026-12-16">16 December 2026</time>, covering January–November 2026: <strong>5,561</strong> industrial and craft licences (4,546 industrial, 1,009 craft, 6 investment-law); <strong>857</strong> projects completed; <strong>8,018</strong> registered workers; <strong>466</strong> expansion requests from 2025 through 7 October 2026. The ministry said expansion impact waits on completed works and extra production. These are as-of licence / implementation counts for research colour on this page; they stay off the Figures KPI set.
-        <a href="https://sana.sy/en/economic/2369014/" target="_blank" rel="noopener noreferrer">SANA, 16 December 2026</a>.
-      </p>
-      <p class="small"><strong>Syrian local-law colour:</strong> SANA reported that Presidential Decree No. 254 of 2026, in force from <time datetime="2027-01-01">1 January 2027</time>, exempts production lines and industrial machinery imported to establish, expand, develop, or modernize <strong>licensed</strong> industrial facilities from customs duties and other fees and taxes. The exemption covers integral components and excludes spare parts imported separately. It is claimed for <strong>two years</strong>. Customs may later verify that exempted kit is used for the stated purpose. This is Syrian customs colour. It is not Canadian export clearance and not proof that a listed plant is CapEx-complete.
-        <a href="https://sana.sy/en/economic/2372858/" target="_blank" rel="noopener noreferrer">SANA, 31 December 2026</a>.
-      </p>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Industrial (5 of 10)">
-        <table class="table">
-          <thead>
-            <tr><th>#</th><th>Project</th><th>Confidence</th><th>Stage</th><th>Primary</th></tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>1</td>
-              <td>Al-Fayhaa white cement (Adra; Northern Region Cement / Saudi)</td>
-              <td>Medium–High</td>
-              <td>Plant inaugurated Jul 2025; production start claimed Mar 2026</td>
-              <td class="links"><a href="https://www.argaam.com/en/article/articledetail/id/1830181" target="_blank" rel="noopener noreferrer">Argaam / Tadawul, 24 Jul 2025</a>; <a href="https://www.syria.tv/%D8%A3%D9%88%D9%84-%D9%85%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%A5%D8%B3%D9%85%D9%86%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%8A%D8%A8%D8%AF%D8%A3-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A8%D9%80-150-%D8%A3%D9%84%D9%81-%D8%B7%D9%86-%D8%B3%D9%86%D9%88%D9%8A%D8%A7%D9%8B" target="_blank" rel="noopener noreferrer">Syria.tv citing ministry / SANA, 6 Mar 2026</a></td>
-            </tr>
-            <tr>
-              <td>2</td>
-              <td>Musalmiya cement rehab (Aleppo)</td>
-              <td>Medium</td>
-              <td>Launch</td>
-              <td class="links"><a href="https://invest.gov.sy/Home/News" target="_blank" rel="noopener noreferrer">SIA news, 2 Oct 2026</a></td>
-            </tr>
-            <tr>
-              <td>3</td>
-              <td>Tartous cement trial production (QZ partnership)</td>
-              <td>Medium</td>
-              <td>Trial / rehab CapEx claimed</td>
-              <td class="links"><a href="https://invest.gov.sy/Home/News" target="_blank" rel="noopener noreferrer">SIA news, 19 Apr 2026</a></td>
-            </tr>
-            <tr>
-              <td>4</td>
-              <td>TALCO–LUMAC aluminium plant (51% TALCO)</td>
-              <td>Low</td>
-              <td>Non-binding MoU (6 months)</td>
-              <td class="links"><a href="https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=1&amp;anId=99657&amp;cs=4143&amp;locale=en" target="_blank" rel="noopener noreferrer">Tadawul, 6 Dec 2026</a></td>
-            </tr>
-            <tr>
-              <td>5</td>
-              <td>Al Jouf Cement–SSF / Sarh Holding cement line relocation study</td>
-              <td>Low</td>
-              <td>MoU / feasibility (6 months)</td>
-              <td class="links"><a href="https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=1&amp;anId=99662&amp;cs=3091&amp;locale=en" target="_blank" rel="noopener noreferrer">Tadawul, 7 Dec 2026</a></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section id="stacks" style="margin-top:28px">
-      <div class="section-head">
-        <h2>Stage stacks</h2>
-        <p>Read the stage before the dollar headline.</p>
-      </div>
-      <div class="grid-2">
-        <article class="panel">
-          <h3>Physical / ops</h3>
-          <p class="small"><strong>DP World Tartus</strong> — ops from Nov 2025; first mobile harbour crane Jul 2026; company states delivery of three MHCs completed <time datetime="2026-08-17">17 August 2026</time> (claimed ~40% cargo-handling capacity uplift — company figure, not independently verified here). <strong>CMA CGM Latakia</strong> — long-running terminal ops, amended concession, AD Ports 20% equity, dry-port expansion. <strong>Zain Syria</strong> — SANA reported on <time datetime="2027-01-01">1 January 2027</time> that Zain took over MTN Syria’s network serving more than 6 million subscribers; phones may show 417-02 or the MTN name until the Zain brand launches. Operating handover is claimed; the 4G/5G upgrade is a forward plan.
-            <a href="https://sana.sy/en/economic/2372974/" target="_blank" rel="noopener noreferrer">SANA</a>.
-            <strong>Al-Fayhaa white cement</strong> — Northern Region Cement inaugurated the Adra plant on <time datetime="2025-07-24">24 July 2025</time> (Tadawul/Argaam; ~US$20m; 150,000 t/yr capacity). Production start in March 2026 is a Syria.tv relay of ministry / SANA colour.
-            <a href="https://www.argaam.com/en/article/articledetail/id/1830181" target="_blank" rel="noopener noreferrer">Argaam</a>.</p>
-        </article>
-        <article class="panel">
-          <h3>Award / concession</h3>
-          <p class="small"><strong>SilkLink</strong> (stc / Tadawul) remains an award — fibre build not verified complete. <strong>Zain Syria</strong> licence path: Zain Group finalized the agreement on <time datetime="2026-12-23">23 December 2026</time> (75/25 with the Syrian Sovereign Fund); SANA later reported the 20-year US$747m licence, US$996m paid-in capital, and the 1 January operating handover. Brand launch stays pending.
-            <a href="https://www.zain.com/en/press-release/zain-syria-license-agreement" target="_blank" rel="noopener noreferrer">Zain Group</a>;
-            <a href="https://sana.sy/en/economic/2372974/" target="_blank" rel="noopener noreferrer">SANA</a>.
-            <strong>UCC ~5 GW power</strong>: MoEnergy reports initial-phase / site-prep works underway at <strong>all four</strong> agreed generation sites (Deir ez-Zor and rural Aleppo among them) as of <time datetime="2026-07-02">2 July 2026</time> — early works, not plants online.
-            <a href="https://moenergy.gov.sy/en/news/initial-phase-begins-for-power-generation-projects-in-deir-ez-zor-and-rural-aleppo-1" target="_blank" rel="noopener noreferrer">MoEnergy</a>.
-            <strong>Damascus airport</strong> reached final concession language; SIA conducted a field visit on <time datetime="2026-09-29">29 September 2026</time>. SANA reported on <time datetime="2026-12-28">28 December 2026</time> that civil aviation is preparing a <strong>trial opening of Terminal 2 on 11 January 2027</strong>. The same statement claimed about 13,000 m², capacity up to 1.5 million passengers a year, and a first Syrian Airlines flight to Copenhagen. Terminal 1 upgrades were claimed to start after that trial opening and take about six months. As of <time datetime="2027-01-01">1 January 2027</time>, SANA had not reported that Terminal 2 had opened. Trial T2 ops claimed, not full-airport completion and not the ~$4bn concession fully delivered.
-            <a href="https://sana.sy/en/syria/2372216/" target="_blank" rel="noopener noreferrer">SANA</a>.
-            Secondary reporting describes a large foreign banking consortium arranging ~US$7bn project financing for the UCC-linked power programme (borrower outside the Syrian state) —
-            <a href="https://english.enabbaladi.net/archives/2026/08/jpmorgans-7-billion-financing-for-syrias-largest-deal/" target="_blank" rel="noopener noreferrer">Enab Baladi, Aug 2026</a> —
-            <strong>financing colour</strong>, not proof plants are online and not Canadian bank clearance.</p>
-        </article>
-        <article class="panel">
-          <h3>Roads / transport awards (secondary lead)</h3>
-          <p class="small"><strong>Syria Report</strong> (3 Nov 2026) reports Gulf contractors securing awards / signatures covering rehabilitation of about <strong>1,124 km</strong> of roads with a Damascus budget frame near <strong>US$646M</strong> — many packages still awaiting final signature or construction start (400–900 day windows). Treat as a <strong>secondary lead</strong> pending ministry / SANA corroboration; not a CapEx-complete mega and not a Figures KPI.
-            <a href="https://syria-report.com/gulf-firms-secure-usd-646-million-in-contracts-to-rehabilitate-1124-km-of-roads/" target="_blank" rel="noopener noreferrer">Syria Report, 3 November 2026</a>.
-            Cross-check against the earlier open <strong>M5 / M45</strong> tender stack (SANA).
-            Separately, the Ministry of Transport confirmed on <time datetime="2026-11-17">17 November 2026</time> that Saudi SETS won the supervision contract for rehabilitating the 426 km Damascus–Deir ez-Zor road and adding a second carriageway. The ministry states a project cost of about <strong>US$320 million</strong> and an implementation window of up to 800 days. The page records the supervision award; it does not confirm that construction has started.
-            <a href="https://www.mot.gov.sy/news/3418" target="_blank" rel="noopener noreferrer">MoT</a>.</p>
-        </article>
-        <article class="panel">
-          <h3>Licence / launch (SIA — not CapEx-complete)</h3>
-          <p class="small">Many property and industrial schemes appear on SIA news — most are <strong>licence, MoU, or launch ceremony</strong>, not CapEx-complete megas. Examples: <strong>Beaumont Damascus</strong> development licence / execution phase (<time datetime="2026-09-02">2 Sep 2026</time>); <strong>Al-Olabi Aleppo</strong> first project under the new real-estate developer regime, with SIA tracking ~US$800M Aleppo licence pack (<time datetime="2026-09-28">28 Sep 2026</time>); <strong>Musalmiya cement</strong> rehab launch (<time datetime="2026-10-02">2 Oct 2026</time>); <strong>Hama</strong> 11-project investment launch pack (<time datetime="2026-11-11">11 Nov 2026</time>), with <strong>Hama Park</strong> reported moving from announcement to execution works (<time datetime="2026-11-29">29 Nov 2026</time>) — still not CapEx-complete. The Ministry of Industry snapshot of 5,561 licences through November 2026 is listed on the industrial section as as-of colour; SIA opportunity counts and ministry licence totals stay off the Figures KPI set.
-            <a href="https://invest.gov.sy/Home/GetNews/e5c4dc44-75f6-45bf-9e6e-ca670f0d4a58" target="_blank" rel="noopener noreferrer">Beaumont</a> ·
-            <a href="https://invest.gov.sy/Home/GetNews/515fd0e1-b8ad-4eae-9fc2-0173e1724da3" target="_blank" rel="noopener noreferrer">Al-Olabi / Aleppo pack</a> ·
-            <a href="https://invest.gov.sy/Home/GetNews/6211fe21-60af-4261-a2ef-d24ce56e49b7" target="_blank" rel="noopener noreferrer">Hama Park execution</a> ·
-            <a href="https://invest.gov.sy/Home/News" target="_blank" rel="noopener noreferrer">SIA news (Musalmiya 2 Oct; Hama pack 11 Nov)</a>.
-          </p>
-        </article>
-        <article class="panel">
-          <h3>Live tender</h3>
-          <p class="small"><strong>M5 / M45</strong> highway packages (SANA, 14 Jul 2026) are open domestic and international tenders — not construction awards.</p>
-        </article>
-        <article class="panel">
-          <h3>MoU / studies / non-binding proposals</h3>
-          <p class="small"><strong>Haditha–Baniyas</strong> and <strong>Chevron offshore Block 1</strong> are real multi-source MoUs/studies — not FID or flowing crude / drilling. <strong>TALCO–LUMAC</strong> (Tadawul, 6 Dec 2026; signed 5 Dec) and <strong>Al Jouf Cement–SSF</strong> (Tadawul, 7 Dec 2026) are six-month industrial MoUs. <strong>Damascus Gate</strong> (~US$26bn; SANA also used “Damascus Gateway” on 25 Dec) is a non-binding governorate proposal covering Jobar, Qaboun, eastern Bab Sharqi and part of Harasta. SANA reported a one-month objection right; if a majority of owners object, the governorate said it would prepare zoning plans under existing legislation. A <time datetime="2026-12-31">31 December 2026</time> presidential meeting reviewed residents’ needs. The proposal stays off the started Top 10 until contracts or CapEx exist.
-            <a href="https://sana.sy/en/investment/2371438/" target="_blank" rel="noopener noreferrer">SANA, 25 Dec 2026</a>;
-            <a href="https://sana.sy/en/syria/2372889/" target="_blank" rel="noopener noreferrer">SANA, 31 Dec 2026</a>.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="dropped" style="margin-top:28px">
-      <div class="section-head">
-        <h2>Dropped or demoted</h2>
-        <p>Claims that failed the skeptic pass (compact).</p>
-      </div>
-      <div class="callout">
-        <ul class="small" style="margin:0;padding-left:1.2em">
-          <li>August 2025 “$14bn / 12 mega-projects finalized” — MoU ceremony, not financed build-out; UBAKO “Damascus Towers” delivery claim dropped.</li>
-          <li>Eagle Hills / multi-tens-of-billions real-estate headlines — media / MoU scale; keep off the started ranking until ops or CapEx evidence.</li>
-          <li>Arada / Alabbar multi-billion mixed-use headlines — announcement / MoU scale until ops or CapEx evidence (secondary press).</li>
-          <li>TAV inside the $7bn <em>energy</em> consortium / single “$11bn energy deal” — TAV is airport track; $11bn is media bundling.</li>
-          <li>Starlink as a started commercial deal — unlicensed / authorization required.</li>
-          <li>World Bank <strong>US$216bn</strong> reconstruction estimate — cost frame, not a deal
-            (<a href="https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion" target="_blank" rel="noopener noreferrer">WB, 21 Oct 2025</a>).
-          </li>
-          <li>Headline reconstruction / MoU totals in the tens of billions — announcement colour; kept off the started ranking and off Figures KPIs.</li>
-          <li>Ministry industrial-licence snapshots as live Canadian KPIs — as-of colour on the industrial section only.</li>
-          <li>Gulf highway construction-start claims without a ministry or SANA primary — held until a Syrian institutional source confirms start.</li>
-        </ul>
-      </div>
-      <p class="small" style="margin-top:12px">Opacity and preliminary-deal critiques:
-        <a href="https://www.washingtoninstitute.org/policy-analysis/politics-blocking-syrias-energy-recovery" target="_blank" rel="noopener noreferrer">Washington Institute (May 2026)</a> ·
-        <a href="https://www.forbes.com/sites/guneyyildiz/2026/02/09/saudi-arabias-syria-bet-3-billion-before-the-rules-exist/" target="_blank" rel="noopener noreferrer">Forbes (Feb 2026)</a> ·
-        <a href="https://www.arab-reform.net/publication/deals-without-details-the-opaque-political-economy-of-syrias-new-mega-projects/" target="_blank" rel="noopener noreferrer">Arab Reform Initiative</a>.
-      </p>
-    </section>
-
-    <section id="canada" style="margin-top:28px">
-      <div class="section-head">
-        <h2>Canadian overlay</h2>
-        <p>This page does not clear Canadian participation in any deal above.</p>
-      </div>
-      <ul class="small">
-        <li>Screen counterparties against live Canadian Schedule 1 / GAC Syria resources before scoping.
-          <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener noreferrer">SOR/2011-114</a>
-        </li>
-        <li>Lawful under SEMA ≠ bank will process — institutional policy and AML/CFT still bind.
-          <a href="/sectors/aml-cft-kyc">AML / CFT / KYC brief</a> ·
-          <a href="/sectors/banking">Banking brief</a>
-        </li>
-        <li>Map US OFAC / EU / UK touchpoints (persons, banks, dollar clearing) separately.
-          <a href="/sanctions">Sanctions landscape</a>
-        </li>
+      <ul>
+        <li><strong>What we covered:</strong> energy, transport, real estate, telecom, and open tenders, including how openly each deal was reported.</li>
+        <li><strong>High confidence:</strong> several sources, and work or operations we can point to.</li>
+        <li><strong>Medium confidence:</strong> a credible signed deal, without independent proof of construction.</li>
+        <li><strong>Low confidence:</strong> a preliminary agreement, a single source, or a deal described as preliminary.</li>
+      </ul>
+      <p>We often cite Syria’s state news agency (SANA). Each sector list can hold ten projects. We leave it short when the evidence is thin. Banking, farming and water depend more on public grants, so their briefs cover them instead.</p>
+      <h3>Stage words used on this page</h3>
+      <ul>
+        <li><strong>Operating:</strong> people are using it now.</li>
+        <li><strong>Awarded or concession:</strong> a company has won the contract or the right to build and run it. It may not have started.</li>
+        <li><strong>Open tender:</strong> companies can still bid.</li>
+        <li><strong>Memorandum of understanding (MoU):</strong> a preliminary agreement to study or negotiate.</li>
+        <li><strong>Proposal:</strong> an offer that binds nobody.</li>
       </ul>
     </section>
 
-    <section id="sector-context" style="margin-top:28px">
+    <section id="ranking">
       <div class="section-head">
-        <h2>Sector context for Canadian readers</h2>
-        <p>Short paraphrase from State-funded Investor Guides — market friction colour only, <strong>not</strong> evidence that a mega-deal started. See <a href="/references#secondary-us">References — Secondary US</a>.</p>
+        <h2>The ten most advanced deals</h2>
+        <p class="plain"><strong>In plain terms:</strong> ports come first because they are working today. Our confidence ratings are research judgments, not legal opinions.</p>
       </div>
-      <div class="grid-2">
-        <article class="panel">
-          <h3>Banking &amp; payments</h3>
-          <p class="small">Correspondent access, FX, and documentation packs often block activity even when Canadian sectoral rules ease. Port and concession cashflows still need a processable rail.
-            <a href="/sectors/banking">Banking brief</a>
-          </p>
-        </article>
-        <article class="panel">
-          <h3>Energy &amp; power</h3>
-          <p class="small">Rehabilitation and generation themes attract interest; counterparties, beneficial owners, and goods classification remain first-order — mega-MoUs do not remove Schedule 1 risk.
-            <a href="/sectors/energy">Energy brief</a>
-          </p>
-        </article>
-        <article class="panel">
-          <h3>Telecom &amp; technology</h3>
-          <p class="small">Connectivity demand is real; national fibre/MNO awards are Gulf-led. Canadian niche framing stays vendor / services, not backbone concession ambition.
-            <a href="/sectors/telecom">Telecom brief</a>
-          </p>
-        </article>
-        <article class="panel">
-          <h3>Real estate &amp; construction</h3>
-          <p class="small">Housing and reconstruction demand sit beside land governance and documentation risk — Marota-style projects illustrate started ≠ de-risked. SIA licence / launch notes (Beaumont, Al-Olabi, Hama pack / Hama Park execution) are stage colour on the <a href="/sectors/real-estate">real estate brief</a> — not CapEx-complete megas.
-          </p>
-        </article>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Ten most advanced deals">
+        <table class="table numbered">
+          <thead><tr><th scope="col">Rank</th><th scope="col">Deal</th><th scope="col">Confidence</th><th scope="col">Stage</th><th scope="col">Sources</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>DP World, Tartus port: operating, with three cranes delivered in August 2026</td><td>High</td><td>Operating, equipment arriving</td><td><a class="tap" href="https://www.dpworld.com/en/news/dp-world-commences-operations-at-tartus-port" target="_blank" rel="noopener">DP World, Tartus operations, 12 Nov 2025</a>; <a class="tap" href="https://www.dpworld.com/en/news/dp-world-advances-port-of-tartous-modernisation-with-arrival-of-first-new-mobile-harbour-crane" target="_blank" rel="noopener">DP World, first crane, 1 July 2026</a>; <a class="tap" href="https://www.dpworld.com/en/news/dp-world-advances-syrias-economic-recovery-through-port-of-tartous-modernisation" target="_blank" rel="noopener">DP World, three cranes, 17 Aug 2026</a></td></tr>
+            <tr><td>2</td><td>CMA CGM, Latakia port: concession, 20% owned by AD Ports, plus inland ports</td><td>High</td><td>Operating</td><td><a class="tap" href="https://www.adportsgroup.com/en/news-and-media/2025/11/06/ad-ports-group-signs-agreement-with-cma-cgm-group-to-acquire-minority-stake-in-latakia-terminal" target="_blank" rel="noopener">AD Ports Group, Latakia stake, 6 Nov 2025</a>; <a class="tap" href="https://www.reuters.com/world/middle-east/syria-signs-deal-with-cma-cgm-operate-two-dry-ports-state-media-says-2026-05-22/" target="_blank" rel="noopener">Reuters, dry ports, 22 May 2026</a></td></tr>
+            <tr><td>3</td><td>M5 and M45 highway tenders</td><td>High, as a tender</td><td>Open tender</td><td><a class="tap" href="https://sana.sy/en/syria/2329459/" target="_blank" rel="noopener">SANA, highway tenders, 14 July 2026</a></td></tr>
+            <tr><td>4</td><td>SilkLink, led by stc: fibre, data and cable landing, about US$800M</td><td>High, as an award</td><td>Awarded</td><td><a class="tap" href="https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=1&amp;anId=93001&amp;cs=7010&amp;locale=en" target="_blank" rel="noopener">Saudi Exchange, SilkLink award, Feb 2026</a></td></tr>
+            <tr><td>5</td><td>Zain Syria: taking over the MTN network, licence about US$747M</td><td>Medium to high</td><td>Handover reported 1 January 2027; brand launch to come</td><td><a class="tap" href="https://sana.sy/en/economic/2372974/" target="_blank" rel="noopener">SANA, Zain takeover, 1 Jan 2027</a>; <a class="tap" href="https://www.zain.com/en/press-release/zain-syria-license-agreement" target="_blank" rel="noopener">Zain Group, licence agreement, 23 Dec 2026</a></td></tr>
+            <tr><td>6</td><td>Power plants led by UCC, about 5,000 megawatts</td><td>Medium to high</td><td>Early site work at all four sites; financing reported</td><td><a class="tap" href="https://moenergy.gov.sy/en/news/initial-phase-begins-for-power-generation-projects-in-deir-ez-zor-and-rural-aleppo-1" target="_blank" rel="noopener">Syrian Ministry of Energy, power sites, 2 July 2026</a>; <a class="tap" href="https://www.reuters.com/business/energy/syria-signs-7-billion-power-deal-with-qatars-ucc-holding-led-consortium-2025-05-29/" target="_blank" rel="noopener">Reuters, power deal, 29 May 2025</a>; <a class="tap" href="https://english.enabbaladi.net/archives/2026/08/jpmorgans-7-billion-financing-for-syrias-largest-deal/" target="_blank" rel="noopener">Enab Baladi, power project financing, Aug 2026</a></td></tr>
+            <tr><td>7</td><td>Damascus International Airport, about US$4B</td><td>Medium to high</td><td>Terminal 2 trial opening planned for 11 January 2027; Terminal 1 repairs to come</td><td><a class="tap" href="https://sana.sy/en/syria/2372216/" target="_blank" rel="noopener">SANA, airport Terminal 2, 28 Dec 2026</a>; <a class="tap" href="https://www.whitecase.com/news/press-release/white-case-advises-landmark-us4-billion-damascus-international-airport" target="_blank" rel="noopener">White &amp; Case, airport deal, Dec 2025</a>; <a class="tap" href="https://invest.gov.sy/Home/GetNews/3c65b446-3762-464a-a916-0bd38ab7889c" target="_blank" rel="noopener">Syrian Investment Authority, airport visit, 29 Sept 2026</a></td></tr>
+            <tr><td>8</td><td>Haditha–Baniyas oil pipeline: studies with Chevron and UCC</td><td>Medium</td><td>MoU and studies</td><td><a class="tap" href="https://apnews.com/article/oil-iraq-pipeline-deal-582b42f21cb62cfe8dc6c8e73d1dcafa" target="_blank" rel="noopener">Associated Press, Iraq pipeline, 17 July 2026</a></td></tr>
+            <tr><td>9</td><td>Chevron and UCC offshore Block 1</td><td>Medium</td><td>MoU; site chosen</td><td><a class="tap" href="https://www.reuters.com/business/energy/chevron-signs-initial-exploration-deal-syrian-waters-with-qatari-firm-2026-02-04/" target="_blank" rel="noopener">Reuters, Chevron offshore deal, 4 Feb 2026</a></td></tr>
+            <tr><td>10</td><td>Marota City and the Damascus Financial Centre (Baramkeh)</td><td>Medium</td><td>Under construction</td><td><a href="https://english.aawsat.com/features/5298493-rebuilding-war-torn-syria-through-opaque-real-estate-development" target="_blank" rel="noopener">Asharq Al-Awsat, real estate projects</a>; Enab Baladi</td></tr>
+          </tbody>
+        </table>
       </div>
-      <p class="small" style="margin-top:12px"><strong>Secondary attribution:</strong> U.S. Department of State–funded <em>Doing Business in Syria</em> Investor Guides (April 2026; Creative Associates International / Karam Shaar Advisory Limited) — paraphrase only; PDFs not hosted here. Embassy business page:
-        <a href="https://sy.usembassy.gov/business/" target="_blank" rel="noopener noreferrer">sy.usembassy.gov/business</a>.
-      </p>
     </section>
 
-    <section class="panel" style="margin-top:28px">
-      <h3>Source box</h3>
-      <p class="small"><strong>Deal primaries:</strong> DP World; AD Ports / CMA CGM; SANA (Damascus T2 trial-opening claim, 28 Dec 2026; Zain MTN takeover, 1 Jan 2027; Damascus Gate proposal; industrial licence snapshot, 16 Dec 2026; Decree 254 industrial machinery exemption, 31 Dec 2026); Tadawul (stc; TALCO; Al Jouf); MoT (SETS highway supervision); Zain Group licence agreement; Argaam / Tadawul (Al-Fayhaa inauguration); Reuters; AP; SIA news (airport visit, Beaumont, Al-Olabi, industrial launches). See <a href="/references#mega-projects">References — Mega-projects</a>.</p>
-      <p class="small"><strong>Secondary business intel:</strong> Enab Baladi (UCC financing colour); Syria Report (Gulf roads lead); Syria.tv (Al-Fayhaa production-start relay); Oxford Business Group Syria 2026 (MoU ≠ financed ops methodology). See <a href="/references#secondary-syria-business">References — Syria business intel</a>.</p>
-      <p class="small"><strong>Skeptic / cost frame:</strong> Washington Institute; Forbes; Arab Reform Initiative; World Bank $216bn reconstruction estimate.</p>
-      <p class="small">Related: <a href="/sectors/contribution">Contribution ranking</a> · <a href="/sectors/investment">Investment lens</a> · <a href="/tools">Screening assistant</a>.</p>
+    <section id="by-sector">
+      <div class="section-head">
+        <h2>Projects by sector</h2>
+        <p class="plain"><strong>In plain terms:</strong> the same evidence test, sector by sector. Licences, memorandums of understanding (MoUs) and proposals are labelled as such.</p>
+      </div>
+      <p>Damascus Gate appears as a proposal, not as a started project. Very large property headlines from Eagle Hills and Arada stay on the <a href="#dropped">left-out list</a> until there is evidence of building or operations.</p>
     </section>
 
-    <section class="grid-2" style="margin-top:28px">
-      <article class="panel">
-        <h3>Next step</h3>
-        <p class="small">Run a structured first pass before assuming a concession corridor is bankable.</p>
-        <p class="small links"><a href="/tools">Open screening assistant</a></p>
-      </article>
-      <article class="panel">
-        <h3>Need triage?</h3>
-        <p class="small">Informational support request — not a legal clinic.</p>
-        <p class="small links"><a href="/support">Request support</a></p>
-      </article>
+    <section id="energy">
+      <div class="section-head">
+        <h2>Energy, oil and gas</h2>
+        <p class="plain"><strong>In plain terms:</strong> one grant is approved and early site work has begun on four power sites. No plant or pipeline is finished.</p>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Energy projects">
+        <table class="table numbered">
+          <thead><tr><th scope="col">#</th><th scope="col">Project</th><th scope="col">Confidence</th><th scope="col">Stage</th><th scope="col">Sources</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Power plants led by UCC, about 5,000 megawatts</td><td>Medium to high</td><td>Early site work at all four sites; financing reported</td><td><a class="tap" href="https://moenergy.gov.sy/en/news/initial-phase-begins-for-power-generation-projects-in-deir-ez-zor-and-rural-aleppo-1" target="_blank" rel="noopener">Syrian Ministry of Energy, power sites, 2 July 2026</a>; <a class="tap" href="https://www.reuters.com/business/energy/syria-signs-7-billion-power-deal-with-qatars-ucc-holding-led-consortium-2025-05-29/" target="_blank" rel="noopener">Reuters, power deal, 29 May 2025</a>; <a class="tap" href="https://english.enabbaladi.net/archives/2026/08/jpmorgans-7-billion-financing-for-syrias-largest-deal/" target="_blank" rel="noopener">Enab Baladi, power project financing, Aug 2026</a></td></tr>
+            <tr><td>2</td><td>World Bank Syria Electricity Emergency Project</td><td>High, as a grant</td><td>US$146M grant approved</td><td><a class="tap" href="https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development" target="_blank" rel="noopener">World Bank, electricity grant, 25 June 2025</a>; <a class="tap" href="/figures#wb-ida">World Bank grants</a></td></tr>
+            <tr><td>3</td><td>Haditha–Baniyas oil pipeline</td><td>Medium</td><td>MoU and studies</td><td><a class="tap" href="https://apnews.com/article/oil-iraq-pipeline-deal-582b42f21cb62cfe8dc6c8e73d1dcafa" target="_blank" rel="noopener">Associated Press, Iraq pipeline, 17 July 2026</a></td></tr>
+            <tr><td>4</td><td>Chevron and UCC offshore Block 1</td><td>Medium</td><td>MoU; site chosen</td><td><a class="tap" href="https://www.reuters.com/business/energy/chevron-signs-initial-exploration-deal-syrian-waters-with-qatari-firm-2026-02-04/" target="_blank" rel="noopener">Reuters, Chevron offshore deal, 4 Feb 2026</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Service work is the likelier opening for Canadians. See the <a href="/sectors/energy">energy brief</a>.</p>
     </section>
+
+    <section id="transport">
+      <div class="section-head">
+        <h2>Ports, airports and roads</h2>
+        <p class="plain"><strong>In plain terms:</strong> this is where the evidence of real work is strongest, led by the two ports.</p>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Transport projects">
+        <table class="table numbered">
+          <thead><tr><th scope="col">#</th><th scope="col">Project</th><th scope="col">Confidence</th><th scope="col">Stage</th><th scope="col">Sources</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>DP World, Tartus port</td><td>High</td><td>Operating, equipment arriving</td><td><a class="tap" href="https://www.dpworld.com/en/news/dp-world-advances-syrias-economic-recovery-through-port-of-tartous-modernisation" target="_blank" rel="noopener">DP World, three cranes, 17 Aug 2026</a></td></tr>
+            <tr><td>2</td><td>CMA CGM, Latakia port, with AD Ports and inland ports</td><td>High</td><td>Operating</td><td><a class="tap" href="https://www.adportsgroup.com/en/news-and-media/2025/11/06/ad-ports-group-signs-agreement-with-cma-cgm-group-to-acquire-minority-stake-in-latakia-terminal" target="_blank" rel="noopener">AD Ports Group, Latakia stake, 6 Nov 2025</a>; <a class="tap" href="https://www.reuters.com/world/middle-east/syria-signs-deal-with-cma-cgm-operate-two-dry-ports-state-media-says-2026-05-22/" target="_blank" rel="noopener">Reuters, dry ports, 22 May 2026</a></td></tr>
+            <tr><td>3</td><td>Damascus International Airport, about US$4B</td><td>Medium to high</td><td>Terminal 2 trial opening planned for 11 January 2027; Terminal 1 repairs to come</td><td><a class="tap" href="https://sana.sy/en/syria/2372216/" target="_blank" rel="noopener">SANA, airport Terminal 2, 28 Dec 2026</a>; <a class="tap" href="https://www.whitecase.com/news/press-release/white-case-advises-landmark-us4-billion-damascus-international-airport" target="_blank" rel="noopener">White &amp; Case, airport deal, Dec 2025</a>; <a class="tap" href="https://invest.gov.sy/Home/GetNews/3c65b446-3762-464a-a916-0bd38ab7889c" target="_blank" rel="noopener">Syrian Investment Authority, airport visit, 29 Sept 2026</a></td></tr>
+            <tr><td>4</td><td>M5 and M45 highway tenders</td><td>High, as a tender</td><td>Open tender</td><td><a class="tap" href="https://sana.sy/en/syria/2329459/" target="_blank" rel="noopener">SANA, highway tenders, 14 July 2026</a></td></tr>
+            <tr><td>5</td><td>Road repairs by Gulf contractors, about 1,124 km and US$646M</td><td>Medium, one press source</td><td>Awards and signatures; many not started</td><td><a class="tap" href="https://syria-report.com/gulf-firms-secure-usd-646-million-in-contracts-to-rehabilitate-1124-km-of-roads/" target="_blank" rel="noopener">Syria Report, road contracts, 3 Nov 2026</a></td></tr>
+            <tr><td>6</td><td>Aleppo airport repairs, by Elaf and a Saudi consortium</td><td>Medium, one press source</td><td>Agreement; work expected early 2027</td><td><a class="tap" href="https://english.enabbaladi.net/archives/2026/09/saudi-fund-to-upgrade-aleppo-airport-for-over-2m-passengers/" target="_blank" rel="noopener">Enab Baladi, Aleppo airport, 12 Sept 2026</a></td></tr>
+            <tr><td>7</td><td>Damascus–Deir ez-Zor highway, 426 km, about US$320M</td><td>Medium to high, as an award</td><td>Supervision contract signed with SETS; start of construction not confirmed</td><td><a class="tap" href="https://www.mot.gov.sy/news/3418" target="_blank" rel="noopener">Syrian Ministry of Transport, Deir ez-Zor road, 17 Nov 2026</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="real-estate-projects">
+      <div class="section-head">
+        <h2>Real estate and construction</h2>
+        <p class="plain"><strong>In plain terms:</strong> one project is under construction. The rest are licences, launches or a proposal.</p>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Property projects">
+        <table class="table numbered">
+          <thead><tr><th scope="col">#</th><th scope="col">Project</th><th scope="col">Confidence</th><th scope="col">Stage</th><th scope="col">Sources</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Marota City and the Damascus Financial Centre (Baramkeh)</td><td>Medium</td><td>Under construction</td><td><a class="tap" href="https://english.aawsat.com/features/5298493-rebuilding-war-torn-syria-through-opaque-real-estate-development" target="_blank" rel="noopener">Asharq Al-Awsat, real estate projects</a></td></tr>
+            <tr><td>2</td><td>Beaumont Damascus</td><td>Medium</td><td>Development licence; first steps</td><td><a class="tap" href="https://invest.gov.sy/Home/GetNews/e5c4dc44-75f6-45bf-9e6e-ca670f0d4a58" target="_blank" rel="noopener">Syrian Investment Authority, Beaumont Damascus, 2 Sept 2026</a></td></tr>
+            <tr><td>3</td><td>Al-Olabi, Aleppo, alongside about US$800M in licences</td><td>Medium</td><td>Launched under new developer rules</td><td><a class="tap" href="https://invest.gov.sy/Home/GetNews/515fd0e1-b8ad-4eae-9fc2-0173e1724da3" target="_blank" rel="noopener">Syrian Investment Authority, Al-Olabi Aleppo, 28 Sept 2026</a></td></tr>
+            <tr><td>4</td><td>Eleven projects in Hama, launched 11 November 2026</td><td>Medium</td><td>Launched; work reported to have started at Hama Park</td><td><a class="tap" href="https://invest.gov.sy/Home/GetNews/6211fe21-60af-4261-a2ef-d24ce56e49b7" target="_blank" rel="noopener">Syrian Investment Authority, Hama Park, 29 Nov 2026</a></td></tr>
+            <tr><td>5</td><td>Damascus Gate (بوابة دمشق), about US$26B: Jobar, Qaboun, eastern Bab Sharqi and part of Harasta</td><td>Low</td><td>Non-binding proposal; owners have one month to object</td><td><a class="tap" href="https://sana.sy/en/investment/2371438/" target="_blank" rel="noopener">SANA, Damascus Gate proposal, 25 Dec 2026</a>; <a class="tap" href="https://sana.sy/en/syria/2371966/" target="_blank" rel="noopener">SANA, Damascus Gate exhibition, 27 Dec 2026</a>; <a class="tap" href="https://sana.sy/en/syria/2372889/" target="_blank" rel="noopener">SANA, Damascus Gate review, 31 Dec 2026</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>See the <a class="tap" href="/sectors/real-estate">real estate brief</a>.</p>
+    </section>
+
+    <section id="telecom-projects">
+      <div class="section-head">
+        <h2>Telecom and digital</h2>
+        <p class="plain"><strong>In plain terms:</strong> Gulf companies hold both large deals. Supplying them is the likelier opening for Canadians.</p>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Telecom projects">
+        <table class="table numbered">
+          <thead><tr><th scope="col">#</th><th scope="col">Project</th><th scope="col">Confidence</th><th scope="col">Stage</th><th scope="col">Sources</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>SilkLink, led by stc, about US$800M</td><td>High, as an award</td><td>Awarded</td><td><a class="tap" href="https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=1&amp;anId=93001&amp;cs=7010&amp;locale=en" target="_blank" rel="noopener">Saudi Exchange, SilkLink award, Feb 2026</a></td></tr>
+            <tr><td>2</td><td>Zain Syria: taking over the MTN network, licence about US$747M</td><td>Medium to high</td><td>Handover reported 1 January 2027; brand launch to come</td><td><a class="tap" href="https://sana.sy/en/economic/2372974/" target="_blank" rel="noopener">SANA, Zain takeover, 1 Jan 2027</a>; <a class="tap" href="https://www.zain.com/en/press-release/zain-syria-license-agreement" target="_blank" rel="noopener">Zain Group, licence agreement, 23 Dec 2026</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Zain’s move to 4G and 5G is still ahead. Starlink is <a href="#dropped">left out</a> because it needs authorization. See the <a href="/sectors/telecom">telecom brief</a>.</p>
+    </section>
+
+    <section id="industrial">
+      <div class="section-head">
+        <h2>Industrial</h2>
+        <p class="plain"><strong>In plain terms:</strong> one cement plant has opened. Two other plants report repair work, and two projects are only being studied.</p>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Industrial projects">
+        <table class="table numbered">
+          <thead><tr><th scope="col">#</th><th scope="col">Project</th><th scope="col">Confidence</th><th scope="col">Stage</th><th scope="col">Sources</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td>Al-Fayhaa white cement plant, Adra, by Saudi Arabia’s Northern Region Cement</td><td>Medium to high</td><td>Opened July 2025; production reported from March 2026</td><td><a class="tap" href="https://www.argaam.com/en/article/articledetail/id/1830181" target="_blank" rel="noopener">Argaam, Al-Fayhaa plant opening, 24 July 2025</a>; <a class="tap" href="https://www.syria.tv/%D8%A3%D9%88%D9%84-%D9%85%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%A5%D8%B3%D9%85%D9%86%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%8A%D8%A8%D8%AF%D8%A3-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A8%D9%80-150-%D8%A3%D9%84%D9%81-%D8%B7%D9%86-%D8%B3%D9%86%D9%88%D9%8A%D8%A7%D9%8B" target="_blank" rel="noopener">Syria TV, white cement production, 6 March 2026</a></td></tr>
+            <tr><td>2</td><td>Musalmiya cement plant repairs, Aleppo</td><td>Medium</td><td>Launched 2 October 2026</td><td><a class="tap" href="https://invest.gov.sy/Home/News" target="_blank" rel="noopener">Syrian Investment Authority, news page</a></td></tr>
+            <tr><td>3</td><td>Tartous cement plant, with QZ</td><td>Medium</td><td>Trial production and repairs reported 19 April 2026</td><td><a class="tap" href="https://invest.gov.sy/Home/News" target="_blank" rel="noopener">Syrian Investment Authority, news page</a></td></tr>
+            <tr><td>4</td><td>TALCO and LUMAC aluminium plant, 51% owned by TALCO</td><td>Low</td><td>Non-binding MoU for six months</td><td><a class="tap" href="https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=1&amp;anId=99657&amp;cs=4143&amp;locale=en" target="_blank" rel="noopener">Saudi Exchange, aluminium plant, 6 Dec 2026</a></td></tr>
+            <tr><td>5</td><td>Al Jouf Cement with the Syrian Sovereign Fund and Sarh Holding: study on moving a cement line</td><td>Low</td><td>MoU and feasibility study for six months</td><td><a class="tap" href="https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=1&amp;anId=99662&amp;cs=3091&amp;locale=en" target="_blank" rel="noopener">Saudi Exchange, Al Jouf Cement study, 7 Dec 2026</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3>Industrial licences in 2026</h3>
+      <p>Syria’s state news agency (SANA) reported these Ministry of Industry counts for January to November 2026. They show licences and applications, not finished factories. <a href="https://sana.sy/en/economic/2369014/" target="_blank" rel="noopener">SANA, industrial licences, 16 Dec 2026</a></p>
+      <ul>
+        <li>5,561 licences: 4,546 industrial, 1,009 craft and 6 under the investment law.</li>
+        <li>857 projects completed and 8,018 registered workers.</li>
+        <li>466 requests to expand, from 2025 to 7 October 2026. The ministry said the effect depends on finishing the work and producing more.</li>
+      </ul>
+      <h3>Duty exemption for industrial machinery</h3>
+      <p>SANA reported that Decree No. 254 of 2026 applies from 1 January 2027 for two years. It removes customs duties and other fees and taxes on production lines and machinery imported to set up, expand or modernize a licensed plant. Parts built into the equipment are covered, but spare parts imported separately are not. Customs may check later that the equipment is used as stated. This does not clear a Canadian export. <a href="https://sana.sy/en/economic/2372858/" target="_blank" rel="noopener">SANA, Decree 254 on industrial machinery, 31 Dec 2026</a></p>
+    </section>
+
+    <section id="stacks">
+      <div class="section-head">
+        <h2>What each stage looks like</h2>
+        <p class="plain"><strong>In plain terms:</strong> check how far a deal has got before you look at its dollar value.</p>
+      </div>
+      <h3>Operating now</h3>
+      <ul>
+        <li><strong>DP World, Tartus:</strong> operating since November 2025. Its first mobile harbour crane arrived in July 2026, and the company says all three were delivered by 17 August 2026. It claims this raises cargo capacity by about 40%. We have not verified that figure.</li>
+        <li><strong>CMA CGM, Latakia:</strong> a long-running terminal with an amended concession, a 20% stake held by AD Ports, and plans for more inland ports.</li>
+        <li><strong>Zain Syria:</strong> SANA reported on 1 January 2027 that Zain took over MTN Syria’s network, which serves more than 6 million subscribers. Phones may show 417-02 or the MTN name until Zain launches its brand. <a href="https://sana.sy/en/economic/2372974/" target="_blank" rel="noopener">SANA, Zain takeover, 1 Jan 2027</a></li>
+        <li><strong>Al-Fayhaa white cement:</strong> opened on 24 July 2025 at about US$20M, with capacity for 150,000 tonnes a year. Syria TV, citing the ministry and SANA, reported that production started in March 2026. <a href="https://www.argaam.com/en/article/articledetail/id/1830181" target="_blank" rel="noopener">Argaam, Al-Fayhaa plant opening, 24 July 2025</a></li>
+      </ul>
+      <h3>Awarded, not finished</h3>
+      <ul>
+        <li><strong>SilkLink:</strong> awarded to stc. We have not seen proof that the fibre network is built.</li>
+        <li><strong>Zain’s licence:</strong> Zain Group completed the agreement on 23 December 2026, with 75% held by Zain and 25% by the Syrian Sovereign Fund. SANA later reported a 20-year licence worth US$747M and US$996M in paid-in capital. <a href="https://www.zain.com/en/press-release/zain-syria-license-agreement" target="_blank" rel="noopener">Zain Group, licence agreement, 23 Dec 2026</a>; <a href="https://sana.sy/en/economic/2372974/" target="_blank" rel="noopener">SANA, Zain takeover, 1 Jan 2027</a></li>
+        <li><strong>UCC power plants:</strong> the Ministry of Energy reported on 2 July 2026 that early site work was under way at all four sites, including Deir ez-Zor and rural Aleppo. This is early work, not finished plants. <a href="https://moenergy.gov.sy/en/news/initial-phase-begins-for-power-generation-projects-in-deir-ez-zor-and-rural-aleppo-1" target="_blank" rel="noopener">Syrian Ministry of Energy, power sites, 2 July 2026</a>. Enab Baladi reported in August 2026 that a group of foreign banks was arranging about US$7B for a borrower outside the Syrian state. That is not clearance from a Canadian bank. <a href="https://english.enabbaladi.net/archives/2026/08/jpmorgans-7-billion-financing-for-syrias-largest-deal/" target="_blank" rel="noopener">Enab Baladi, power project financing, Aug 2026</a></li>
+        <li><strong>Damascus airport:</strong> the final concession terms were agreed, and the Syrian Investment Authority visited on 29 September 2026. SANA reported on 28 December 2026 that a trial opening of Terminal 2 was being prepared for 11 January 2027. It described about 13,000 square metres, up to 1.5 million passengers a year and a first Syrian Airlines flight to Copenhagen. Work on Terminal 1 would follow and take about six months. As of 1 January 2027, SANA had not reported that Terminal 2 had opened. <a href="https://sana.sy/en/syria/2372216/" target="_blank" rel="noopener">SANA, airport Terminal 2, 28 Dec 2026</a></li>
+      </ul>
+      <h3>Road contracts</h3>
+      <ul>
+        <li><strong>Gulf contractors:</strong> Syria Report says they won work on about 1,124 km of roads, with a budget near US$646M. Many contracts still need a final signature or a start date, and allow 400 to 900 days. We are waiting for a Syrian official source to confirm this. <a href="https://syria-report.com/gulf-firms-secure-usd-646-million-in-contracts-to-rehabilitate-1124-km-of-roads/" target="_blank" rel="noopener">Syria Report, road contracts, 3 Nov 2026</a></li>
+        <li><strong>Damascus–Deir ez-Zor:</strong> the Ministry of Transport confirmed on 17 November 2026 that Saudi Arabia’s SETS won the contract to supervise repairs to the 426 km road and a second carriageway. The ministry gives a cost of about US$320 million and up to 800 days of work. It does not say construction has started. <a href="https://www.mot.gov.sy/news/3418" target="_blank" rel="noopener">Syrian Ministry of Transport, Deir ez-Zor road, 17 Nov 2026</a></li>
+      </ul>
+      <h3>Licensed or launched</h3>
+      <ul>
+        <li><strong>Beaumont Damascus:</strong> development licence, 2 September 2026. <a href="https://invest.gov.sy/Home/GetNews/e5c4dc44-75f6-45bf-9e6e-ca670f0d4a58" target="_blank" rel="noopener">Syrian Investment Authority, Beaumont Damascus, 2 Sept 2026</a></li>
+        <li><strong>Al-Olabi, Aleppo:</strong> first project under the new developer rules, 28 September 2026, alongside about US$800M in Aleppo licences. <a href="https://invest.gov.sy/Home/GetNews/515fd0e1-b8ad-4eae-9fc2-0173e1724da3" target="_blank" rel="noopener">Syrian Investment Authority, Al-Olabi Aleppo, 28 Sept 2026</a></li>
+        <li><strong>Musalmiya cement:</strong> repairs launched 2 October 2026. <a href="https://invest.gov.sy/Home/News" target="_blank" rel="noopener">Syrian Investment Authority, news page</a></li>
+        <li><strong>Hama:</strong> eleven projects launched 11 November 2026. Work at Hama Park was reported on 29 November 2026. <a href="https://invest.gov.sy/Home/GetNews/6211fe21-60af-4261-a2ef-d24ce56e49b7" target="_blank" rel="noopener">Syrian Investment Authority, Hama Park, 29 Nov 2026</a></li>
+      </ul>
+      <p>The Syrian Investment Authority announces many more licences, MoUs and launches. Most are not finished projects.</p>
+      <h3>Open for bids</h3>
+      <ul>
+        <li><strong>M5 and M45 highways:</strong> open to Syrian and international bidders, as reported on 14 July 2026. These are invitations to bid, not construction contracts. <a href="https://sana.sy/en/syria/2329459/" target="_blank" rel="noopener">SANA, highway tenders, 14 July 2026</a></li>
+      </ul>
+      <h3>Studies and proposals</h3>
+      <ul>
+        <li><strong>Haditha–Baniyas pipeline and Chevron’s Block 1:</strong> several sources confirm the MoUs and studies. As of our research there was no final investment decision, no drilling and no oil flowing.</li>
+        <li><strong>Two industrial MoUs:</strong> TALCO and LUMAC (signed 5 December 2026, announced the next day) and Al Jouf Cement with the Syrian Sovereign Fund (announced 7 December 2026). Each lasts six months.</li>
+        <li><strong>Damascus Gate:</strong> a non-binding proposal from Damascus Governorate, worth about US$26B. SANA also called it “Damascus Gateway” on 25 December 2026. Owners have one month to object. If most do, the governorate said it would prepare zoning plans under existing law. A presidential meeting on 31 December 2026 reviewed residents’ needs. It stays out of the top ten until there are contracts or work on site. <a href="https://sana.sy/en/investment/2371438/" target="_blank" rel="noopener">SANA, Damascus Gate proposal, 25 Dec 2026</a>; <a href="https://sana.sy/en/syria/2372889/" target="_blank" rel="noopener">SANA, Damascus Gate review, 31 Dec 2026</a></li>
+      </ul>
+    </section>
+
+    <section id="dropped">
+      <div class="section-head">
+        <h2>What we left out</h2>
+        <p class="plain"><strong>In plain terms:</strong> these headlines did not survive our checks.</p>
+      </div>
+      <ul>
+        <li><strong>“US$14B, 12 mega-projects finalized” (August 2025).</strong> This was a signing ceremony for MoUs, not financed construction. We also dropped UBAKO’s claim about “Damascus Towers”.</li>
+        <li><strong>Eagle Hills property plans worth tens of billions.</strong> Media and MoU figures only, until there is work on site.</li>
+        <li><strong>Arada and Alabbar mixed-use plans worth billions.</strong> Announcements only, until there is work on site.</li>
+        <li><strong>TAV as part of the US$7B energy group, and a single “US$11B energy deal”.</strong> TAV is part of the airport project. The US$11B figure combines separate deals.</li>
+        <li><strong>Starlink as a started deal.</strong> It is unlicensed and needs authorization.</li>
+        <li><strong>The World Bank’s US$216B rebuilding figure.</strong> This is an estimate of cost, not a deal. <a href="https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion" target="_blank" rel="noopener">World Bank, reconstruction cost estimate, 21 Oct 2025</a></li>
+        <li><strong>Headline totals worth tens of billions.</strong> These add up announcements, so we do not count them.</li>
+        <li><strong>Gulf road construction reported as started.</strong> We are waiting for a Syrian official source.</li>
+      </ul>
+      <p>For more on how hard these deals are to verify, see <a href="https://www.washingtoninstitute.org/policy-analysis/politics-blocking-syrias-energy-recovery" target="_blank" rel="noopener">Washington Institute, energy recovery, May 2026</a>, <a href="https://www.forbes.com/sites/guneyyildiz/2026/02/09/saudi-arabias-syria-bet-3-billion-before-the-rules-exist/" target="_blank" rel="noopener">Forbes, Saudi investments, 9 Feb 2026</a> and <a href="https://www.arab-reform.net/publication/deals-without-details-the-opaque-political-economy-of-syrias-new-mega-projects/" target="_blank" rel="noopener">Arab Reform Initiative, mega-project transparency</a>.</p>
+    </section>
+
+    <section id="canada">
+      <div class="section-head">
+        <h2>What this means for Canadians</h2>
+        <p class="plain"><strong>In plain terms:</strong> nothing on this page clears you to take part. Check names, your bank and other countries’ rules first.</p>
+      </div>
+      <ul>
+        <li>Check every partner against Canada’s current sanctions list, called Schedule 1. <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener">Justice Laws, Syria Regulations and Schedule 1</a></li>
+        <li>A deal Canada allows can still be refused by your bank. See the <a href="/sectors/aml-cft-kyc">due-diligence brief</a> and the <a href="/sectors/banking">banking brief</a>.</li>
+        <li>Check US, EU and UK links separately: people, banks and US-dollar payments. See the <a href="/sanctions">sanctions page</a>.</li>
+      </ul>
+    </section>
+
+    <section id="sector-context">
+      <div class="section-head">
+        <h2>Sector background for Canadians</h2>
+        <p class="plain"><strong>In plain terms:</strong> this describes how the market works. It is not evidence that any deal has started.</p>
+      </div>
+      <ul>
+        <li><strong><a href="/sectors/banking">Banking</a>:</strong> foreign banking links, currency exchange and missing records often block payments. Money from ports and concessions needs a working payment route too.</li>
+        <li><strong><a href="/sectors/energy">Energy</a>:</strong> repair work attracts interest. A large MoU does not remove the sanctions risk.</li>
+        <li><strong><a href="/sectors/telecom">Telecom</a>:</strong> demand is real, but Gulf companies lead on national networks.</li>
+        <li><strong><a href="/sectors/real-estate">Real estate</a>:</strong> land records and ownership are real risks, even where building has started, as at Marota City.</li>
+      </ul>
+      <p>The market background here is paraphrased from <em>Doing Business in Syria</em>, a set of investor guides funded by the US State Department (April 2026, written by Creative Associates International and Karam Shaar Advisory Limited). It is not Canadian legal advice, and we do not host the PDF. See the <a href="https://sy.usembassy.gov/business/" target="_blank" rel="noopener">US Embassy in Syria, business page</a> and <a href="/references#secondary-us">how we use these guides</a>.</p>
+      <p>See <a class="tap" href="/references#mega-projects">all sources for these projects</a> and <a class="tap" href="/references#secondary-syria-business">business research on Syria</a>.</p>
+    </section>
+
+    <section id="next">
+      <h2>Next step</h2>
+      <p>Check one activity against the main questions before you assume a project can be paid for.</p>
+      <div class="hero-cta"><a class="btn btn-primary" href="/tools">Check your case</a><a class="btn" href="/support">Request support</a></div>
+    </section>
+    </div>
   </main>
 
-  <footer>
+  <!-- footer -->
+  <footer class="site-footer">
     <div class="wrap">
       <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">SyriaInsight</div>
+          <p>An independent research initiative on Canada–Syria sanctions and economic access. It is not currently a CRA-registered charity (CRA is the Canada Revenue Agency).</p>
+        </div>
         <div>
-          <div class="footer-brand">SyriaInsight.ca</div>
-          <p class="small">Public-interest research on Canada–Syria sanctions and economic access. SyriaInsight.ca is an independent research initiative and is not currently a CRA-registered charity.</p>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="/sectors">Sectors</a></li>
+            <li><a href="/sanctions">Sanctions</a></li>
+            <li><a href="/figures">Figures</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/glossary">Glossary</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Explore</strong>
-          <a href="/sectors">Economic sectors</a>
-          <a href="/sanctions">Sanctions landscape</a>
-          <a href="/faq">FAQ</a>
-          <a href="/tools">Screening assistant</a>
-          <a href="/support">Request support</a>
+        <div>
+          <h2>Get help</h2>
+          <ul>
+            <li><a href="/tools">Screening assistant</a></li>
+            <li><a href="/support">Request support</a></li>
+            <li><a href="mailto:hello@syriainsight.ca">Email us</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Trust</strong>
-          <a href="/about">Methodology</a>
-          <a href="/privacy">Privacy</a>
-          <a href="/references">References</a>
-          <a href="/changelog">Changelog</a>
+        <div>
+          <h2>How we work</h2>
+          <ul>
+            <li><a href="/about">Methodology</a></li>
+            <li><a href="/references">References</a></li>
+            <li><a href="/changelog">Changelog</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer-legal">
-        Informational guidance only — not legal advice; no lawyer–client relationship.
-        Content last reviewed: <time datetime="2027-01-01">1 January 2027</time>.
-        Prefer primary sources: Global Affairs Canada, Justice Laws, and Canada Gazette.
+        <p><strong>Not legal advice.</strong> SyriaInsight publishes research to support decisions. It does not clear transactions, confirm that a bank will process them, or create a lawyer–client relationship. Check official Government of Canada sources and speak to qualified counsel before you act.</p>
+        <p>Last reviewed <time datetime="2027-01-01">1 January 2027</time>.</p>
       </div>
     </div>
   </footer>
+
+  <dialog class="search" id="search" aria-label="Search the site">
+    <div class="search-bar">
+      <label for="searchInput">Search SyriaInsight
+        <input id="searchInput" type="text" inputmode="search" autocomplete="off" enterkeyhint="search"/>
+      </label>
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg></button>
+    </div>
+    <p class="search-status" id="searchStatus" role="status"></p>
+    <ul class="search-results" id="searchResults"></ul>
+  </dialog>
+  <!-- /footer -->
+  <script src="/js/search-index.js"></script>
   <script src="/js/site.js"></script>
 </body>
 </html>

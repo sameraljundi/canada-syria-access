@@ -22,7 +22,7 @@
   <meta name="twitter:image" content="https://syriainsight.ca/images/share.png"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="darkreader-lock"/>
-  <meta name="theme-color" content="#f4f6f7"/>
+  <meta name="theme-color" content="#ffffff"/>
   <script>
     (function () {
       var d = document.documentElement, t;
@@ -32,261 +32,318 @@
       d.dataset.theme = t;
     })();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="preload" href="/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/css/styles.css"/>
 </head>
 <body>
-  <div class="disclaimer-bar"><div class="wrap"><strong>Not legal advice.</strong> Public research and decision-support only. Verify against official Government of Canada sources and consult qualified counsel for transactions.</div></div>
-  <header>
-    <div class="wrap top">
+  <!-- header -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
       <a class="brand" href="/">
-        <div class="logo" aria-hidden="true">SI</div>
-        <div>
-          <div class="brand-name">SyriaInsight</div>
-          <div class="meta">Canada–Syria Sanctions &amp; Economic Access</div>
-        </div>
+        <span class="brand-mark" aria-hidden="true">SI</span>
+        <span>
+          <span class="brand-name">SyriaInsight</span>
+          <span class="brand-sub">Canada–Syria sanctions and economic access</span>
+        </span>
       </a>
-      <nav id="siteNav" aria-label="Primary">
-        <a href="/">Home</a>
-        <a href="/sanctions">Sanctions</a>
-        <a href="/faq">FAQ</a>
-        <a href="/sectors">Sectors</a>
-        <a href="/tools">Tools</a>
-        <a href="/figures">Figures</a>
-        <a href="/support">Support</a>
-        <a href="/about">About</a>
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <ul>
+          <li><a href="/sectors">Sectors</a></li>
+          <li><a href="/sanctions">Sanctions</a></li>
+          <li><a href="/tools">Tools</a></li>
+          <li><a href="/figures">Figures</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+        <a class="btn" href="/support">Support</a>
       </nav>
-      <button type="button" class="toggle" id="themeBtn" aria-label="Switch theme"><span class="to-dark">Dark</span><span class="to-light">Light</span></button>
-      <button type="button" class="toggle menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <button type="button" class="icon-btn" id="searchBtn" aria-label="Search the site" title="Search the site"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-search"/></svg></button>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Switch theme">
+        <svg class="icon i-moon" aria-hidden="true"><use href="/images/icons.svg#i-moon"/></svg>
+        <svg class="icon i-sun" aria-hidden="true"><use href="/images/icons.svg#i-sun"/></svg>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <svg class="icon i-open" aria-hidden="true"><use href="/images/icons.svg#i-menu"/></svg>
+        <svg class="icon i-close" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg>
+      </button>
     </div>
   </header>
+  <!-- /header -->
 
-  <main class="wrap page-hero">
-    <section class="hero">
-      <p class="eyebrow">References</p>
-      <h1>Sources cited on this site</h1>
-      <p class="lead">Primary Government of Canada sources first; secondary materials are listed separately and are not a substitute for the official text. Material site updates are also recorded on the <a href="/changelog">content change log</a>.</p>
-      <p class="updated">List reviewed: <time datetime="2027-01-01">1 January 2027</time> · Zain operating claim; Damascus Gate proposal; industrial licence snapshot; SETS highway supervision; Decree 252 / 254; wheat qard hasan; IsDB–SFD US$90M deposit; WASH pipe supply; Decree 250; Sham Cash licensing; education / Sy.R.I.A. pipeline</p>
+  <main id="main">
+    <section class="page-hero wrap">
+      <h1>References</h1>
+      <p class="plain"><strong>In plain terms:</strong> every source this site uses, with Canadian government sources first. Other sources give background and never replace the official text.</p>
+      <p class="updated">Last reviewed <time datetime="2027-01-01">1 January 2027</time>. We record important updates in the <a href="/changelog">content change log</a>.</p>
     </section>
 
-    <section class="panel" style="margin-bottom:20px">
-      <h3>Primary — Government of Canada</h3>
-      <ol class="small">
-        <li>Global Affairs Canada. <em>Canadian Sanctions Related to Syria</em> (includes 16 December 2026 C-219 / enabling-Act rename notice). <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">https://www.international.gc.ca/…/syria-syrie.aspx</a></li>
-        <li>Global Affairs Canada. <em>Canadian sanctions</em> hub notice: Bill C-219 Royal Assent; SEMA renamed <em>Global Sanctions and Special Economic Measures Act (Sergei Magnitsky Law No. 2)</em>. 16 December 2026. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/index.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC sanctions hub</a></li>
-        <li>Parliament of Canada. Bill C-219 Royal Assent — <em>International Anti-Corruption and Human Rights Act (Sergei Magnitsky Law No. 3)</em>, S.C. 2026, c. 28. 16 December 2026. <a href="https://www.parl.ca/documentviewer/en/45-1/bill/C-219/royal-assent" target="_blank" rel="noopener noreferrer">parl.ca — C-219 Royal Assent</a>; <a href="https://www.parl.ca/LEGISINFO/en/bill/45-1/c-219?view=details" target="_blank" rel="noopener noreferrer">LEGISinfo C-219</a></li>
-        <li>Department of Justice. <em>Special Economic Measures (Syria) Regulations</em>, SOR/2011-114 (Justice Laws consolidation current to 7 December 2026; last amended 13 February 2026 at review). <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener noreferrer">https://laws.justice.gc.ca/…/SOR-2011-114</a></li>
-        <li>Canada Gazette. <em>Regulations Amending the Special Economic Measures (Syria) Regulations</em> (SOR/2026-23). <a href="https://gazette.gc.ca/rp-pr/p2/2026/2026-02-25/html/sor-dors23-eng.html" target="_blank" rel="noopener noreferrer">https://gazette.gc.ca/…/sor-dors23-eng.html</a></li>
-        <li>Global Affairs Canada. “Minister Anand announces amendments to sanctions related to Syria.” News release, February 2026. <a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">canada.ca news release</a></li>
-        <li>Global Affairs Canada. “Backgrounder: Amendments to sanctions related to Syria.” February 2026. <a href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">canada.ca backgrounder</a></li>
-        <li>Global Affairs Canada. “Canada announces measures related to Syria.” News release, 5 December 2025 (State Immunity Act delisting; HTS Criminal Code delist). <a href="https://www.canada.ca/en/global-affairs/news/2025/12/canada-announces-measures-related-to-syria.html" target="_blank" rel="noopener noreferrer">canada.ca — 5 Dec 2025</a></li>
-        <li>Canada Gazette. <em>Order Amending the Order Establishing a List of Foreign State Supporters of Terrorism</em> (SOR/2025-251). <a href="https://gazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors251-eng.html" target="_blank" rel="noopener noreferrer">gazette.gc.ca — SOR/2025-251</a></li>
-        <li>Global Affairs Canada. <em>Canadian sanctions — Information and guidance</em>. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-directives.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC guidance hub</a></li>
-        <li>Global Affairs Canada. <em>Canadian Sanctions — Frequently asked questions</em>. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/faq.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC sanctions FAQ</a></li>
-        <li>Global Affairs Canada. <em>Essential information on Canadian sanctions</em>. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/essential-informations-essentielles.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC essential information</a></li>
-        <li>Global Affairs Canada. <em>Listed terrorist entities</em> (UNA / SEMA / Criminal Code frameworks). <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/terrorists-terroristes.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC — terrorists</a></li>
-        <li>Department of Justice. <em>Proceeds of Crime (Money Laundering) and Terrorist Financing Act</em> (PCMLTFA), R.S.C., 2000, c. 17. <a href="https://laws-lois.justice.gc.ca/eng/acts/P-24.501/" target="_blank" rel="noopener noreferrer">laws-lois.justice.gc.ca — P-24.501</a></li>
-        <li>Department of Justice. <em>Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations</em> (PCMLTFR), SOR/2002-184 (beneficial ownership ss. 138, 157). <a href="https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/" target="_blank" rel="noopener noreferrer">SOR/2002-184</a></li>
-        <li>Department of Justice. <em>Criminal Code</em>, s. 83.03 (terrorism financing). <a href="https://laws-lois.justice.gc.ca/eng/acts/c-46/section-83.03.html" target="_blank" rel="noopener noreferrer">s. 83.03</a></li>
-        <li>FINTRAC. <em>Guidance</em> hub. <a href="https://fintrac-canafe.canada.ca/guidance-directives/guidance-directives-eng" target="_blank" rel="noopener noreferrer">fintrac-canafe.canada.ca</a></li>
-        <li>FINTRAC. Advisory on the FATF public statements (15 July 2026). <a href="https://fintrac-canafe.canada.ca/notices-avis/avs/2026-07-15-eng" target="_blank" rel="noopener noreferrer">FINTRAC advisory</a></li>
-        <li>Office of the Privacy Commissioner of Canada. <em>PIPEDA requirements in brief</em>. <a href="https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_brief/" target="_blank" rel="noopener noreferrer">priv.gc.ca</a></li>
-        <li>Office of the Privacy Commissioner of Canada. <em>How PIPEDA applies to charitable and non-profit organizations</em>. <a href="https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/r_o_p/02_05_d_19/" target="_blank" rel="noopener noreferrer">priv.gc.ca</a></li>
+    <div class="wrap inner">
+    <section id="gov-canada">
+      <div class="section-head">
+        <h2>Government of Canada</h2>
+        <p class="plain"><strong>In plain terms:</strong> Canadian laws, regulations and official guidance. These come first on every page.</p>
+      </div>
+      <ol>
+        <li>Global Affairs Canada. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">Canadian Sanctions Related to Syria</a> (includes the 16 December 2026 notice that the act was renamed).</li>
+        <li>Global Affairs Canada. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/index.aspx?lang=eng" target="_blank" rel="noopener">Canadian sanctions</a> home page: the Special Economic Measures Act (SEMA) is renamed the Global Sanctions and Special Economic Measures Act (Sergei Magnitsky Law No. 2). 16 December 2026.</li>
+        <li>Parliament of Canada. Bill C-219 Royal Assent, <em>International Anti-Corruption and Human Rights Act (Sergei Magnitsky Law No. 3)</em>, S.C. 2026, c. 28. 16 December 2026. <a href="https://www.parl.ca/documentviewer/en/45-1/bill/C-219/royal-assent" target="_blank" rel="noopener">Royal Assent text</a>; <a href="https://www.parl.ca/LEGISINFO/en/bill/45-1/c-219?view=details" target="_blank" rel="noopener">progress of the bill</a></li>
+        <li>Department of Justice. <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener">Special Economic Measures (Syria) Regulations</a>, SOR/2011-114 (current to 7 December 2026 and last amended 13 February 2026 when we checked).</li>
+        <li>Canada Gazette. <a href="https://gazette.gc.ca/rp-pr/p2/2026/2026-02-25/html/sor-dors23-eng.html" target="_blank" rel="noopener">Regulations Amending the Special Economic Measures (Syria) Regulations</a> (SOR/2026-23).</li>
+        <li>Global Affairs Canada. <a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Minister Anand announces amendments to sanctions related to Syria</a>. News release, February 2026.</li>
+        <li>Global Affairs Canada. <a href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Backgrounder: Amendments to sanctions related to Syria</a>. February 2026.</li>
+        <li>Global Affairs Canada. <a href="https://www.canada.ca/en/global-affairs/news/2025/12/canada-announces-measures-related-to-syria.html" target="_blank" rel="noopener">Canada announces measures related to Syria</a>. News release, 5 December 2025 (changes under the State Immunity Act, and the removal of Hay’at Tahrir al-Sham from the Criminal Code list).</li>
+        <li>Canada Gazette. <a href="https://gazette.gc.ca/rp-pr/p2/2025/2025-12-17/html/sor-dors251-eng.html" target="_blank" rel="noopener">Order Amending the Order Establishing a List of Foreign State Supporters of Terrorism</a> (SOR/2025-251).</li>
+        <li>Global Affairs Canada. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-directives.aspx?lang=eng" target="_blank" rel="noopener">Canadian sanctions — Information and guidance</a>.</li>
+        <li>Global Affairs Canada. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/faq.aspx?lang=eng" target="_blank" rel="noopener">Canadian Sanctions — Frequently asked questions</a>.</li>
+        <li>Global Affairs Canada. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/essential-informations-essentielles.aspx?lang=eng" target="_blank" rel="noopener">Essential information on Canadian sanctions</a>.</li>
+        <li>Global Affairs Canada. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/terrorists-terroristes.aspx?lang=eng" target="_blank" rel="noopener">Listed terrorist entities</a> (under the United Nations Act, SEMA and the Criminal Code).</li>
+        <li>Department of Justice. <a href="https://laws-lois.justice.gc.ca/eng/acts/P-24.501/" target="_blank" rel="noopener">Proceeds of Crime (Money Laundering) and Terrorist Financing Act</a>, R.S.C., 2000, c. 17.</li>
+        <li>Department of Justice. <a href="https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/" target="_blank" rel="noopener">Proceeds of Crime (Money Laundering) and Terrorist Financing Regulations</a>, SOR/2002-184 (ownership rules, sections 138 and 157).</li>
+        <li>Department of Justice. <a href="https://laws-lois.justice.gc.ca/eng/acts/c-46/section-83.03.html" target="_blank" rel="noopener">Criminal Code</a>, s. 83.03 (terrorism financing).</li>
+        <li>Financial Transactions and Reports Analysis Centre of Canada (FINTRAC). <a href="https://fintrac-canafe.canada.ca/guidance-directives/guidance-directives-eng" target="_blank" rel="noopener">Guidance</a>.</li>
+        <li>FINTRAC. <a href="https://fintrac-canafe.canada.ca/notices-avis/avs/2026-07-15-eng" target="_blank" rel="noopener">Advisory on the Financial Action Task Force (FATF) public statements</a> (15 July 2026).</li>
+        <li>Office of the Privacy Commissioner of Canada. <a href="https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/pipeda_brief/" target="_blank" rel="noopener">PIPEDA requirements in brief</a>.</li>
+        <li>Office of the Privacy Commissioner of Canada. <a href="https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/r_o_p/02_05_d_19/" target="_blank" rel="noopener">How PIPEDA applies to charitable and non-profit organizations</a>.</li>
       </ol>
     </section>
 
-    <section id="aml-cft-kyc" class="panel" style="margin-bottom:20px">
-      <h3>Primary / institutional — AML / CFT / KYC &amp; FATF</h3>
-      <p class="small">Used on the <a href="/sectors/aml-cft-kyc">AML / CFT / KYC brief</a>. GoC and FINTRAC items above remain primary for Canadian law; FATF and foreign guidance are geographic / overlay inputs and do <strong>not</strong> replace SEMA screening.</p>
-      <ol class="small">
-        <li>FATF. <em>Jurisdictions under Increased Monitoring</em> (30 October 2026). <a href="https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-october-2026.html" target="_blank" rel="noopener noreferrer">fatf-gafi.org</a> (prior cycle: <a href="https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-june-2026.html" target="_blank" rel="noopener noreferrer">19 June 2026</a>)</li>
-        <li>Central Bank of Syria. <em>Strategy of the Central Bank of Syria 2026–2030</em> (AML/CFT, beneficial ownership, KYC/e-KYC pillar). <a href="https://www.cb.gov.sy/downloads/files/1778057803.PDF" target="_blank" rel="noopener noreferrer">cb.gov.sy (PDF)</a></li>
-        <li>European Commission. <em>FAQs — Sanctions on Syria</em> (sectoral lift May 2025; FAQ update Nov 2025). <a href="https://finance.ec.europa.eu/document/download/beeb3003-1268-499c-8101-3db164098cd6_en?filename=251117-faqs-sanctions-syria_en.pdf" target="_blank" rel="noopener noreferrer">EU Syria sanctions FAQ (PDF)</a></li>
-        <li>UK Government. <em>Supporting a secure and prosperous future for Syria — guidance for businesses and NGOs</em>. <a href="https://www.gov.uk/government/publications/supporting-syrias-future-guidance-for-businesses-and-aid-organisations/supporting-a-secure-and-prosperous-future-for-syria-guidance-for-businesses-and-ngos" target="_blank" rel="noopener noreferrer">gov.uk</a></li>
+    <section id="aml-cft-kyc">
+      <div class="section-head">
+        <h2>Money laundering and terrorist financing</h2>
+        <p class="plain"><strong>In plain terms:</strong> international and foreign guidance used in the <a href="/sectors/aml-cft-kyc">due-diligence brief</a>. Canadian law is in the list above.</p>
+      </div>
+      <ol>
+        <li>FATF. <em>Jurisdictions under Increased Monitoring</em> (30 October 2026). <a href="https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-october-2026.html" target="_blank" rel="noopener">October 2026 statement</a> (earlier: <a href="https://www.fatf-gafi.org/en/publications/High-risk-and-other-monitored-jurisdictions/increased-monitoring-june-2026.html" target="_blank" rel="noopener">June 2026 statement</a>)</li>
+        <li>Central Bank of Syria. <a href="https://www.cb.gov.sy/downloads/files/1778057803.PDF" target="_blank" rel="noopener">Strategy of the Central Bank of Syria 2026–2030</a> (anti-money-laundering, ownership registry and customer checks).</li>
+        <li>European Commission. <a href="https://finance.ec.europa.eu/document/download/beeb3003-1268-499c-8101-3db164098cd6_en?filename=251117-faqs-sanctions-syria_en.pdf" target="_blank" rel="noopener">FAQs — Sanctions on Syria</a> (measures lifted May 2025; FAQ updated November 2025).</li>
+        <li>UK Government. <a href="https://www.gov.uk/government/publications/supporting-syrias-future-guidance-for-businesses-and-aid-organisations/supporting-a-secure-and-prosperous-future-for-syria-guidance-for-businesses-and-ngos" target="_blank" rel="noopener">Supporting a secure and prosperous future for Syria — guidance for businesses and NGOs</a>.</li>
       </ol>
     </section>
 
-    <section id="mega-projects" class="panel" style="margin-bottom:20px">
-      <h3>Primary / institutional — mega-projects &amp; bids</h3>
-      <p class="small">Used on the <a href="/sectors/mega-projects">mega-projects brief</a>. Deal claims rely on company / wire / state primaries — not Investor Guides. Skeptic pieces below are secondary opacity critiques.</p>
-      <ol class="small">
-        <li>DP World. “DP World Commences Operations at Tartus Port.” 12 November 2025. <a href="https://www.dpworld.com/en/news/dp-world-commences-operations-at-tartus-port" target="_blank" rel="noopener noreferrer">dpworld.com</a></li>
-        <li>DP World. “DP World Advances Port of Tartous Modernisation with Arrival of First New Mobile Harbour Crane.” 1 July 2026. <a href="https://www.dpworld.com/en/news/dp-world-advances-port-of-tartous-modernisation-with-arrival-of-first-new-mobile-harbour-crane" target="_blank" rel="noopener noreferrer">dpworld.com</a></li>
-        <li>DP World. “DP World Advances Syria’s Economic Recovery Through Port of Tartous Modernisation.” 17 August 2026 (three MHCs delivered). <a href="https://www.dpworld.com/en/news/dp-world-advances-syrias-economic-recovery-through-port-of-tartous-modernisation" target="_blank" rel="noopener noreferrer">dpworld.com</a></li>
-        <li>AD Ports Group. Agreement with CMA CGM Group for minority stake in Latakia International Container Terminal. 6 November 2025. <a href="https://www.adportsgroup.com/en/news-and-media/2025/11/06/ad-ports-group-signs-agreement-with-cma-cgm-group-to-acquire-minority-stake-in-latakia-terminal" target="_blank" rel="noopener noreferrer">adportsgroup.com</a></li>
-        <li>SANA. Transport Ministry highway corridor tenders (M5 spine packages). 14 July 2026. <a href="https://sana.sy/en/syria/2329459/" target="_blank" rel="noopener noreferrer">sana.sy</a></li>
-        <li>SANA. “Damascus International Airport to open Terminal 2 on trial basis Jan. 11.” 28 December 2026 (GACA president statement; trial opening claimed, not full-airport completion). <a href="https://sana.sy/en/syria/2372216/" target="_blank" rel="noopener noreferrer">sana.sy/en/syria/2372216</a></li>
-        <li>SANA. “Zain takes over MTN Syria’s network serving more than 6 million subscribers.” 1 January 2027 (operating handover claimed; Zain brand launch pending; US$747m 20-year licence). <a href="https://sana.sy/en/economic/2372974/" target="_blank" rel="noopener noreferrer">sana.sy/en/economic/2372974</a></li>
-        <li>Zain Group. “Zain Group finalizes license agreement to operate Syria’s second national mobile network.” 23 December 2026 (75/25 with the Syrian Sovereign Fund). <a href="https://www.zain.com/en/press-release/zain-syria-license-agreement" target="_blank" rel="noopener noreferrer">zain.com</a></li>
-        <li>SANA. “Damascus Gateway: $26 billion project could mark major step in Syria’s reconstruction.” 25 December 2026 (non-binding governorate proposal; one-month owner objection window). <a href="https://sana.sy/en/investment/2371438/" target="_blank" rel="noopener noreferrer">sana.sy/en/investment/2371438</a></li>
-        <li>SANA. Damascus Gateway exhibition / consultation colour. 27 December 2026. <a href="https://sana.sy/en/syria/2371966/" target="_blank" rel="noopener noreferrer">sana.sy/en/syria/2371966</a></li>
-        <li>SANA. “President al-Sharaa discusses ‘Damascus Gate’ reconstruction project with ministers.” 31 December 2026 (proposal review; residents’ needs). <a href="https://sana.sy/en/syria/2372889/" target="_blank" rel="noopener noreferrer">sana.sy/en/syria/2372889</a></li>
-        <li>SANA. “Syria grants 5,561 industrial and craft licenses in 11 months.” 16 December 2026 (Ministry of Industry snapshot through November 2026; as-of colour, not a Figures KPI). <a href="https://sana.sy/en/economic/2369014/" target="_blank" rel="noopener noreferrer">sana.sy/en/economic/2369014</a></li>
-        <li>SANA. “President al-Sharaa exempts industrial production lines, machinery from customs duties.” 31 December 2026 (Decree No. 254 of 2026; licensed plants; two years from 1 January 2027; spare parts imported separately excluded; Syrian local-law colour). <a href="https://sana.sy/en/economic/2372858/" target="_blank" rel="noopener noreferrer">sana.sy/en/economic/2372858</a></li>
-        <li>Ministry of Transport (Syria). Damascus–Deir ez-Zor road rehabilitation — SETS supervision contract; ministry project cost about US$320 million; 426 km. 17 November 2026 (construction start not confirmed on this page). <a href="https://www.mot.gov.sy/news/3418" target="_blank" rel="noopener noreferrer">mot.gov.sy/news/3418</a></li>
-        <li>Argaam / Northern Region Cement Tadawul statement. “Northern Cement inaugurates Al-Fayhaa plant in Syria.” 24 July 2025 (~US$20m; 150,000 t/yr white cement). <a href="https://www.argaam.com/en/article/articledetail/id/1830181" target="_blank" rel="noopener noreferrer">argaam.com</a></li>
-        <li>Saudi Exchange (Tadawul). stc issuer announcement — SilkLink JV (SAR 3bn). February 2026. <a href="https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=1&amp;anId=93001&amp;cs=7010&amp;locale=en" target="_blank" rel="noopener noreferrer">saudiexchange.sa</a></li>
-        <li>Saudi Exchange (Tadawul). Al Taiseer Group TALCO — preliminary non-binding MoU with LUMAC for a Syrian aluminium factory (51% TALCO; six months). 6 December 2026. <a href="https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=1&amp;anId=99657&amp;cs=4143&amp;locale=en" target="_blank" rel="noopener noreferrer">saudiexchange.sa — TALCO</a></li>
-        <li>Saudi Exchange (Tadawul). Al Jouf Cement — MoU with the Syrian Sovereign Fund / Sarh Holding to study relocating an integrated cement line. 7 December 2026 (six months; investment structure pending studies). <a href="https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=1&amp;anId=99662&amp;cs=3091&amp;locale=en" target="_blank" rel="noopener noreferrer">saudiexchange.sa — Al Jouf</a></li>
-        <li>Reuters. “Syria signs $7 billion power deal with Qatar’s UCC Holding-led consortium.” 29 May 2025. <a href="https://www.reuters.com/business/energy/syria-signs-7-billion-power-deal-with-qatars-ucc-holding-led-consortium-2025-05-29/" target="_blank" rel="noopener noreferrer">reuters.com</a></li>
-        <li>Ministry of Energy (Syria). “Initial Phase Begins for Power Generation Projects in Deir ez-Zor and Rural Aleppo” (UCC early works / site prep at all four agreed sites). 2 July 2026. <a href="https://moenergy.gov.sy/en/news/initial-phase-begins-for-power-generation-projects-in-deir-ez-zor-and-rural-aleppo-1" target="_blank" rel="noopener noreferrer">moenergy.gov.sy</a></li>
-        <li>World Bank. “Syria’s Post-Conflict Reconstruction Costs Estimated at $216 Billion.” 21 October 2025 (cost frame, not a deal). <a href="https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion" target="_blank" rel="noopener noreferrer">worldbank.org</a></li>
-        <li>Syrian Investment Authority. Field visit — Damascus International Airport development (UCK). 29 September 2026. <a href="https://invest.gov.sy/Home/GetNews/3c65b446-3762-464a-a916-0bd38ab7889c" target="_blank" rel="noopener noreferrer">invest.gov.sy</a></li>
-        <li>Syrian Investment Authority. Beaumont Damascus — development / real-estate investment licence. 2 September 2026. <a href="https://invest.gov.sy/Home/GetNews/e5c4dc44-75f6-45bf-9e6e-ca670f0d4a58" target="_blank" rel="noopener noreferrer">invest.gov.sy</a></li>
-        <li>Syrian Investment Authority. Al-Olabi Aleppo launch under new real-estate developer regime; ~US$800M Aleppo licence pack follow-up. 28 September 2026. <a href="https://invest.gov.sy/Home/GetNews/515fd0e1-b8ad-4eae-9fc2-0173e1724da3" target="_blank" rel="noopener noreferrer">invest.gov.sy</a></li>
-        <li>Syrian Investment Authority. Hama Park — announcement → execution works (within Hama 11-project launch pack). 29 November 2026. <a href="https://invest.gov.sy/Home/GetNews/6211fe21-60af-4261-a2ef-d24ce56e49b7" target="_blank" rel="noopener noreferrer">invest.gov.sy</a></li>
-        <li>Syrian Investment Authority. News hub (Musalmiya cement rehab launch 2 Oct 2026; Hama 11-project launch pack 11 Nov 2026 — licence/launch stage). <a href="https://invest.gov.sy/Home/News" target="_blank" rel="noopener noreferrer">invest.gov.sy/Home/News</a></li>
-        <li>Washington Institute for Near East Policy. “The Politics Blocking Syria’s Energy Recovery.” May 2026 (secondary). <a href="https://www.washingtoninstitute.org/policy-analysis/politics-blocking-syrias-energy-recovery" target="_blank" rel="noopener noreferrer">washingtoninstitute.org</a></li>
-        <li>Forbes. “Saudi Arabia’s Syria Bet: $3 Billion Before the Rules Exist.” 9 February 2026 (secondary). <a href="https://www.forbes.com/sites/guneyyildiz/2026/02/09/saudi-arabias-syria-bet-3-billion-before-the-rules-exist/" target="_blank" rel="noopener noreferrer">forbes.com</a></li>
-        <li>Arab Reform Initiative. “Deals Without Details: The Opaque Political Economy of Syria’s New Mega-Projects” (secondary). <a href="https://www.arab-reform.net/publication/deals-without-details-the-opaque-political-economy-of-syrias-new-mega-projects/" target="_blank" rel="noopener noreferrer">arab-reform.net</a></li>
+    <section id="mega-projects">
+      <div class="section-head">
+        <h2>Mega-projects and tenders</h2>
+        <p class="plain"><strong>In plain terms:</strong> company statements, official announcements and news reports used in the <a href="/sectors/mega-projects">mega-projects brief</a>. The last three are critical reviews.</p>
+      </div>
+      <ol>
+        <li>DP World. <a href="https://www.dpworld.com/en/news/dp-world-commences-operations-at-tartus-port" target="_blank" rel="noopener">DP World Commences Operations at Tartus Port</a>. 12 November 2025.</li>
+        <li>DP World. <a href="https://www.dpworld.com/en/news/dp-world-advances-port-of-tartous-modernisation-with-arrival-of-first-new-mobile-harbour-crane" target="_blank" rel="noopener">DP World Advances Port of Tartous Modernisation with Arrival of First New Mobile Harbour Crane</a>. 1 July 2026.</li>
+        <li>DP World. <a href="https://www.dpworld.com/en/news/dp-world-advances-syrias-economic-recovery-through-port-of-tartous-modernisation" target="_blank" rel="noopener">DP World Advances Syria’s Economic Recovery Through Port of Tartous Modernisation</a>. 17 August 2026 (three cranes delivered).</li>
+        <li>AD Ports Group. <a href="https://www.adportsgroup.com/en/news-and-media/2025/11/06/ad-ports-group-signs-agreement-with-cma-cgm-group-to-acquire-minority-stake-in-latakia-terminal" target="_blank" rel="noopener">Agreement with CMA CGM Group for minority stake in Latakia International Container Terminal</a>. 6 November 2025.</li>
+        <li>Syria’s state news agency (SANA). <a href="https://sana.sy/en/syria/2329459/" target="_blank" rel="noopener">Transport Ministry tenders for the M5 highway</a>. 14 July 2026.</li>
+        <li>SANA. <a href="https://sana.sy/en/syria/2372216/" target="_blank" rel="noopener">Damascus International Airport to open Terminal 2 on trial basis Jan. 11</a>. 28 December 2026 (a trial opening is planned; the whole airport is not finished).</li>
+        <li>SANA. <a href="https://sana.sy/en/economic/2372974/" target="_blank" rel="noopener">Zain takes over MTN Syria’s network serving more than 6 million subscribers</a>. 1 January 2027 (handover reported; brand launch to come; 20-year licence worth US$747M).</li>
+        <li>Zain Group. <a href="https://www.zain.com/en/press-release/zain-syria-license-agreement" target="_blank" rel="noopener">Zain Group finalizes license agreement to operate Syria’s second national mobile network</a>. 23 December 2026 (75% Zain, 25% Syrian Sovereign Fund).</li>
+        <li>SANA. <a href="https://sana.sy/en/investment/2371438/" target="_blank" rel="noopener">Damascus Gateway: $26 billion project could mark major step in Syria’s reconstruction</a>. 25 December 2026 (non-binding proposal; owners have one month to object).</li>
+        <li>SANA. <a href="https://sana.sy/en/syria/2371966/" target="_blank" rel="noopener">Damascus Gateway exhibition and public consultation</a>. 27 December 2026.</li>
+        <li>SANA. <a href="https://sana.sy/en/syria/2372889/" target="_blank" rel="noopener">President al-Sharaa discusses ‘Damascus Gate’ reconstruction project with ministers</a>. 31 December 2026 (review of the proposal and residents’ needs).</li>
+        <li>SANA. <a href="https://sana.sy/en/economic/2369014/" target="_blank" rel="noopener">Syria grants 5,561 industrial and craft licenses in 11 months</a>. 16 December 2026 (Ministry of Industry counts to November 2026).</li>
+        <li>SANA. <a href="https://sana.sy/en/economic/2372858/" target="_blank" rel="noopener">President al-Sharaa exempts industrial production lines, machinery from customs duties</a>. 31 December 2026 (Decree No. 254 of 2026; licensed plants; two years from 1 January 2027; spare parts imported separately are not covered).</li>
+        <li>Ministry of Transport (Syria). <a href="https://www.mot.gov.sy/news/3418" target="_blank" rel="noopener">Damascus–Deir ez-Zor road: supervision contract for SETS</a>. 17 November 2026 (426 km, about US$320 million; start of construction not confirmed).</li>
+        <li>Argaam, citing Northern Region Cement. <a href="https://www.argaam.com/en/article/articledetail/id/1830181" target="_blank" rel="noopener">Northern Cement inaugurates Al-Fayhaa plant in Syria</a>. 24 July 2025 (about US$20M; 150,000 tonnes a year).</li>
+        <li>Saudi Exchange (Tadawul). <a href="https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=1&amp;anId=93001&amp;cs=7010&amp;locale=en" target="_blank" rel="noopener">stc announcement on the SilkLink joint venture</a> (3 billion Saudi riyals). February 2026.</li>
+        <li>Saudi Exchange (Tadawul). <a href="https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=1&amp;anId=99657&amp;cs=4143&amp;locale=en" target="_blank" rel="noopener">Al Taiseer Group TALCO and LUMAC, non-binding memorandum of understanding (MoU) for a Syrian aluminium factory</a>. 6 December 2026.</li>
+        <li>Saudi Exchange (Tadawul). <a href="https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anCat=1&amp;anId=99662&amp;cs=3091&amp;locale=en" target="_blank" rel="noopener">Al Jouf Cement, MoU with the Syrian Sovereign Fund and Sarh Holding to study moving a cement line</a>. 7 December 2026 (six months).</li>
+        <li>Reuters. <a href="https://www.reuters.com/business/energy/syria-signs-7-billion-power-deal-with-qatars-ucc-holding-led-consortium-2025-05-29/" target="_blank" rel="noopener">Syria signs $7 billion power deal with Qatar’s UCC Holding-led consortium</a>. 29 May 2025.</li>
+        <li>Ministry of Energy (Syria). <a href="https://moenergy.gov.sy/en/news/initial-phase-begins-for-power-generation-projects-in-deir-ez-zor-and-rural-aleppo-1" target="_blank" rel="noopener">Initial Phase Begins for Power Generation Projects in Deir ez-Zor and Rural Aleppo</a> (early site work at all four UCC sites). 2 July 2026.</li>
+        <li>World Bank. <a href="https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion" target="_blank" rel="noopener">Syria’s Post-Conflict Reconstruction Costs Estimated at $216 Billion</a>. 21 October 2025 (an estimate of cost, not a deal).</li>
+        <li>Syrian Investment Authority. <a href="https://invest.gov.sy/Home/GetNews/3c65b446-3762-464a-a916-0bd38ab7889c" target="_blank" rel="noopener">Visit to the Damascus International Airport project</a>. 29 September 2026.</li>
+        <li>Syrian Investment Authority. <a href="https://invest.gov.sy/Home/GetNews/e5c4dc44-75f6-45bf-9e6e-ca670f0d4a58" target="_blank" rel="noopener">Beaumont Damascus development licence</a>. 2 September 2026.</li>
+        <li>Syrian Investment Authority. <a href="https://invest.gov.sy/Home/GetNews/515fd0e1-b8ad-4eae-9fc2-0173e1724da3" target="_blank" rel="noopener">Al-Olabi Aleppo, launched under new developer rules, with about US$800M in Aleppo licences</a>. 28 September 2026.</li>
+        <li>Syrian Investment Authority. <a href="https://invest.gov.sy/Home/GetNews/6211fe21-60af-4261-a2ef-d24ce56e49b7" target="_blank" rel="noopener">Start of work at Hama Park</a>. 29 November 2026.</li>
+        <li>Syrian Investment Authority. <a href="https://invest.gov.sy/Home/News" target="_blank" rel="noopener">News page</a> (Musalmiya cement repairs, 2 October 2026; eleven Hama projects, 11 November 2026).</li>
+        <li>Washington Institute for Near East Policy. <a href="https://www.washingtoninstitute.org/policy-analysis/politics-blocking-syrias-energy-recovery" target="_blank" rel="noopener">The Politics Blocking Syria’s Energy Recovery</a>. May 2026 (background).</li>
+        <li>Forbes. <a href="https://www.forbes.com/sites/guneyyildiz/2026/02/09/saudi-arabias-syria-bet-3-billion-before-the-rules-exist/" target="_blank" rel="noopener">Saudi Arabia’s Syria Bet: $3 Billion Before the Rules Exist</a>. 9 February 2026 (background).</li>
+        <li>Arab Reform Initiative. <a href="https://www.arab-reform.net/publication/deals-without-details-the-opaque-political-economy-of-syrias-new-mega-projects/" target="_blank" rel="noopener">Deals Without Details: The Opaque Political Economy of Syria’s New Mega-Projects</a> (background).</li>
       </ol>
     </section>
 
-    <section id="wb-ida" class="panel" style="margin-bottom:20px">
-      <h3>Primary / institutional — World Bank IDA grants</h3>
-      <p class="small">Used on <a href="/figures#wb-ida">Figures — WB IDA</a> and related sector notes. IDA grants are Syrian-side public financing — not Canadian SEMA clearance and not mega-deals. The US$216bn reconstruction figure remains a <strong>cost frame</strong>.</p>
-      <ol class="small">
-        <li>World Bank. Syria country overview — IDA arrears clearance (May 2025) and eligibility narrative. <a href="https://www.worldbank.org/ext/en/country/syria" target="_blank" rel="noopener noreferrer">worldbank.org/syria</a></li>
-        <li>World Bank. “Syria’s Post-Conflict Reconstruction Costs Estimated at $216 Billion.” 21 October 2025. <a href="https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion" target="_blank" rel="noopener noreferrer">worldbank.org</a></li>
-        <li>World Bank. “Syria: World Bank US$146 Million Grant to Improve Electricity Supply…” 25 June 2025. <a href="https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development" target="_blank" rel="noopener noreferrer">worldbank.org</a></li>
-        <li>World Bank. “New $20 Million Grant to Enhance Public Financial Management…” 11 March 2026 (Board 5 March 2026). <a href="https://www.worldbank.org/en/news/press-release/2026/03/11/new-20-million-grant-to-enhance-public-financial-management-for-syria-s-recovery-and-development" target="_blank" rel="noopener noreferrer">worldbank.org</a></li>
-        <li>World Bank. “Syria: World Bank Approves US$225 Million Financing to Restore Water and Health Services.” 23 April 2026 (US$150M water + US$75M health). <a href="https://www.worldbank.org/en/news/press-release/2026/04/23/syria-world-bank-approves-us-225-million-financing-to-restore-water-and-health-services" target="_blank" rel="noopener noreferrer">worldbank.org</a></li>
-        <li>World Bank. “Syria: World Bank Approves US$100 Million Grant for Financial Sector Modernization.” 7 August 2026 (Board 6 August 2026; P517399). <a href="https://www.worldbank.org/en/news/press-release/2026/08/07/syria-world-bank-approves-us-100-million-grant-for-financial-sector-modernization" target="_blank" rel="noopener noreferrer">worldbank.org</a></li>
-        <li>World Bank. “World Bank Managing Director in Damascus: A Long-Term Partnership for Syria’s Recovery.” 18 November 2026 (reconfirms US$491M five grants; STARRT MDTF; CPF prep). <a href="https://www.worldbank.org/en/news/press-release/2026/11/18/world-bank-managing-director-in-damascus-a-long-term-partnership-for-syria-s-recov" target="_blank" rel="noopener noreferrer">worldbank.org</a></li>
-        <li>Ministry of Agriculture and Agrarian Reform (Syria). STAR agriculture project preparation / design meetings (reported ~US$175M; pipeline until WB Board PR). 21 July 2026. <a href="https://moaar.gov.sy/article/683075" target="_blank" rel="noopener noreferrer">moaar.gov.sy</a></li>
-        <li>Ministry of Agriculture and Agrarian Reform (Syria). STAR final-stage talks with the World Bank (Syrian-side preparation colour; not a Board PR). 6 December 2026. <a href="https://moaar.gov.sy/article/400985" target="_blank" rel="noopener noreferrer">moaar.gov.sy</a></li>
-        <li>World Bank. Syria Smallholder Transformation for Agriculture Revitalization Project (STAR), P515346 — pipeline; Board date listed 21 January 2027 at review. <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P515346" target="_blank" rel="noopener noreferrer">projects.worldbank.org — P515346</a></li>
-        <li>World Bank. Syria Integrated Education Recovery Project, P515981 — pipeline; reported ~US$65M IDA; Board date listed 21 January 2027 at review; no grant commitment. <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P515981" target="_blank" rel="noopener noreferrer">projects.worldbank.org — P515981</a></li>
-        <li>Ministry of Transport (Syria). Preparatory US$3.9M railway grant activation / studies; main R2M project proposed for WB Board March 2027 (pipeline). 7 December 2026. <a href="https://www.mot.gov.sy/news/3436" target="_blank" rel="noopener noreferrer">mot.gov.sy</a></li>
-        <li>World Bank. Syria Railway Rehabilitation and Modernization Project, P517871 — pipeline; Board date listed 16 March 2027 at review. <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P517871" target="_blank" rel="noopener noreferrer">projects.worldbank.org — P517871</a></li>
-        <li>World Bank. Systems Rebuilding and Income Assistance (Sy.R.I.A.) Project, P520667 — pipeline; reported ~US$200M IDA; Board date listed 22 September 2027 at review; no grant commitment. <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P520667" target="_blank" rel="noopener noreferrer">projects.worldbank.org — P520667</a></li>
-        <li>European Commission. “EU opens new chapter in its relations with Syria” (~€620M 2026–2027 package; partner-channelled — not IDA Board). 9 January 2026. <a href="https://north-africa-middle-east-gulf.ec.europa.eu/news/eu-opens-new-chapter-its-relations-syria-2026-01-09_en" target="_blank" rel="noopener noreferrer">north-africa-middle-east-gulf.ec.europa.eu</a></li>
-        <li>Islamic Development Bank. “IsDB and SFD Sign US$90 Million Investment Deposit Agreement to Help Resume Development Financing in Syria and Support Its Recovery.” 31 December 2026 (SFD deposit, IsDB-administered; temporary bridge financing for Syria arrears; not an IDA Board grant and not a confirmed project approval). <a href="https://www.isdb.org/news/isdb-and-sfd-sign-us90-million-investment-deposit-agreement-to-help-resume-development-financing-in-syria-and-support-its-recovery" target="_blank" rel="noopener noreferrer">isdb.org</a></li>
-        <li>Saudi Press Agency. IsDB and SFD sign US$90 million investment deposit agreement. 31 December 2026. <a href="https://www.spa.gov.sa/N2769187" target="_blank" rel="noopener noreferrer">spa.gov.sa/N2769187</a></li>
-        <li>World Bank Group Finances One — Syrian Arab Republic (Latest Approved Projects). <a href="https://financesone.worldbank.org/countries/syrian%20arab%20republic" target="_blank" rel="noopener noreferrer">financesone.worldbank.org</a></li>
+    <section id="wb-ida">
+      <div class="section-head">
+        <h2>World Bank grants and other financing</h2>
+        <p class="plain"><strong>In plain terms:</strong> sources for the <a href="/figures#wb-ida">World Bank grants table</a>. The grants pay for Syrian public projects, and the US$216 billion figure is an estimate of need.</p>
+      </div>
+      <ol>
+        <li>World Bank. <a href="https://www.worldbank.org/ext/en/country/syria" target="_blank" rel="noopener">Syria country page</a> (debts to the International Development Association, or IDA, cleared in May 2025).</li>
+        <li>World Bank. <a href="https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion" target="_blank" rel="noopener">Syria’s Post-Conflict Reconstruction Costs Estimated at $216 Billion</a>. 21 October 2025.</li>
+        <li>World Bank. <a href="https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development" target="_blank" rel="noopener">Syria: World Bank US$146 Million Grant to Improve Electricity Supply…</a> 25 June 2025.</li>
+        <li>World Bank. <a href="https://www.worldbank.org/en/news/press-release/2026/03/11/new-20-million-grant-to-enhance-public-financial-management-for-syria-s-recovery-and-development" target="_blank" rel="noopener">New $20 Million Grant to Enhance Public Financial Management…</a> 11 March 2026 (approved 5 March 2026).</li>
+        <li>World Bank. <a href="https://www.worldbank.org/en/news/press-release/2026/04/23/syria-world-bank-approves-us-225-million-financing-to-restore-water-and-health-services" target="_blank" rel="noopener">Syria: World Bank Approves US$225 Million Financing to Restore Water and Health Services</a>. 23 April 2026 (US$150M for water and US$75M for health).</li>
+        <li>World Bank. <a href="https://www.worldbank.org/en/news/press-release/2026/08/07/syria-world-bank-approves-us-100-million-grant-for-financial-sector-modernization" target="_blank" rel="noopener">Syria: World Bank Approves US$100 Million Grant for Financial Sector Modernization</a>. 7 August 2026 (approved 6 August 2026; project P517399).</li>
+        <li>World Bank. <a href="https://www.worldbank.org/en/news/press-release/2026/11/18/world-bank-managing-director-in-damascus-a-long-term-partnership-for-syria-s-recov" target="_blank" rel="noopener">World Bank Managing Director in Damascus: A Long-Term Partnership for Syria’s Recovery</a>. 18 November 2026 (confirms five grants worth US$491M).</li>
+        <li>Ministry of Agriculture and Agrarian Reform (Syria). <a href="https://moaar.gov.sy/article/683075" target="_blank" rel="noopener">Preparation meetings for the STAR farming project</a> (about US$175M; not approved). 21 July 2026.</li>
+        <li>Ministry of Agriculture and Agrarian Reform (Syria). <a href="https://moaar.gov.sy/article/400985" target="_blank" rel="noopener">Final-stage talks with the World Bank on the STAR farming project</a> (not approved). 6 December 2026.</li>
+        <li>World Bank. <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P515346" target="_blank" rel="noopener">Syria Smallholder Transformation for Agriculture Revitalization Project, P515346</a> (proposed; Board date listed as 21 January 2027).</li>
+        <li>World Bank. <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P515981" target="_blank" rel="noopener">Syria Integrated Education Recovery Project, P515981</a> (proposed, about US$65M; Board date listed as 21 January 2027).</li>
+        <li>Ministry of Transport (Syria). <a href="https://www.mot.gov.sy/news/3436" target="_blank" rel="noopener">US$3.9M grant for railway studies</a> (main project proposed for March 2027). 7 December 2026.</li>
+        <li>World Bank. <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P517871" target="_blank" rel="noopener">Syria Railway Rehabilitation and Modernization Project, P517871</a> (proposed; Board date listed as 16 March 2027).</li>
+        <li>World Bank. <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P520667" target="_blank" rel="noopener">Systems Rebuilding and Income Assistance Project, P520667</a> (proposed, about US$200M; Board date listed as 22 September 2027).</li>
+        <li>European Commission. <a href="https://north-africa-middle-east-gulf.ec.europa.eu/news/eu-opens-new-chapter-its-relations-syria-2026-01-09_en" target="_blank" rel="noopener">EU opens new chapter in its relations with Syria</a> (about €620M for 2026–2027, mostly through partners). 9 January 2026.</li>
+        <li>Islamic Development Bank. <a href="https://www.isdb.org/news/isdb-and-sfd-sign-us90-million-investment-deposit-agreement-to-help-resume-development-financing-in-syria-and-support-its-recovery" target="_blank" rel="noopener">IsDB and SFD Sign US$90 Million Investment Deposit Agreement to Help Resume Development Financing in Syria and Support Its Recovery</a>. 31 December 2026 (a deposit to help settle Syria’s arrears; no project was approved).</li>
+        <li>Saudi Press Agency. <a href="https://www.spa.gov.sa/N2769187" target="_blank" rel="noopener">Islamic Development Bank and Saudi Fund for Development sign US$90 million deposit agreement</a>. 31 December 2026.</li>
+        <li>World Bank Group. <a href="https://financesone.worldbank.org/countries/syrian%20arab%20republic" target="_blank" rel="noopener">Approved projects in Syria</a>.</li>
       </ol>
     </section>
 
-    <section id="secondary-institutional" class="panel" style="margin-bottom:20px">
-      <h3>Primary / institutional — demand &amp; capability (non-GoC)</h3>
-      <p class="small">Used for reconstruction demand and Canadian capability framing on the <a href="/sectors/contribution">contribution ranking</a> and related sector briefs. These do <strong>not</strong> override Government of Canada sources for sanctions law.</p>
-      <ol class="small">
-        <li>World Bank. “Syria’s Post-Conflict Reconstruction Costs Estimated at $216 Billion.” Press release, 21 October 2025. <a href="https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion" target="_blank" rel="noopener noreferrer">worldbank.org</a></li>
-        <li>World Bank. “Syria: World Bank US$146 Million Grant to Improve Electricity Supply…” Press release, 25 June 2025. <a href="https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development" target="_blank" rel="noopener noreferrer">worldbank.org</a></li>
-        <li>Statistics Canada. “Environmental and clean technology products…” <em>The Daily</em>, 17 February 2026 (2024 data year). <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260217/dq260217e-eng.htm" target="_blank" rel="noopener noreferrer">statcan.gc.ca</a></li>
-        <li>Statistics Canada. <em>Canadian environmental and clean technology products statistical system — Guide</em> (includes precision agriculture taxonomy). Catalogue 16-511-x. <a href="https://www150.statcan.gc.ca/n1/pub/16-511-x/16-511-x2025001-eng.htm" target="_blank" rel="noopener noreferrer">statcan.gc.ca</a></li>
-        <li>FAO GIEWS. <em>Country brief — Syrian Arab Republic</em>. <a href="https://www.fao.org/giews/countrybrief/country.jsp?code=SYR" target="_blank" rel="noopener noreferrer">fao.org/giews</a></li>
+    <section id="secondary-institutional">
+      <div class="section-head">
+        <h2>What Syria needs and what Canada offers</h2>
+        <p class="plain"><strong>In plain terms:</strong> figures used in the <a href="/sectors/contribution">contribution ranking</a> and sector briefs. They do not change what Canadian law says.</p>
+      </div>
+      <ol>
+        <li>World Bank. <a href="https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion" target="_blank" rel="noopener">Syria’s Post-Conflict Reconstruction Costs Estimated at $216 Billion</a>. Press release, 21 October 2025.</li>
+        <li>World Bank. <a href="https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development" target="_blank" rel="noopener">Syria: World Bank US$146 Million Grant to Improve Electricity Supply…</a> Press release, 25 June 2025.</li>
+        <li>Statistics Canada. <a href="https://www150.statcan.gc.ca/n1/daily-quotidien/260217/dq260217e-eng.htm" target="_blank" rel="noopener">Environmental and clean technology products…</a> <em>The Daily</em>, 17 February 2026 (2024 data).</li>
+        <li>Statistics Canada. <a href="https://www150.statcan.gc.ca/n1/pub/16-511-x/16-511-x2025001-eng.htm" target="_blank" rel="noopener">Canadian environmental and clean technology products statistical system — Guide</a> (includes precision agriculture; catalogue 16-511-x).</li>
+        <li>UN Food and Agriculture Organization (FAO). <a href="https://www.fao.org/giews/countrybrief/country.jsp?code=SYR" target="_blank" rel="noopener">Country brief — Syrian Arab Republic</a>.</li>
       </ol>
     </section>
 
-    <section id="syria-agri" class="panel" style="margin-bottom:20px">
-      <h3>Primary / institutional — Syrian agri local law</h3>
-      <p class="small">Used on the <a href="/sectors/agri-food">agri-food brief</a> and related FAQ / investment pointers. Syrian decrees and ministry programmes are local-law colour — not Canadian SEMA clearance and not Figures KPIs.</p>
-      <ol class="small">
-        <li>SANA. “Syria exempts tractors and harvesters from import duties.” 31 December 2026 (Decree No. 252 of 2026, dated 30 December; in force from 1 January 2027; listed new/used farm machinery; Official Gazette publication called for). <a href="https://sana.sy/en/economic/2372842/" target="_blank" rel="noopener noreferrer">sana.sy/en/economic/2372842</a></li>
-        <li>SANA. “Syria offers interest-free loans to help farmers boost wheat production.” 31 December 2026 (Ministry of Agriculture wheat qard hasan; 20 kg seed / 20 kg urea / 15 L fuel per dunam; not a presidential decree). <a href="https://sana.sy/en/economic/2372833/" target="_blank" rel="noopener noreferrer">sana.sy/en/economic/2372833</a></li>
-        <li>SANA. “President al-Sharaa exempts industrial production lines, machinery from customs duties.” 31 December 2026 (Decree No. 254 of 2026; also cited on the mega-projects industrial section). <a href="https://sana.sy/en/economic/2372858/" target="_blank" rel="noopener noreferrer">sana.sy/en/economic/2372858</a></li>
+    <section id="syria-agri">
+      <div class="section-head">
+        <h2>Syrian farm and machinery rules</h2>
+        <p class="plain"><strong>In plain terms:</strong> Syrian decrees and programs used in the <a href="/sectors/agri-food">agri-food brief</a>. They do not change Canadian rules.</p>
+      </div>
+      <ol>
+        <li>SANA. <a href="https://sana.sy/en/economic/2372842/" target="_blank" rel="noopener">Syria exempts tractors and harvesters from import duties</a>. 31 December 2026 (Decree No. 252 of 2026, dated 30 December; in force from 1 January 2027; listed new and used farm machinery).</li>
+        <li>SANA. <a href="https://sana.sy/en/economic/2372833/" target="_blank" rel="noopener">Syria offers interest-free loans to help farmers boost wheat production</a>. 31 December 2026 (Ministry of Agriculture wheat loan program, called <em>qard hasan</em>).</li>
+        <li>SANA. <a href="https://sana.sy/en/economic/2372858/" target="_blank" rel="noopener">President al-Sharaa exempts industrial production lines, machinery from customs duties</a>. 31 December 2026 (Decree No. 254 of 2026; also used in the mega-projects brief).</li>
       </ol>
     </section>
 
-    <section id="syria-local" class="panel" style="margin-bottom:20px">
-      <h3>Primary / institutional — Syrian local colour (WASH, oil, payments)</h3>
-      <p class="small">Used on the <a href="/sectors/wash">WASH</a>, <a href="/sectors/energy#oil">energy</a>, and <a href="/sectors/banking">banking</a> briefs. Syrian ministry, decree, and CBS statements are local colour — not Canadian SEMA clearance, not CapEx-complete delivery, and not Figures KPIs.</p>
-      <ol class="small">
-        <li>SANA. “Syria begins supplying 420 km of pipe to rebuild water and sewer networks.” 1 January 2027 (381,544 m drinking-water pipe; 38,550 m sewer pipe; 210,083 network components; supply ≠ installation). <a href="https://sana.sy/en/syria/2373066/" target="_blank" rel="noopener noreferrer">sana.sy/en/syria/2373066</a></li>
-        <li>SANA. “Decree sets rules for Syria’s oil firm and puts initial capital at $20 million.” 31 December 2026 (Decree No. 250 of 2026; Syrian Petroleum Company; underground reserves remain state property). <a href="https://sana.sy/en/presidency/2372819/" target="_blank" rel="noopener noreferrer">sana.sy/en/presidency/2372819</a></li>
-        <li>SANA. “Syria’s Sham Cash moves closer to an electronic payments license.” 31 December 2026 (preliminary-licence progress under Decision 1124; no preliminary or final licence reported on that statement). <a href="https://sana.sy/en/economic/2372809/" target="_blank" rel="noopener noreferrer">sana.sy/en/economic/2372809</a></li>
+    <section id="syria-local">
+      <div class="section-head">
+        <h2>Syrian water, oil and payments news</h2>
+        <p class="plain"><strong>In plain terms:</strong> Syrian official statements used in the <a href="/sectors/wash">water</a>, <a href="/sectors/energy#oil">energy</a> and <a href="/sectors/banking">banking</a> briefs. They do not change Canadian rules.</p>
+      </div>
+      <ol>
+        <li>SANA. <a href="https://sana.sy/en/syria/2373066/" target="_blank" rel="noopener">Syria begins supplying 420 km of pipe to rebuild water and sewer networks</a>. 1 January 2027 (381,544 m drinking-water pipe; 38,550 m sewer pipe; 210,083 network parts; delivered, not installed).</li>
+        <li>SANA. <a href="https://sana.sy/en/presidency/2372819/" target="_blank" rel="noopener">Decree sets rules for Syria’s oil firm and puts initial capital at $20 million</a>. 31 December 2026 (Decree No. 250 of 2026; Syrian Petroleum Company; oil and gas reserves stay state property).</li>
+        <li>SANA. <a href="https://sana.sy/en/economic/2372809/" target="_blank" rel="noopener">Syria’s Sham Cash moves closer to an electronic payments license</a>. 31 December 2026 (progress toward a preliminary licence; none reported as issued).</li>
       </ol>
     </section>
 
-    <section id="foreign-us-sst" class="panel" style="margin-bottom:20px">
-      <h3>Foreign primary — United States Syria overlay</h3>
-      <p class="small">Used on <a href="/sanctions#us-overlay">Sanctions — U.S. overlay</a>, <a href="/faq#cross-border">FAQ cross-border</a>, <a href="/sectors/aml-cft-kyc">AML / CFT / KYC</a>, banking, telecom, and energy. These are <strong>U.S. law / overlay</strong> — not Canadian Schedule 1 clearance and not a substitute for OFAC person/entity screening where U.S. touchpoints remain. S. 3172 is listed only as a monitor item: it is not enacted.</p>
-      <ol class="small">
-        <li>The White House. Executive Order 14312, <em>Providing for the Revocation of Syria Sanctions</em>. 30 June 2025. <a href="https://www.whitehouse.gov/presidential-actions/2025/06/providing-for-the-revocation-of-syria-sanctions/" target="_blank" rel="noopener noreferrer">whitehouse.gov</a> · Federal Register, 3 July 2025. <a href="https://www.federalregister.gov/documents/2025/07/03/2025-12506/providing-for-the-revocation-of-syria-sanctions" target="_blank" rel="noopener noreferrer">federalregister.gov</a></li>
-        <li>U.S. Department of State. <em>Syria Sanctions</em> (comprehensive programme revoked; Caesar Act repealed; remaining designations; waivers; December 2026 BIS easing). <a href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener noreferrer">state.gov/syria-sanctions</a></li>
-        <li>United States Congress. National Defense Authorization Act for Fiscal Year 2026, Public Law 119-60, §8369 (repeal of the Caesar Syria Civilian Protection Act of 2019). Signed 18 December 2025. <a href="https://www.congress.gov/bill/119th-congress/senate-bill/1071/text/pl" target="_blank" rel="noopener noreferrer">congress.gov — P.L. 119-60</a> · statute text: <a href="https://www.congress.gov/119/plaws/publ60/PLAW-119publ60.htm" target="_blank" rel="noopener noreferrer">PLAW-119publ60</a></li>
-        <li>U.S. Department of State. <em>Rescission of the State Sponsor of Terrorism Determination Regarding Syria</em>. Federal Register, 31 August 2026 (effective 24 August 2026). <a href="https://www.federalregister.gov/documents/2026/08/31/2026-17653/rescission-of-the-state-sponsor-of-terrorism-determination-regarding-syria" target="_blank" rel="noopener noreferrer">federalregister.gov</a></li>
-        <li>U.S. Department of State. “Initiating Rescission Process of Syria’s Designation as a State Sponsor of Terrorism.” 8 July 2026. <a href="https://www.state.gov/releases/office-of-the-spokesperson/2026/07/initiating-rescission-process-of-syrias-designation-as-a-state-sponsor-of-terrorism" target="_blank" rel="noopener noreferrer">state.gov</a></li>
-        <li>Bureau of Industry and Security. <em>Revisions to Syria’s Country Group Status Under the Export Administration Regulations</em>. Federal Register, 10 December 2026 (effective 8 December 2026). <a href="https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations" target="_blank" rel="noopener noreferrer">federalregister.gov</a></li>
-        <li>The White House. Presidential Determination 2027-05 (Syria eligibility for defense articles and services). 20 November 2026; Federal Register, 2 December 2026. Military-assistance eligibility, not a sanctions repeal. <a href="https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles" target="_blank" rel="noopener noreferrer">federalregister.gov</a></li>
-        <li>U.S. Department of the Treasury, OFAC. <em>Sanctions and Export Controls Relief for Syria</em> (updated December 2026). Remaining list-based sanctions and export-control caveats. <a href="https://ofac.treasury.gov/media/934736/download?inline" target="_blank" rel="noopener noreferrer">ofac.treasury.gov</a></li>
-        <li>United States Congress. S. 3172, <em>A bill to repeal certain Acts that impose sanctions upon Syria</em>. Latest action on this review: Senate calendar, 27 July 2026. <strong>Not enacted.</strong> <a href="https://www.congress.gov/bill/119th-congress/senate-bill/3172" target="_blank" rel="noopener noreferrer">congress.gov/bill/119th-congress/senate-bill/3172</a></li>
+    <section id="foreign-us-sst">
+      <div class="section-head">
+        <h2>United States law</h2>
+        <p class="plain"><strong>In plain terms:</strong> official US sources for <a href="/sanctions#us-overlay">what US rules still cover</a>. They do not change Canada’s list. Senate Bill 3172 is listed only so we can follow it, because it is not law.</p>
+      </div>
+      <ol>
+        <li>The White House. Executive Order 14312, <em>Providing for the Revocation of Syria Sanctions</em>. 30 June 2025. <a href="https://www.whitehouse.gov/presidential-actions/2025/06/providing-for-the-revocation-of-syria-sanctions/" target="_blank" rel="noopener">White House text</a> · Federal Register, 3 July 2025. <a href="https://www.federalregister.gov/documents/2025/07/03/2025-12506/providing-for-the-revocation-of-syria-sanctions" target="_blank" rel="noopener">Federal Register text</a></li>
+        <li>US Department of State. <a href="https://www.state.gov/syria-sanctions" target="_blank" rel="noopener">Syria Sanctions</a> (what has ended, what remains, and the December 2026 export changes).</li>
+        <li>United States Congress. National Defense Authorization Act for Fiscal Year 2026, Public Law 119-60, §8369 (repeal of the Caesar Syria Civilian Protection Act of 2019). Signed 18 December 2025. <a href="https://www.congress.gov/bill/119th-congress/senate-bill/1071/text/pl" target="_blank" rel="noopener">bill text</a> and <a href="https://www.congress.gov/119/plaws/publ60/PLAW-119publ60.htm" target="_blank" rel="noopener">law text</a></li>
+        <li>US Department of State. <a href="https://www.federalregister.gov/documents/2026/08/31/2026-17653/rescission-of-the-state-sponsor-of-terrorism-determination-regarding-syria" target="_blank" rel="noopener">Rescission of the State Sponsor of Terrorism Determination Regarding Syria</a>. Federal Register, 31 August 2026 (effective 24 August 2026).</li>
+        <li>US Department of State. <a href="https://www.state.gov/releases/office-of-the-spokesperson/2026/07/initiating-rescission-process-of-syrias-designation-as-a-state-sponsor-of-terrorism" target="_blank" rel="noopener">Initiating Rescission Process of Syria’s Designation as a State Sponsor of Terrorism</a>. 8 July 2026.</li>
+        <li>Bureau of Industry and Security. <a href="https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations" target="_blank" rel="noopener">Revisions to Syria’s Country Group Status Under the Export Administration Regulations</a>. Federal Register, 10 December 2026 (effective 8 December 2026).</li>
+        <li>The White House. <a href="https://www.federalregister.gov/documents/2026/12/02/2026-24499/presidential-determination-on-eligibility-of-the-syrian-arab-republic-to-receive-defense-articles" target="_blank" rel="noopener">Presidential Determination 2027-05</a> (Syria eligibility for defense articles and services). 20 November 2026; Federal Register, 2 December 2026. This concerns military assistance, not sanctions.</li>
+        <li>US Department of the Treasury, Office of Foreign Assets Control (OFAC). <a href="https://ofac.treasury.gov/media/934736/download?inline" target="_blank" rel="noopener">Sanctions and Export Controls Relief for Syria</a> (updated December 2026). Names still listed and export controls that remain.</li>
+        <li>United States Congress. S. 3172, <a href="https://www.congress.gov/bill/119th-congress/senate-bill/3172" target="_blank" rel="noopener">A bill to repeal certain Acts that impose sanctions upon Syria</a>. Latest action on this review: Senate calendar, 27 July 2026. <strong>Not enacted.</strong></li>
       </ol>
     </section>
 
-    <section id="secondary-us" class="panel" style="margin-bottom:20px">
-      <h3>Secondary — United States (market context)</h3>
-      <p class="small">Used only for sector market snapshots on <a href="/sectors">Economic access &amp; sectors</a>. These materials do <strong>not</strong> override Government of Canada primary sources for legal claims and are never presented as Canadian legal clearance.</p>
-      <ol class="small">
-        <li>U.S. Embassy Damascus. <em>Business</em> page (link target; treat as unavailable if the host returns errors). <a href="https://sy.usembassy.gov/business/" target="_blank" rel="noopener noreferrer">https://sy.usembassy.gov/business/</a>. State Department website text is generally treated as U.S. government work / public domain unless a copyright notice says otherwise; attribute U.S. Department of State / Embassy Damascus; do not reuse third-party photos without permission. See also <a href="https://travel.state.gov/content/travel/en/copyright-disclaimer.html" target="_blank" rel="noopener noreferrer">travel.state.gov Copyright &amp; Disclaimer</a>.</li>
-        <li>U.S. Department of State–funded <em>Doing Business in Syria</em> Investor Guides (April 2026; implemented by Creative Associates International with Karam Shaar Advisory Limited) — Banking; Electricity; Gas; Oil; Telecommunications and Technology; Real Estate; Investors Handbook. <strong>License posture:</strong> contractor-produced, USG-funded; <em>no</em> Creative Commons or open redistribution license stated. SyriaInsight.ca may <strong>paraphrase and cite</strong> short Canadian-framed summaries with attribution; it does <strong>not</strong> republish full PDFs or long verbatim passages on this site without written permission. PDFs are kept offline for research only.</li>
-      </ol>
-      <p class="small">Maintainer note: full reuse rules live in the repo at <code>docs/SOURCE_LICENSING.md</code>.</p>
-    </section>
-
-    <section id="secondary-syria-business" class="panel" style="margin-bottom:20px">
-      <h3>Secondary — Syria business intelligence</h3>
-      <p class="small">Market / deal colour for <a href="/sectors/banking">banking</a>, <a href="/sectors/mega-projects">mega-projects</a>, and monitoring. These do <strong>not</strong> override GoC sources for legal claims and do <strong>not</strong> create Figures KPIs. Prefer paraphrase + attribution; never host third-party Investor Guide PDFs under <code>site/</code>.</p>
-      <ol class="small">
-        <li>Karam Shaar Advisory. “Syrian Private Banks: Financing Potential and Limits.” 31 March 2026. <a href="https://karamshaar.com/our-work/blog/can-syrias-private-banks-actually-shoulder-the-burden-of-financing-economic-development/" target="_blank" rel="noopener noreferrer">karamshaar.com</a></li>
-        <li>Karam Shaar Advisory. Investor Guides hub (State-funded series implemented with Creative Associates). <a href="https://karamshaar.com/our-work/publications/investor-guides/" target="_blank" rel="noopener noreferrer">karamshaar.com/investor-guides</a> · mirror: <a href="https://ussybc.org/investor-guides.php" target="_blank" rel="noopener noreferrer">ussybc.org</a></li>
-        <li>Enab Baladi (English). “JPMorgan’s $7 Billion Financing for Syria’s Largest Deal.” 10 August 2026 (UCC power financing colour). <a href="https://english.enabbaladi.net/archives/2026/08/jpmorgans-7-billion-financing-for-syrias-largest-deal/" target="_blank" rel="noopener noreferrer">english.enabbaladi.net</a></li>
-        <li>Enab Baladi (English). “Saudi Fund to Upgrade Aleppo Airport for Over 2M Passengers.” 12 September 2026 (transport sector list — secondary). <a href="https://english.enabbaladi.net/archives/2026/09/saudi-fund-to-upgrade-aleppo-airport-for-over-2m-passengers/" target="_blank" rel="noopener noreferrer">english.enabbaladi.net</a></li>
-        <li>The Syria Report. “Gulf Firms Secure USD 646 Million in Contracts to Rehabilitate 1,124 km of Roads.” 3 November 2026 (secondary lead). <a href="https://syria-report.com/gulf-firms-secure-usd-646-million-in-contracts-to-rehabilitate-1124-km-of-roads/" target="_blank" rel="noopener noreferrer">syria-report.com</a></li>
-        <li>Syria.tv. Al-Fayhaa white-cement plant production start claimed, citing ministry / SANA colour. 6 March 2026 (secondary relay; inauguration primary remains Argaam / Tadawul, 24 July 2025). <a href="https://www.syria.tv/%D8%A3%D9%88%D9%84-%D9%85%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%A5%D8%B3%D9%85%D9%86%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%8A%D8%A8%D8%AF%D8%A3-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A8%D9%80-150-%D8%A3%D9%84%D9%81-%D8%B7%D9%86-%D8%B3%D9%86%D9%88%D9%8A%D8%A7%D9%8B" target="_blank" rel="noopener noreferrer">syria.tv</a></li>
-        <li>Oxford Business Group. <em>Syria 2026</em> — economy / banking / construction overviews (MoU ≠ financed ops framing). <a href="https://oxfordbusinessgroup.com/reports/syria/2026-report/economy/recovery-foundations-institutional-reform-reconstruction-and-renewed-investment-are-laying-the-groundwork-for-long-term-economic-improvement-overview/" target="_blank" rel="noopener noreferrer">oxfordbusinessgroup.com</a></li>
-        <li>Syrian Business Gateway. <em>SBG Business Review</em> (Issue 1, November 2026) — Arabic market magazine; monitor only. <a href="https://syrianbusinessgateway.com/business-review/" target="_blank" rel="noopener noreferrer">syrianbusinessgateway.com</a></li>
-        <li>Construction &amp; Investment Prime (CIP). Weekly construction / investment digests. <a href="https://cip.sy/" target="_blank" rel="noopener noreferrer">cip.sy</a></li>
-        <li>MEES. Energy / investment overlay reporting (e.g. post–SST outlook). <a href="https://www.mees.com/" target="_blank" rel="noopener noreferrer">mees.com</a></li>
+    <section id="secondary-us">
+      <div class="section-head">
+        <h2>US-funded market guides</h2>
+        <p class="plain"><strong>In plain terms:</strong> background on Syrian markets used in the <a href="/sectors">sector briefs</a>. They never replace Canadian sources on the law.</p>
+      </div>
+      <ol>
+        <li>US Embassy in Syria. <a href="https://sy.usembassy.gov/business/" target="_blank" rel="noopener">Business page</a> (sometimes unavailable). Credit the US Department of State for any text used. See its <a href="https://travel.state.gov/content/travel/en/copyright-disclaimer.html" target="_blank" rel="noopener">copyright notice</a>.</li>
+        <li>US State Department. <em>Doing Business in Syria</em>, six investor guides (banking, electricity, gas, oil, telecommunications and technology, real estate) and an investors handbook (April 2026, written by Creative Associates International and Karam Shaar Advisory Limited). The guides carry no open licence, so we paraphrase short passages with credit and do not publish the PDFs here.</li>
       </ol>
     </section>
 
-    <section class="panel">
-      <h3>Secondary — other context</h3>
-      <p class="small">Law-firm alerts and news reporting may be used for operational or competition colour. They are labelled secondary and do not override Government of Canada primary sources for legal claims.</p>
-      <ol class="small">
-        <li>Cassels. “Canada, US and EU Ease Syria Sanctions: What Businesses Need to Know Now.” Insights on the February 2026 package. <a href="https://cassels.com/insights/canada-us-and-eu-ease-syria-sanctions-what-businesses-need-to-know-now/" target="_blank" rel="noopener noreferrer">cassels.com</a></li>
-        <li>Cassels. “Sanctions Risk Update for 2026.” 11 February 2026. <a href="https://cassels.com/insights/sanctions-risk-update-for-2026/" target="_blank" rel="noopener noreferrer">cassels.com</a></li>
-        <li>Reuters. “Saudi Arabia announces $6.4 billion Syria investments.” 24 July 2025. <a href="https://www.reuters.com/world/middle-east/saudi-arabia-announces-64-billion-syria-investments-2025-07-24/" target="_blank" rel="noopener noreferrer">reuters.com</a></li>
-        <li>Reuters. “Saudi Arabia announces major new Syria investments.” 7 February 2026. <a href="https://www.reuters.com/world/middle-east/saudi-arabia-announces-major-new-syria-investments-2026-02-07/" target="_blank" rel="noopener noreferrer">reuters.com</a></li>
+    <section id="secondary-syria-business">
+      <div class="section-head">
+        <h2>Business research on Syria</h2>
+        <p class="plain"><strong>In plain terms:</strong> market and deal reporting used in the <a href="/sectors/banking">banking</a> and <a href="/sectors/mega-projects">mega-projects</a> briefs. It never replaces Canadian sources on the law.</p>
+      </div>
+      <ol>
+        <li>Karam Shaar Advisory. <a href="https://karamshaar.com/our-work/blog/can-syrias-private-banks-actually-shoulder-the-burden-of-financing-economic-development/" target="_blank" rel="noopener">Syrian Private Banks: Financing Potential and Limits</a>. 31 March 2026.</li>
+        <li>Karam Shaar Advisory. Investor guides, funded by the US State Department and written with Creative Associates. <a href="https://karamshaar.com/our-work/publications/investor-guides/" target="_blank" rel="noopener">Karam Shaar Advisory page</a> and <a href="https://ussybc.org/investor-guides.php" target="_blank" rel="noopener">US-Syria Business Council copy</a></li>
+        <li>Enab Baladi (English). <a href="https://english.enabbaladi.net/archives/2026/08/jpmorgans-7-billion-financing-for-syrias-largest-deal/" target="_blank" rel="noopener">JPMorgan’s $7 Billion Financing for Syria’s Largest Deal</a>. 10 August 2026 (financing for the UCC power plants).</li>
+        <li>Enab Baladi (English). <a href="https://english.enabbaladi.net/archives/2026/09/saudi-fund-to-upgrade-aleppo-airport-for-over-2m-passengers/" target="_blank" rel="noopener">Saudi Fund to Upgrade Aleppo Airport for Over 2M Passengers</a>. 12 September 2026.</li>
+        <li>The Syria Report. <a href="https://syria-report.com/gulf-firms-secure-usd-646-million-in-contracts-to-rehabilitate-1124-km-of-roads/" target="_blank" rel="noopener">Gulf Firms Secure USD 646 Million in Contracts to Rehabilitate 1,124 km of Roads</a>. 3 November 2026 (not yet confirmed by an official source).</li>
+        <li>Syria.tv. <a href="https://www.syria.tv/%D8%A3%D9%88%D9%84-%D9%85%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%A5%D8%B3%D9%85%D9%86%D8%AA-%D8%A7%D9%84%D8%A3%D8%A8%D9%8A%D8%B6-%D9%81%D9%8A-%D8%B3%D9%88%D8%B1%D9%8A%D8%A7-%D9%8A%D8%A8%D8%AF%D8%A3-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC-%D8%A8%D9%80-150-%D8%A3%D9%84%D9%81-%D8%B7%D9%86-%D8%B3%D9%86%D9%88%D9%8A%D8%A7%D9%8B" target="_blank" rel="noopener">Start of production at the Al-Fayhaa white cement plant, citing the ministry and SANA</a>. 6 March 2026 (in Arabic).</li>
+        <li>Oxford Business Group. <a href="https://oxfordbusinessgroup.com/reports/syria/2026-report/economy/recovery-foundations-institutional-reform-reconstruction-and-renewed-investment-are-laying-the-groundwork-for-long-term-economic-improvement-overview/" target="_blank" rel="noopener">Syria 2026</a> (economy, banking and construction overviews).</li>
+        <li>Syrian Business Gateway. <a href="https://syrianbusinessgateway.com/business-review/" target="_blank" rel="noopener">SBG Business Review</a> (Issue 1, November 2026) (Arabic market magazine).</li>
+        <li>Construction &amp; Investment Prime (CIP). <a href="https://cip.sy/" target="_blank" rel="noopener">Weekly construction and investment digests</a>.</li>
+        <li>MEES. <a class="tap" href="https://www.mees.com/" target="_blank" rel="noopener">Energy and investment reporting</a>.</li>
       </ol>
-      <p class="small">Always confirm current list status on official Canadian sanctions resources before acting.</p>
     </section>
+
+    <section>
+      <div class="section-head">
+        <h2>Law firms and news</h2>
+        <p class="plain"><strong>In plain terms:</strong> background on banks and competition. It never replaces Canadian sources on the law.</p>
+      </div>
+      <ol>
+        <li>Cassels. <a href="https://cassels.com/insights/canada-us-and-eu-ease-syria-sanctions-what-businesses-need-to-know-now/" target="_blank" rel="noopener">Canada, US and EU Ease Syria Sanctions: What Businesses Need to Know Now</a>. Insights on the February 2026 package.</li>
+        <li>Cassels. <a href="https://cassels.com/insights/sanctions-risk-update-for-2026/" target="_blank" rel="noopener">Sanctions Risk Update for 2026</a>. 11 February 2026.</li>
+        <li>Reuters. <a href="https://www.reuters.com/world/middle-east/saudi-arabia-announces-64-billion-syria-investments-2025-07-24/" target="_blank" rel="noopener">Saudi Arabia announces $6.4 billion Syria investments</a>. 24 July 2025.</li>
+        <li>Reuters. <a href="https://www.reuters.com/world/middle-east/saudi-arabia-announces-major-new-syria-investments-2026-02-07/" target="_blank" rel="noopener">Saudi Arabia announces major new Syria investments</a>. 7 February 2026.</li>
+      </ol>
+    </section>
+    </div>
   </main>
 
-    <footer>
+  <!-- footer -->
+  <footer class="site-footer">
     <div class="wrap">
       <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">SyriaInsight</div>
+          <p>An independent research initiative on Canada–Syria sanctions and economic access. It is not currently a CRA-registered charity (CRA is the Canada Revenue Agency).</p>
+        </div>
         <div>
-          <div class="footer-brand">SyriaInsight.ca</div>
-          <p class="small">Public-interest research on Canada–Syria sanctions and economic access. SyriaInsight.ca is an independent research initiative and is not currently a CRA-registered charity.</p>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="/sectors">Sectors</a></li>
+            <li><a href="/sanctions">Sanctions</a></li>
+            <li><a href="/figures">Figures</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/glossary">Glossary</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Explore</strong>
-          <a href="/sanctions">Sanctions landscape</a>
-          <a href="/faq">FAQ</a>
-          <a href="/tools">Screening assistant</a>
-          <a href="/figures">Syria in Figures</a>
-          <a href="/support">Request support</a>
+        <div>
+          <h2>Get help</h2>
+          <ul>
+            <li><a href="/tools">Screening assistant</a></li>
+            <li><a href="/support">Request support</a></li>
+            <li><a href="mailto:hello@syriainsight.ca">Email us</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Trust</strong>
-          <a href="/about">Methodology</a>
-          <a href="/privacy">Privacy</a>
-          <a href="/references">References</a>
-          <a href="/changelog">Changelog</a>
+        <div>
+          <h2>How we work</h2>
+          <ul>
+            <li><a href="/about">Methodology</a></li>
+            <li><a href="/references">References</a></li>
+            <li><a href="/changelog">Changelog</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer-legal">
-        Informational guidance only — not legal advice; no lawyer–client relationship.
-        Content last reviewed: <time datetime="2027-01-01">1 January 2027</time>.
-        Prefer primary sources: Global Affairs Canada, Justice Laws, and Canada Gazette.
+        <p><strong>Not legal advice.</strong> SyriaInsight publishes research to support decisions. It does not clear transactions, confirm that a bank will process them, or create a lawyer–client relationship. Check official Government of Canada sources and speak to qualified counsel before you act.</p>
+        <p>Last reviewed <time datetime="2027-01-01">1 January 2027</time>.</p>
       </div>
     </div>
   </footer>
+
+  <dialog class="search" id="search" aria-label="Search the site">
+    <div class="search-bar">
+      <label for="searchInput">Search SyriaInsight
+        <input id="searchInput" type="text" inputmode="search" autocomplete="off" enterkeyhint="search"/>
+      </label>
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg></button>
+    </div>
+    <p class="search-status" id="searchStatus" role="status"></p>
+    <ul class="search-results" id="searchResults"></ul>
+  </dialog>
+  <!-- /footer -->
+  <script src="/js/search-index.js"></script>
   <script src="/js/site.js"></script>
 </body>
 </html>

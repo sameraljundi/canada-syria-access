@@ -33,17 +33,19 @@ npm run dev
 
 [`site/support.html`](site/support.html) posts to the Formspree form in its `action`. Every submission, including one from a preview or a local copy, sends a real message.
 
-### Search engine files
+### Shared header, footer and search
 
-After you add a page, edit an FAQ answer or change a review date, run `npm run sync-seo` and commit the result. It rebuilds `site/sitemap.xml`, the FAQ structured data and the "last modified" dates on sector briefs.
+The header and footer live in [`scripts/partials/`](scripts/partials/). Edit them there, not in the pages.
+
+Run `npm run sync` and commit the result after you add a page, or change a heading, an FAQ answer, a glossary term, a review date or a partial. It rebuilds the header and footer on every page, the site search index, `site/sitemap.xml`, the FAQ structured data and the "last modified" dates on sector briefs. CI fails if you forget.
 
 ## Launch pages
 
-- Home, Sanctions, Sectors, Tools, Figures, Support, About, Privacy, References, 404
+- Home, Sanctions, Sectors, Tools, Figures, FAQ, Support, About, Glossary, Privacy, References, Changelog, 404
 
 ## Content & compliance
 
-- Sitewide “not legal advice” bar
+- “Not legal advice” once in the footer, plus one short line near the top of pages that need it
 - Privacy notice (PIPEDA fair-information practices)
 - KPIs linked to Global Affairs Canada / Justice Laws primary sources
 - Pre-push gate: [`docs/PRE_PUSH_GATE.md`](docs/PRE_PUSH_GATE.md)

@@ -6,6 +6,12 @@ Required by the [Pre-push review gate](PRE_PUSH_GATE.md).
 
 ---
 
+## 2027-01-01 — New navigation, home page, glossary and plain-language wording
+
+- **Pages:** every page in `site/`; new `site/glossary.html`
+- **Summary:** The menu now has six items and a Support button, and the whole site can be searched. The home page opens with "Check your case" and "Read the FAQ", the Schedule 1 counts, and one first step each for investors, banks, NGOs and policy teams. Pages and sections start with an "In plain terms" line, abbreviations are spelled out on first use, and source links name the publisher. The legal notice appears once in the footer, with one short line near the top of pages that need it. Fonts are now hosted on the site. The header and footer come from `scripts/partials/` through `npm run sync`. Facts, counts, sources and review dates are unchanged. FAQ answers keep their wording apart from spelled-out abbreviations and source names; the rewritten answers in `design/` still wait for review. The privacy notice has a new summary line, and its terms are unchanged.
+- **Sources:** none added or removed.
+
 ## 2027-01-01 — Count corrected to 230, real support form, new screening questions
 
 - **Pages:** `site/index.html`; `site/faq.html` (`#q1`, `#q6`, `#q13`); `site/sanctions.html`; `site/figures.html`; `site/sectors/investment.html`; `site/sectors/compliance.html`; `site/sectors/contribution.html`; `site/sectors/banking.html`; `site/tools.html`; `site/support.html`; `site/privacy.html`; changelog

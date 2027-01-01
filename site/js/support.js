@@ -6,7 +6,7 @@
 
   function show(outcome, icon, title, text) {
     status.dataset.outcome = outcome;
-    document.getElementById("statusIcon").setAttribute("href", "#" + icon);
+    document.getElementById("statusIcon").setAttribute("href", "/images/icons.svg#" + icon);
     document.getElementById("statusTitle").textContent = title;
     document.getElementById("statusText").textContent = text;
     status.hidden = false;
