@@ -39,7 +39,12 @@ Minimum pass = **Immediate** items below, plus a quick scan of World Bank Syria 
 - [ ] General permit / permit expiry notes (historical context after Feb 2026)
 - [ ] World Bank Syria press + [Finances One](https://financesone.worldbank.org/countries/syrian%20arab%20republic) (IDA Board rows / STARRT)
 - [ ] [FATF increased monitoring](https://www.fatf-gafi.org/en/countries/black-and-grey-lists.html) / FINTRAC if AML pages in scope
-- [ ] SIA / CBS / MoF / MoA leads (licence ≠ CapEx; strategy ≠ grey-list exit; talks ≠ Board grants)
+- [ ] U.S. overlay primaries (foreign law only): [State — Syria sanctions](https://www.state.gov/syria-sanctions); [OFAC Syria relief advisory](https://ofac.treasury.gov/media/934736/download?inline); Federal Register BIS / SST notices; [S. 3172](https://www.congress.gov/bill/119th-congress/senate-bill/3172) — do not treat committee or letter activity as enacted repeal
+- [ ] SIA / CBS / MoF / MoA / SANA / MoT leads (licence ≠ CapEx; strategy ≠ grey-list exit; talks ≠ Board grants; Zain brand launch; Damascus Gate objection window; industrial licence snapshots stay off Figures KPIs)
+- [ ] Damascus T2: SANA claimed a trial opening on 11 January 2027; as of 1 January 2027 it had not opened. Recheck SANA / GACA on or after 11 January 2027 before treating T2 as operating
+- [ ] Syrian local-law agri/industrial colour: Decree 252 Gazette publication; Decree 253 tariff rates; wheat qard hasan uptake / closing date; Decree 254 two-year window — keep figures off KPIs; Syrian exemption ≠ Canadian export clearance
+- [ ] IsDB–SFD US$90M deposit (31 Dec 2026): watch for cash-transfer / arrears-cleared confirmation and any first named IsDB Syria project approval. Do not add the deposit to the IDA table or US$491M sum
+- [ ] If `figures.html` changed: treat as a figures review — Schedule 1 as-announced counts, IDA table, and other-financing labels
 - [ ] Secondary business-intel tier above (Syria Report / OBG / Enab / CIP / Karam Shaar / SBG / MEES) — stage-label; corroborate before publish
 
 ## Monthly
