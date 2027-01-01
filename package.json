@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "dev": "node scripts/serve.mjs site",
-    "build": "rm -rf public && mkdir public && cp -R site/. public/ && rm -f public/js/_chrome.py public/vercel.json && if [ \"$VERCEL_ENV\" = preview ]; then cp -R design public/design; fi",
+    "build": "rm -rf public && mkdir public && cp -R site/. public/ && rm -f public/js/_chrome.py public/vercel.json",
     "start": "node scripts/serve.mjs public",
     "sync": "node scripts/sync.mjs"
   }
