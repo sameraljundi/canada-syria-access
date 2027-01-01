@@ -2,7 +2,7 @@
 
 ## Current deployment
 
-- **Production:** https://syriainsight.ca (also https://www.syriainsight.ca)
+- **Production:** https://syriainsight.ca (canonical; also https://www.syriainsight.ca)
 - **Vercel alias:** https://canada-syria-access.vercel.app
 - **Project:** `smartfusion/canada-syria-access` on Vercel
 - **Git:** https://github.com/sameraljundi/canada-syria-access (Preview = Staging on PRs)
@@ -16,6 +16,7 @@
    - Install Command: can be empty / echo
 3. Production Branch: `main`
 4. Domains: `syriainsight.ca` and `www` attached; DNS A/CNAME at registrar (Porkbun) pointing to Vercel
+5. Submit `https://syriainsight.ca/sitemap.xml` in Google Search Console and Bing Webmaster Tools
 
 ## Every release (pipeline)
 

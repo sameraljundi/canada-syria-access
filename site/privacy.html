@@ -1,10 +1,37 @@
 <!doctype html>
-<html lang="en-CA">
+<html lang="en-CA" data-theme="light">
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="description" content="Privacy notice for SyriaInsight.ca — PIPEDA fair information principles for a Canadian public-interest research site."/>
-  <title>Privacy — SyriaInsight.ca</title>
+  <title>Privacy notice — SyriaInsight</title>
+  <meta name="description" content="What personal information SyriaInsight collects, where support requests go, how long they are kept, and how to have yours corrected or deleted."/>
+  <link rel="canonical" href="https://syriainsight.ca/privacy"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:site_name" content="SyriaInsight"/>
+  <meta property="og:locale" content="en_CA"/>
+  <meta property="og:title" content="Privacy notice"/>
+  <meta property="og:description" content="What personal information SyriaInsight collects, where support requests go, how long they are kept, and how to have yours corrected or deleted."/>
+  <meta property="og:url" content="https://syriainsight.ca/privacy"/>
+  <meta property="og:image" content="https://syriainsight.ca/images/share.png"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="SyriaInsight: Canada–Syria sanctions and economic access"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Privacy notice"/>
+  <meta name="twitter:description" content="What personal information SyriaInsight collects, where support requests go, how long they are kept, and how to have yours corrected or deleted."/>
+  <meta name="twitter:image" content="https://syriainsight.ca/images/share.png"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="darkreader-lock"/>
+  <meta name="theme-color" content="#f4f6f7"/>
+  <script>
+    (function () {
+      var d = document.documentElement, t;
+      d.classList.add("js");
+      try { t = localStorage.getItem("si-theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      d.dataset.theme = t;
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet"/>
@@ -21,17 +48,18 @@
           <div class="meta">Canada–Syria Sanctions &amp; Economic Access</div>
         </div>
       </a>
-      <nav aria-label="Primary">
+      <nav id="siteNav" aria-label="Primary">
         <a href="/">Home</a>
-        <a href="/sanctions.html">Sanctions</a>
-        <a href="/faq.html">FAQ</a>
-        <a href="/sectors.html">Sectors</a>
-        <a href="/tools.html">Tools</a>
-        <a href="/figures.html">Figures</a>
-        <a href="/support.html">Support</a>
-        <a href="/about.html">About</a>
+        <a href="/sanctions">Sanctions</a>
+        <a href="/faq">FAQ</a>
+        <a href="/sectors">Sectors</a>
+        <a href="/tools">Tools</a>
+        <a href="/figures">Figures</a>
+        <a href="/support">Support</a>
+        <a href="/about">About</a>
       </nav>
-      <button type="button" class="toggle" id="themeBtn" aria-label="Toggle colour theme">Light</button>
+      <button type="button" class="toggle" id="themeBtn" aria-label="Switch theme"><span class="to-dark">Dark</span><span class="to-light">Light</span></button>
+      <button type="button" class="toggle menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
     </div>
   </header>
 
@@ -40,7 +68,7 @@
       <p class="eyebrow">Privacy</p>
       <h1>How we handle personal information</h1>
       <p class="lead">We follow the fair information principles in Canada’s <em>Personal Information Protection and Electronic Documents Act</em> (PIPEDA) as a best practice for this public-interest research site, whether or not a given activity is formally “commercial.”</p>
-      <p class="updated">Effective: <time datetime="2026-07-23">23 July 2026</time> · Last reviewed: <time datetime="2026-07-23">23 July 2026</time></p>
+      <p class="updated">Effective: <time datetime="2027-01-01">1 January 2027</time> · Last reviewed: <time datetime="2026-07-23">23 July 2026</time></p>
     </section>
 
     <section class="panel" style="margin-bottom:20px">
@@ -52,8 +80,10 @@
     <section class="panel" style="margin-bottom:20px">
       <h3>What we collect</h3>
       <ul class="small">
-        <li><strong>Support intake:</strong> email address, organization type, issue type, jurisdictions, and the description you provide.</li>
+        <li><strong>Support intake:</strong> email address, organization type, economic sector, issue type, jurisdictions, and the description you provide.</li>
         <li><strong>Optional research consent:</strong> a yes/no flag that is separate from receiving informational triage.</li>
+        <li><strong>Screening assistant:</strong> nothing. Your answers and your description stay in your browser. They are not sent to us and not saved.</li>
+        <li><strong>Theme choice:</strong> if you switch between light and dark, your browser remembers the choice on your device. It is not sent to us.</li>
         <li><strong>Technical:</strong> standard hosting logs (for example IP address and user agent) via our host (currently Vercel). We do not sell, barter, or lease personal information or contact lists.</li>
       </ul>
     </section>
@@ -80,7 +110,7 @@
 
     <section class="panel" style="margin-bottom:20px" id="form-data">
       <h3>Form data processing &amp; hosting</h3>
-      <p class="small"><strong>Support intake:</strong> Submissions are transmitted via encrypted HTTPS and may be delivered by email and/or a form processor (currently Formspree) acting on our instructions. The public site is hosted on Vercel. Intake records are restricted to SyriaInsight operators for informational case triage and are retained only as long as needed for response and basic accountability (target review within 12 months), then deleted or anonymized where practicable.</p>
+      <p class="small"><strong>Support intake:</strong> The support form sends your request over encrypted HTTPS to Formspree, the form processor we use. Formspree stores a copy and emails it to the people who run SyriaInsight. The public site is hosted on Vercel. Intake records are restricted to SyriaInsight operators for informational case triage and are retained only as long as needed for response and basic accountability (target review within 12 months), then deleted or anonymized where practicable.</p>
       <p class="small"><strong>Cross-border processing:</strong> Formspree, Vercel, and related infrastructure may store or process personal information outside Canada. By submitting the support form, you should assume a cross-border transfer may occur. We do not claim Canadian-only data residency for intake or hosting.</p>
     </section>
 
@@ -99,18 +129,18 @@
         </div>
         <div class="footer-links">
           <strong style="color:var(--text)">Explore</strong>
-          <a href="/sanctions.html">Sanctions landscape</a>
-          <a href="/faq.html">FAQ</a>
-          <a href="/tools.html">Screening assistant</a>
-          <a href="/figures.html">Syria in Figures</a>
-          <a href="/support.html">Request support</a>
+          <a href="/sanctions">Sanctions landscape</a>
+          <a href="/faq">FAQ</a>
+          <a href="/tools">Screening assistant</a>
+          <a href="/figures">Syria in Figures</a>
+          <a href="/support">Request support</a>
         </div>
         <div class="footer-links">
           <strong style="color:var(--text)">Trust</strong>
-          <a href="/about.html">Methodology</a>
-          <a href="/privacy.html">Privacy</a>
-          <a href="/references.html">References</a>
-          <a href="/changelog.html">Changelog</a>
+          <a href="/about">Methodology</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/references">References</a>
+          <a href="/changelog">Changelog</a>
         </div>
       </div>
       <div class="footer-legal">

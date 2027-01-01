@@ -6,6 +6,12 @@ Required by the [Pre-push review gate](PRE_PUSH_GATE.md).
 
 ---
 
+## 2027-01-01 — Count corrected to 230, real support form, new screening questions
+
+- **Pages:** `site/index.html`; `site/faq.html` (`#q1`, `#q6`, `#q13`); `site/sanctions.html`; `site/figures.html`; `site/sectors/investment.html`; `site/sectors/compliance.html`; `site/sectors/contribution.html`; `site/sectors/banking.html`; `site/tools.html`; `site/support.html`; `site/privacy.html`; changelog
+- **Summary:** Corrected individuals on Schedule 1, as announced in February 2026, from 229 to 230. The Global Affairs Canada release states 230, and the Canada Gazette text agrees: 225 before the change, one removed, six added. This corrects our figure; the official count did not change. Support now sends requests through Formspree instead of opening an email app, and the privacy notice says so, with a new effective date of 1 January 2027. The screening assistant has no default answers, needs all five questions answered, and separates "checked" from "not checked yet" on Schedule 1. Unchecked or unsure answers now give "Needs review", and so does NGO aid work with a US, EU or UK link. "In 2026" removed from the FAQ heading and two FAQ questions; FAQ answers are otherwise unchanged. Also fixed the light and dark themes on every page and added search-engine metadata.
+- **Sources:** [GAC news release, February 2026](https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html); [Canada Gazette, SOR/2026-23](https://gazette.gc.ca/rp-pr/p2/2026/2026-02-25/html/sor-dors23-eng.html). Both were already on References.
+
 ## 2027-01-01 — WASH pipe supply, Decree 250, Sham Cash licensing, IDA pipeline notes
 
 - **Pages:** `site/sectors/wash.html`; `site/sectors/energy.html` (`#oil`); `site/sectors/banking.html`; `site/sectors/contribution.html` (`#r6`, `#r7`); `site/figures.html` (`#wb-ida` pipeline notes only); `site/references.html` (`#wb-ida`, `#syria-local`); changelog; `docs/MONITORING_CHECKLIST.md`
