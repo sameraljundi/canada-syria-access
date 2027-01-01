@@ -3,7 +3,6 @@
   var summary = document.getElementById("supportErrors");
   var status = document.getElementById("supportStatus");
   var button = form.querySelector('button[type="submit"]');
-  var connected = !/YOUR_FORM_ID/.test(form.action);
 
   function show(outcome, icon, title, text) {
     status.dataset.outcome = outcome;
@@ -23,10 +22,6 @@
     e.preventDefault();
     status.hidden = true;
     if (!SI_FORMS.validate(form, summary)) return;
-    if (!connected) {
-      show("preview", "i-warn", "Preview only. Nothing was sent.", "This form is not connected to the form service yet. To reach us now, email hello@syriainsight.ca.");
-      return;
-    }
     button.disabled = true;
     button.textContent = "Sending…";
     fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } })
