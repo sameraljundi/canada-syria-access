@@ -22,7 +22,7 @@
   <meta name="twitter:image" content="https://syriainsight.ca/images/share.png"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="darkreader-lock"/>
-  <meta name="theme-color" content="#f4f6f7"/>
+  <meta name="theme-color" content="#ffffff"/>
   <script>
     (function () {
       var d = document.documentElement, t;
@@ -32,73 +32,93 @@
       d.dataset.theme = t;
     })();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="preload" href="/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/css/styles.css"/>
 </head>
 <body>
-  <div class="disclaimer-bar"><div class="wrap"><strong>Not legal advice.</strong> Public research and decision-support only. Verify against official Government of Canada sources and consult qualified counsel for transactions.</div></div>
-  <header>
-    <div class="wrap top">
+  <!-- header -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
       <a class="brand" href="/">
-        <div class="logo" aria-hidden="true">SI</div>
-        <div>
-          <div class="brand-name">SyriaInsight</div>
-          <div class="meta">Canada–Syria Sanctions &amp; Economic Access</div>
-        </div>
+        <span class="brand-mark" aria-hidden="true">SI</span>
+        <span>
+          <span class="brand-name">SyriaInsight</span>
+          <span class="brand-sub">Canada–Syria sanctions and economic access</span>
+        </span>
       </a>
-      <nav id="siteNav" aria-label="Primary">
-        <a href="/">Home</a>
-        <a href="/sanctions">Sanctions</a>
-        <a href="/faq">FAQ</a>
-        <a href="/sectors">Sectors</a>
-        <a href="/tools">Tools</a>
-        <a href="/figures" aria-current="page">Figures</a>
-        <a href="/support">Support</a>
-        <a href="/about">About</a>
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <ul>
+          <li><a href="/sectors">Sectors</a></li>
+          <li><a href="/sanctions">Sanctions</a></li>
+          <li><a href="/tools">Tools</a></li>
+          <li><a href="/figures" aria-current="page">Figures</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+        <a class="btn" href="/support">Support</a>
       </nav>
-      <button type="button" class="toggle" id="themeBtn" aria-label="Switch theme"><span class="to-dark">Dark</span><span class="to-light">Light</span></button>
-      <button type="button" class="toggle menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <button type="button" class="icon-btn" id="searchBtn" aria-label="Search the site" title="Search the site"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-search"/></svg></button>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Switch theme">
+        <svg class="icon i-moon" aria-hidden="true"><use href="/images/icons.svg#i-moon"/></svg>
+        <svg class="icon i-sun" aria-hidden="true"><use href="/images/icons.svg#i-sun"/></svg>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <svg class="icon i-open" aria-hidden="true"><use href="/images/icons.svg#i-menu"/></svg>
+        <svg class="icon i-close" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg>
+      </button>
     </div>
   </header>
+  <!-- /header -->
 
-  <main class="wrap page-hero">
-    <section class="hero">
-      <p class="eyebrow">Syria in Figures: Canada Edition</p>
-      <h1>Numbers with a source trail</h1>
-      <p class="lead">A compact snapshot of Canadian sanctions counts from official announcements. Figures change — always re-check the linked primary source and the live regulations list.</p>
-      <p class="updated">Snapshot reviewed: <time datetime="2027-01-01">1 January 2027</time> · Sanctions counts below are as announced in February 2026, not a live database scrape. World Bank IDA amounts are as of Board approval dates cited. C-219 renamed the enabling Act; Schedule 1 as-announced counts are unchanged. IsDB–SFD US$90M deposit is non-IDA context.</p>
+  <main id="main">
+    <section class="page-hero wrap">
+      <h1>Syria in figures</h1>
+      <p class="plain"><strong>In plain terms:</strong> how many names Canada sanctions, and what the World Bank has approved for Syria. Every number links to its source.</p>
+      <p class="updated">Last reviewed <time datetime="2027-01-01">1 January 2027</time>.</p>
+      <p class="limits">Research only. Numbers can change after we publish them, so check the source before you act.</p>
+      <nav class="anchor-nav" aria-label="On this page">
+        <a href="#schedule-1">Canada’s list</a>
+        <a href="#wb-ida">World Bank grants</a>
+      </nav>
     </section>
 
-    <div class="kpis" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-bottom:28px">
+    <div class="wrap inner">
+    <section id="schedule-1">
+      <div class="section-head">
+        <h2>Canada’s Syria sanctions list</h2>
+        <p class="plain"><strong>In plain terms:</strong> Schedule 1 is the list of people and organizations that Canadians generally may not deal with. These counts were announced in February 2026.</p>
+      </div>
+    <div class="kpis">
       <div class="kpi">
-        <div class="small">Entities (Schedule 1)</div>
+        <div class="small">Entities on Schedule 1</div>
         <div class="stat">32</div>
         <div class="small">Announced Feb 2026</div>
-        <a class="source-link" href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">GAC news release</a>
+        <a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada announcement, Feb 2026</a>
       </div>
       <div class="kpi">
-        <div class="small">Individuals (Schedule 1)</div>
+        <div class="small">Individuals on Schedule 1</div>
         <div class="stat">230</div>
         <div class="small">Announced Feb 2026</div>
-        <a class="source-link" href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">GAC news release</a>
+        <a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada announcement, Feb 2026</a>
       </div>
       <div class="kpi">
         <div class="small">Entities removed</div>
         <div class="stat">24</div>
-        <div class="small">Feb 2026 delisting package</div>
-        <a class="source-link" href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">GAC backgrounder</a>
+        <div class="small">Delisted, Feb 2026</div>
+        <a href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada, names removed and added, Feb 2026</a>
       </div>
       <div class="kpi">
-        <div class="small">Sectoral prohibitions</div>
+        <div class="small">Broad bans</div>
         <div class="stat">Repealed</div>
-        <div class="small">Broad trade/investment/services bans eased</div>
-        <a class="source-link" href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">GAC Syria page</a>
+        <div class="small">On trade, investment and services</div>
+        <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, Syria sanctions</a>
       </div>
     </div>
 
-    <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Numbers with a source trail">
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Canada’s Syria sanctions list">
       <table class="table">
         <thead>
           <tr><th>Indicator</th><th>Value</th><th>As of</th><th>Source</th></tr>
@@ -108,49 +128,51 @@
             <td>Syrian entities sanctioned under Schedule 1</td>
             <td>32</td>
             <td>Feb 2026 announcement</td>
-            <td class="links"><a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">GAC</a></td>
+            <td class="links"><a class="tap" href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada announcement, Feb 2026</a></td>
           </tr>
           <tr>
             <td>Syrian individuals sanctioned under Schedule 1</td>
             <td>230</td>
             <td>Feb 2026 announcement</td>
-            <td class="links"><a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">GAC</a></td>
+            <td class="links"><a class="tap" href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada announcement, Feb 2026</a></td>
           </tr>
           <tr>
-            <td>Entities delisted in easing package</td>
+            <td>Entities removed from the list</td>
             <td>24</td>
             <td>Feb 2026</td>
-            <td class="links"><a href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Backgrounder</a></td>
+            <td class="links"><a class="tap" href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada, names removed and added, Feb 2026</a></td>
           </tr>
           <tr>
-            <td>New individuals listed under updated criteria</td>
+            <td>Individuals added on new grounds</td>
             <td>6</td>
             <td>Feb 2026</td>
-            <td class="links"><a href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">GAC</a></td>
+            <td class="links"><a class="tap" href="https://www.canada.ca/en/global-affairs/news/2026/02/minister-anand-announces-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada announcement, Feb 2026</a></td>
           </tr>
           <tr>
-            <td>General Permit (Syria) expiry</td>
+            <td>General Permit for Syria expired</td>
             <td>23 Feb 2026</td>
             <td>Official page</td>
-            <td class="links"><a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">GAC Syria</a></td>
+            <td class="links"><a class="tap" href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, Syria sanctions</a></td>
           </tr>
         </tbody>
       </table>
     </div>
-    <p class="small" style="margin-top:16px">Canada funding deep-dives will be added only when each indicator can be cited to a primary Government of Canada source. See <a href="/references">References</a> and <a href="/about#research">research standards</a>.</p>
+    <p class="small">We add a number only when it has an official source. See <a href="/about#research">how we choose sources</a>.</p>
 
-    <section id="wb-ida" style="margin-top:28px">
+    </section>
+
+    <section id="wb-ida">
       <div class="section-head">
-        <h2>World Bank IDA grants (as approved)</h2>
-        <p>Institutional financing to Syria after IDA arrears clearance — not Canadian clearance and not a mega-deal ranking.</p>
+        <h2>World Bank grants to Syria</h2>
+        <p class="plain"><strong>In plain terms:</strong> five grants, worth US$491 million in total, approved since June 2025. They come from the International Development Association (IDA), the World Bank’s fund for the lowest-income countries, and pay for Syrian public projects.</p>
       </div>
       <div class="callout">
-        <strong>Cost frame ≠ financing.</strong> The World Bank’s reconstruction best estimate of <strong>US$216 billion</strong> (range $140–345B) is a <em>need</em> estimate, not an IDA commitment total —
-        <a href="https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion" target="_blank" rel="noopener noreferrer">WB, 21 October 2025</a>.
-        In May 2025, Saudi Arabia and Qatar cleared Syria’s arrears to IDA, reinstating eligibility after about 14 years —
-        <a href="https://www.worldbank.org/ext/en/country/syria" target="_blank" rel="noopener noreferrer">WB Syria country page</a>.
+        <strong>Cost frame, not financing.</strong> The World Bank estimates that rebuilding will cost <strong>US$216 billion</strong> (range US$140–345 billion). That is what is needed, not what anyone has committed:
+        <a href="https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion" target="_blank" rel="noopener noreferrer">World Bank, reconstruction cost estimate, 21 Oct 2025</a>.
+        In May 2025, Saudi Arabia and Qatar paid off what Syria owed to IDA, which made Syria eligible again after about 14 years:
+        <a href="https://www.worldbank.org/ext/en/country/syria" target="_blank" rel="noopener noreferrer">World Bank, Syria country page</a>.
       </div>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: World Bank IDA grants (as approved)" style="margin-top:16px">
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: World Bank grants to Syria">
         <table class="table">
           <thead>
             <tr><th>Project</th><th>Amount</th><th>Approved</th><th>Focus</th><th>Source</th></tr>
@@ -161,98 +183,123 @@
               <td>US$146M IDA grant</td>
               <td>Jun 2025</td>
               <td>Restore reliable electricity for essential services and recovery</td>
-              <td class="links"><a href="https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development" target="_blank" rel="noopener noreferrer">WB, 25 Jun 2025</a></td>
+              <td class="links"><a class="tap" href="https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development" target="_blank" rel="noopener noreferrer">World Bank, electricity grant, 25 June 2025</a></td>
             </tr>
             <tr>
               <td>Syria Public Financial Management Capacity Strengthening</td>
               <td>US$20M IDA grant</td>
               <td>5 Mar 2026</td>
-              <td>PFM / procurement / SIFMIS groundwork and fiduciary coordination</td>
-              <td class="links"><a href="https://www.worldbank.org/en/news/press-release/2026/03/11/new-20-million-grant-to-enhance-public-financial-management-for-syria-s-recovery-and-development" target="_blank" rel="noopener noreferrer">WB, 11 Mar 2026</a></td>
+              <td>Public finance, procurement and financial information systems</td>
+              <td class="links"><a class="tap" href="https://www.worldbank.org/en/news/press-release/2026/03/11/new-20-million-grant-to-enhance-public-financial-management-for-syria-s-recovery-and-development" target="_blank" rel="noopener noreferrer">World Bank, public finance grant, 11 March 2026</a></td>
             </tr>
             <tr>
               <td>Syria Emergency Water Security and Resilient Services</td>
               <td>US$150M IDA grant</td>
               <td>23 Apr 2026</td>
               <td>Bulk water &amp; climate-proof treatment (Idlib, Homs, Hama); Damascus wastewater</td>
-              <td class="links"><a href="https://www.worldbank.org/en/news/press-release/2026/04/23/syria-world-bank-approves-us-225-million-financing-to-restore-water-and-health-services" target="_blank" rel="noopener noreferrer">WB, 23 Apr 2026</a></td>
+              <td class="links"><a class="tap" href="https://www.worldbank.org/en/news/press-release/2026/04/23/syria-world-bank-approves-us-225-million-financing-to-restore-water-and-health-services" target="_blank" rel="noopener noreferrer">World Bank, water and health grants, 23 April 2026</a></td>
             </tr>
             <tr>
               <td>Syria Health System Recovery and Strengthening</td>
               <td>US$75M IDA grant</td>
               <td>23 Apr 2026</td>
-              <td>Essential primary care / MNCH across 150 high-impact PHC centres</td>
-              <td class="links"><a href="https://www.worldbank.org/en/news/press-release/2026/04/23/syria-world-bank-approves-us-225-million-financing-to-restore-water-and-health-services" target="_blank" rel="noopener noreferrer">WB, 23 Apr 2026</a></td>
+              <td>Primary care, including mothers and children, at 150 health centres</td>
+              <td class="links"><a class="tap" href="https://www.worldbank.org/en/news/press-release/2026/04/23/syria-world-bank-approves-us-225-million-financing-to-restore-water-and-health-services" target="_blank" rel="noopener noreferrer">World Bank, water and health grants, 23 April 2026</a></td>
             </tr>
             <tr>
               <td>Syria Financial Sector Modernization Project</td>
               <td>US$100M IDA grant</td>
               <td>6 Aug 2026</td>
-              <td>Payments &amp; core financial infrastructure; CBS/FIU capacity; AQRs; supervisory &amp; AML/CFT systems</td>
-              <td class="links"><a href="https://www.worldbank.org/en/news/press-release/2026/08/07/syria-world-bank-approves-us-100-million-grant-for-financial-sector-modernization" target="_blank" rel="noopener noreferrer">WB, 7 Aug 2026</a></td>
+              <td>Payment systems, the central bank and its financial intelligence unit, bank reviews, supervision and anti-money-laundering systems</td>
+              <td class="links"><a class="tap" href="https://www.worldbank.org/en/news/press-release/2026/08/07/syria-world-bank-approves-us-100-million-grant-for-financial-sector-modernization" target="_blank" rel="noopener noreferrer">World Bank, financial sector grant, 7 Aug 2026</a></td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p class="small" style="margin-top:12px"><strong>As of 18 November 2026:</strong> World Bank Managing Director of Operations Anna Bjerde’s Damascus visit reconfirmed the five Board-approved IDA grants above (<strong>US$491M</strong> arithmetic sum), discussed accelerating implementation, and flagged preparation of Syria’s first Country Partnership Framework (CPF). The visit also addressed the <strong>Syria Transition, Recovery and Reconstruction Multi-Donor Trust Fund (STARRT)</strong>, announced at the 2026 Annual Meetings — a vehicle to mobilise donor grants for government priorities. No new Board IDA row and no published STARRT fund total in the WB primary.
-        <a href="https://www.worldbank.org/en/news/press-release/2026/11/18/world-bank-managing-director-in-damascus-a-long-term-partnership-for-syria-s-recov" target="_blank" rel="noopener noreferrer">World Bank, 18 November 2026</a>.
+      <p><strong>As of 18 November 2026:</strong> World Bank Managing Director of Operations Anna Bjerde’s Damascus visit confirmed the five approved grants above, which add up to <strong>US$491M</strong>. She discussed speeding up the work and preparing Syria’s first Country Partnership Framework (CPF). The visit also addressed the <strong>Syria Transition, Recovery and Reconstruction Multi-Donor Trust Fund (STARRT)</strong>, announced at the 2026 Annual Meetings — a way to collect donor grants for government priorities. The World Bank announced no new grant and no total for that fund.
+        <a href="https://www.worldbank.org/en/news/press-release/2026/11/18/world-bank-managing-director-in-damascus-a-long-term-partnership-for-syria-s-recov" target="_blank" rel="noopener noreferrer">World Bank, Damascus visit, 18 Nov 2026</a>.
       </p>
-      <p class="small" style="margin-top:12px"><strong>Still pipeline (not on this table):</strong> <strong>STAR agriculture</strong> (P515346; reported ~US$175M IDA) remains unapproved — World Bank project data list a Board date of <time datetime="2027-01-21">21 January 2027</time> with no grant commitment yet. MoA talks on 6 December 2026 are Syrian-side preparation colour, not a Board PR.
-        <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P515346" target="_blank" rel="noopener noreferrer">WB P515346</a>;
-        <a href="https://moaar.gov.sy/article/683075" target="_blank" rel="noopener noreferrer">MoA STAR prep (21 July 2026)</a>;
-        <a href="https://moaar.gov.sy/article/400985" target="_blank" rel="noopener noreferrer">MoA STAR talks (6 December 2026)</a>.
-        <strong>Integrated Education Recovery</strong> (P515981; reported ~US$65M IDA) remains unapproved — World Bank project data list a Board date of <time datetime="2027-01-21">21 January 2027</time> with no grant commitment yet.
-        <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P515981" target="_blank" rel="noopener noreferrer">WB P515981</a>.
-        <strong>Railway rehabilitation</strong> (P517871; proposed US$200M project / US$100M IDA) remains pipeline. Syria’s Ministry of Transport reported on 7 December 2026 that a US$3.9M preparatory grant signed 9 October 2026 is being activated for studies; the main project is proposed for Board consideration in March 2027 (WB API date 16 March 2027).
-        <a href="https://www.mot.gov.sy/news/3436" target="_blank" rel="noopener noreferrer">MoT, 7 December 2026</a>;
-        <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P517871" target="_blank" rel="noopener noreferrer">WB P517871</a>.
-        <strong>Systems Rebuilding and Income Assistance (Sy.R.I.A.)</strong> (P520667; reported ~US$200M IDA) remains pipeline — World Bank project data list a Board date of <time datetime="2027-09-22">22 September 2027</time> with no grant commitment yet.
-        <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P520667" target="_blank" rel="noopener noreferrer">WB P520667</a>.
-        IDA grants do not neutralize Canadian Schedule 1, AML/CFT, or foreign-law overlays — and do <strong>not</strong> mean SWIFT reconnect or Canadian bank clearance.
-        <a href="/sectors/aml-cft-kyc">AML / CFT / KYC</a> ·
-        <a href="/references#wb-ida">References — WB IDA</a>
+      <p><strong>Proposed, not approved:</strong> <strong>farming (STAR)</strong> is reported at about US$175M. World Bank project data list a Board date of <time datetime="2027-01-21">21 January 2027</time>, with no grant commitment yet. Talks reported by the Syrian Ministry of Agriculture on 6 December 2026 were preparation, not approval.
+        <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P515346" target="_blank" rel="noopener noreferrer">World Bank, farming project P515346</a>;
+        <a href="https://moaar.gov.sy/article/683075" target="_blank" rel="noopener noreferrer">Syrian Ministry of Agriculture, 21 July 2026</a>;
+        <a href="https://moaar.gov.sy/article/400985" target="_blank" rel="noopener noreferrer">Syrian Ministry of Agriculture, 6 Dec 2026</a>.
+        <strong>Education recovery</strong> is reported at about US$65M. Its listed Board date is <time datetime="2027-01-21">21 January 2027</time>, with no grant commitment yet.
+        <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P515981" target="_blank" rel="noopener noreferrer">World Bank, education project P515981</a>.
+        <strong>Railway repair</strong> is proposed at US$200M, including US$100M from IDA. Syria’s Ministry of Transport reported on 7 December 2026 that a US$3.9M grant signed on 9 October 2026 will pay for studies. The Board could consider the main project in March 2027 (World Bank data say 16 March).
+        <a href="https://www.mot.gov.sy/news/3436" target="_blank" rel="noopener noreferrer">Syrian Ministry of Transport, railway studies, 7 Dec 2026</a>;
+        <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P517871" target="_blank" rel="noopener noreferrer">World Bank, railway project P517871</a>.
+        <strong>Income support (Systems Rebuilding and Income Assistance)</strong> is reported at about US$200M. Its listed Board date is <time datetime="2027-09-22">22 September 2027</time>, with no grant commitment yet.
+        <a href="https://projects.worldbank.org/en/projects-operations/project-detail/P520667" target="_blank" rel="noopener noreferrer">World Bank, income support project P520667</a>.
+        A World Bank grant does not change Canada’s sanctions list, anti-money-laundering rules or other countries’ laws, and it does not mean a Canadian bank will process a payment. See the <a href="/sectors/aml-cft-kyc">due-diligence brief</a> and <a href="/references#wb-ida">all World Bank sources</a>.
       </p>
-      <p class="small" style="margin-top:12px"><strong>Other financing context (not IDA Board grants):</strong> EU announced ~€620M support for 2026–2027 (humanitarian + early recovery / bilateral) — largely channelled via partners/UN, <strong>not</strong> an IDA Board package and not a substitute for Schedule 1 screening.
-        <a href="https://north-africa-middle-east-gulf.ec.europa.eu/news/eu-opens-new-chapter-its-relations-syria-2026-01-09_en" target="_blank" rel="noopener noreferrer">European Commission, 9 January 2026</a>.
-        On <time datetime="2026-12-31">31 December 2026</time>, the Islamic Development Bank (IsDB) and the Saudi Fund for Development (SFD) signed a <strong>US$90M</strong> investment deposit agreement in Jeddah. SFD provides the deposit; IsDB administers it. The stated purpose is temporary bridge financing to help settle Syria’s arrears to IsDB, so the Bank can resume sovereign financing. Named possible sectors were health, energy, transport, and food security. The 31 December statements did not confirm that the cash had moved, that arrears were already cleared, or that any Syria project had been approved. This is not an IDA Board grant, not a cash grant to the Syrian government, and not part of the US$491M IDA sum above.
-        <a href="https://www.isdb.org/news/isdb-and-sfd-sign-us90-million-investment-deposit-agreement-to-help-resume-development-financing-in-syria-and-support-its-recovery" target="_blank" rel="noopener noreferrer">IsDB, 31 December 2026</a>;
-        <a href="https://www.spa.gov.sa/N2769187" target="_blank" rel="noopener noreferrer">SPA, 31 December 2026</a>.
-        SIA / MoF-adjacent talks with EIB and IFC remain exploratory partnership discussions — pipeline / talks only, not Board IDA.
-        <a href="https://invest.gov.sy/Home/News" target="_blank" rel="noopener noreferrer">SIA news hub</a>.
+      <p><strong>Other financing, not from the World Bank:</strong> the European Union announced about €620M for 2026–2027 in aid, early recovery and direct support, mostly through the UN and other partners.
+        <a href="https://north-africa-middle-east-gulf.ec.europa.eu/news/eu-opens-new-chapter-its-relations-syria-2026-01-09_en" target="_blank" rel="noopener noreferrer">European Commission, 9 Jan 2026</a>.
+        On <time datetime="2026-12-31">31 December 2026</time>, the Islamic Development Bank (IsDB) and the Saudi Fund for Development (SFD) signed a <strong>US$90M</strong> investment deposit agreement in Jeddah. SFD provides the deposit; IsDB administers it. The stated purpose is temporary bridge financing to help settle Syria’s arrears to IsDB, so the Bank can resume sovereign financing. Named possible sectors were health, energy, transport, and food security. The 31 December statements did not confirm that the cash had moved, that arrears were already cleared, or that any Syria project had been approved. It is not a cash grant to the Syrian government and is not part of the US$491M above.
+        <a href="https://www.isdb.org/news/isdb-and-sfd-sign-us90-million-investment-deposit-agreement-to-help-resume-development-financing-in-syria-and-support-its-recovery" target="_blank" rel="noopener noreferrer">Islamic Development Bank, 31 Dec 2026</a>;
+        <a href="https://www.spa.gov.sa/N2769187" target="_blank" rel="noopener noreferrer">Saudi Press Agency, 31 Dec 2026</a>.
+        Talks between Syrian agencies and the European Investment Bank and the International Finance Corporation are still exploratory.
+        <a href="https://invest.gov.sy/Home/News" target="_blank" rel="noopener noreferrer">Syrian Investment Authority, news page</a>.
       </p>
     </section>
+  
+    </div>
   </main>
 
-    <footer>
+  <!-- footer -->
+  <footer class="site-footer">
     <div class="wrap">
       <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">SyriaInsight</div>
+          <p>An independent research initiative on Canada–Syria sanctions and economic access. It is not currently a CRA-registered charity (CRA is the Canada Revenue Agency).</p>
+        </div>
         <div>
-          <div class="footer-brand">SyriaInsight.ca</div>
-          <p class="small">Public-interest research on Canada–Syria sanctions and economic access. SyriaInsight.ca is an independent research initiative and is not currently a CRA-registered charity.</p>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="/sectors">Sectors</a></li>
+            <li><a href="/sanctions">Sanctions</a></li>
+            <li><a href="/figures">Figures</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/glossary">Glossary</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Explore</strong>
-          <a href="/sanctions">Sanctions landscape</a>
-          <a href="/faq">FAQ</a>
-          <a href="/tools">Screening assistant</a>
-          <a href="/figures">Syria in Figures</a>
-          <a href="/support">Request support</a>
+        <div>
+          <h2>Get help</h2>
+          <ul>
+            <li><a href="/tools">Screening assistant</a></li>
+            <li><a href="/support">Request support</a></li>
+            <li><a href="mailto:hello@syriainsight.ca">Email us</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Trust</strong>
-          <a href="/about">Methodology</a>
-          <a href="/privacy">Privacy</a>
-          <a href="/references">References</a>
-          <a href="/changelog">Changelog</a>
+        <div>
+          <h2>How we work</h2>
+          <ul>
+            <li><a href="/about">Methodology</a></li>
+            <li><a href="/references">References</a></li>
+            <li><a href="/changelog">Changelog</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer-legal">
-        Informational guidance only — not legal advice; no lawyer–client relationship.
-        Content last reviewed: <time datetime="2027-01-01">1 January 2027</time>.
-        Prefer primary sources: Global Affairs Canada, Justice Laws, and Canada Gazette.
+        <p><strong>Not legal advice.</strong> SyriaInsight publishes research to support decisions. It does not clear transactions, confirm that a bank will process them, or create a lawyer–client relationship. Check official Government of Canada sources and speak to qualified counsel before you act.</p>
+        <p>Last reviewed <time datetime="2027-01-01">1 January 2027</time>.</p>
       </div>
     </div>
   </footer>
+
+  <dialog class="search" id="search" aria-label="Search the site">
+    <div class="search-bar">
+      <label for="searchInput">Search SyriaInsight
+        <input id="searchInput" type="text" inputmode="search" autocomplete="off" enterkeyhint="search"/>
+      </label>
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg></button>
+    </div>
+    <p class="search-status" id="searchStatus" role="status"></p>
+    <ul class="search-results" id="searchResults"></ul>
+  </dialog>
+  <!-- /footer -->
+  <script src="/js/search-index.js"></script>
   <script src="/js/site.js"></script>
 </body>
 </html>

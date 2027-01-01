@@ -22,7 +22,7 @@
   <meta name="twitter:image" content="https://syriainsight.ca/images/share.png"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="darkreader-lock"/>
-  <meta name="theme-color" content="#f4f6f7"/>
+  <meta name="theme-color" content="#ffffff"/>
   <script>
     (function () {
       var d = document.documentElement, t;
@@ -32,15 +32,14 @@
       d.dataset.theme = t;
     })();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="preload" href="/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/css/styles.css"/>
   <script type="application/ld+json" id="articleData">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Telecom & technology",
+  "headline": "Telecom and technology",
   "description": "Syrian telecom and technology for Canadian firms: operators, current projects, US export rules and the sanctions checks that apply.",
   "url": "https://syriainsight.ca/sectors/telecom",
   "mainEntityOfPage": "https://syriainsight.ca/sectors/telecom",
@@ -64,146 +63,177 @@
   </script>
 </head>
 <body>
-  <div class="disclaimer-bar"><div class="wrap"><strong>Not legal advice.</strong> Public research and decision-support only. Verify against official Government of Canada sources and consult qualified counsel for transactions.</div></div>
-  <header>
-    <div class="wrap top">
+  <!-- header -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
       <a class="brand" href="/">
-        <div class="logo" aria-hidden="true">SI</div>
-        <div>
-          <div class="brand-name">SyriaInsight</div>
-          <div class="meta">Canada–Syria Sanctions &amp; Economic Access</div>
-        </div>
+        <span class="brand-mark" aria-hidden="true">SI</span>
+        <span>
+          <span class="brand-name">SyriaInsight</span>
+          <span class="brand-sub">Canada–Syria sanctions and economic access</span>
+        </span>
       </a>
-      <nav id="siteNav" aria-label="Primary">
-        <a href="/">Home</a>
-        <a href="/sanctions">Sanctions</a>
-        <a href="/faq">FAQ</a>
-        <a href="/sectors" aria-current="page">Sectors</a>
-        <a href="/tools">Tools</a>
-        <a href="/figures">Figures</a>
-        <a href="/support">Support</a>
-        <a href="/about">About</a>
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <ul>
+          <li><a href="/sectors" aria-current="page">Sectors</a></li>
+          <li><a href="/sanctions">Sanctions</a></li>
+          <li><a href="/tools">Tools</a></li>
+          <li><a href="/figures">Figures</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+        <a class="btn" href="/support">Support</a>
       </nav>
-      <button type="button" class="toggle" id="themeBtn" aria-label="Switch theme"><span class="to-dark">Dark</span><span class="to-light">Light</span></button>
-      <button type="button" class="toggle menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <button type="button" class="icon-btn" id="searchBtn" aria-label="Search the site" title="Search the site"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-search"/></svg></button>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Switch theme">
+        <svg class="icon i-moon" aria-hidden="true"><use href="/images/icons.svg#i-moon"/></svg>
+        <svg class="icon i-sun" aria-hidden="true"><use href="/images/icons.svg#i-sun"/></svg>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <svg class="icon i-open" aria-hidden="true"><use href="/images/icons.svg#i-menu"/></svg>
+        <svg class="icon i-close" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg>
+      </button>
     </div>
   </header>
+  <!-- /header -->
 
-  <main class="wrap page-hero">
-    <section class="hero">
-      <p class="eyebrow"><a href="/sectors">Sectors</a> · Telecom &amp; technology</p>
-      <h1>Telecom &amp; technology</h1>
-      <p class="lead">Connectivity and digital services under Canadian targeted sanctions — with secondary market context. Not legal advice; not export or bank clearance.</p>
-      <p class="updated">Last reviewed: <time datetime="2027-01-01">1 January 2027</time> · Zain operating claim · U.S. EAR overlay</p>
+  <main id="main">
+    <section class="page-hero wrap">
+      <p class="crumb"><a class="tap" href="/sectors">All sector briefs</a></p>
+      <h1>Telecom and technology</h1>
+      <p class="plain"><strong>In plain terms:</strong> Gulf companies are building Syria’s main networks. The likelier openings for Canadians are software, cybersecurity and equipment.</p>
+      <p class="updated">Last reviewed <time datetime="2027-01-01">1 January 2027</time>.</p>
+      <p class="limits">Research only. It is not legal advice, and it does not clear any transaction.</p>
+      <nav class="anchor-nav" aria-label="On this page">
+        <a href="#rules">Canadian rules</a>
+        <a href="#projects">Projects</a>
+        <a href="#market">The market</a>
+        <a href="#sources">Sources</a>
+      </nav>
     </section>
 
-    <div class="callout">
-      <strong>Disclaimer:</strong> Informational research only. Licensing, spectrum, dual-use controls, and payment rails can each block a deal that looks commercially attractive on paper.
-      Contribution research favours a <strong>vendor / digital niche</strong> over national fibre concessions — <a href="/sectors/contribution">ranking</a>.
-      SilkLink remains award-stage; Zain operating handover is claimed: <a href="/sectors/mega-projects#telecom-projects">mega-projects — Telecom</a>.
-    </div>
+    <div class="wrap inner">
+    <section id="rules">
+      <div class="section-head">
+        <h2>Canadian rules first</h2>
+        <p class="plain"><strong>In plain terms:</strong> most telecom trade is no longer banned. Check names, export controls and payment.</p>
+      </div>
+      <ul>
+        <li>Canada’s February 2026 changes did not remove its sanctions list, called Schedule 1. Check operators, suppliers and end users. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, Syria sanctions</a>; <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener">Justice Laws, Syria Regulations and Schedule 1</a></li>
+        <li>Since 13 February 2026 Canada no longer bans technical data used to monitor telecommunications, among other goods and services. <a href="https://gazette.gc.ca/rp-pr/p2/2026/2026-02-25/html/sor-dors23-eng.html" target="_blank" rel="noopener">Canada Gazette, February 2026 amendments</a>; <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, Syria sanctions</a></li>
+        <li>Syriatel and El-Tel came off Canada’s list. That does not clear every telecom company, owner or intermediary. <a href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener">Global Affairs Canada, names removed and added, Feb 2026</a></li>
+        <li>Technology deals often raise separate export-control questions, especially for goods with both civilian and military uses. Check with a lawyer and official guidance. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-directives.aspx?lang=eng" target="_blank" rel="noopener">Global Affairs Canada, sanctions guidance</a></li>
+        <li><strong>US goods and software:</strong> US export rules can apply to US-origin equipment, software and technology. Since 8 December 2026, goods outside the US Commerce Control List generally need no US licence for Syria unless another control applies. Controls on listed goods, advanced computing and some end users remain. This does not change Canadian law. <a href="https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations" target="_blank" rel="noopener">US Commerce Department rule on Syria exports, Dec 2026</a></li>
+        <li>Cross-border payments often fail even when Canada allows the activity (our analysis).</li>
+      </ul>
+    </section>
 
-    <section id="projects" style="margin-top:24px">
-      <h2>Projects in this sector <span class="small">(2 of 10)</span></h2>
-      <p class="small">Short list on purpose. SilkLink remains awarded. Zain operating handover is claimed for 1 January 2027; brand launch is still pending. Starlink stays dropped. Full cites: <a href="/sectors/mega-projects#telecom-projects">mega-projects — Telecom</a>.</p>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Projects in this sector (2 of 10)">
-        <table class="table">
-          <thead>
-            <tr><th>#</th><th>Project</th><th>Stage</th></tr>
-          </thead>
+    <section id="projects">
+      <div class="section-head">
+        <h2>Telecom projects</h2>
+        <p class="plain"><strong>In plain terms:</strong> two projects met our evidence test. One is awarded and the other has just changed hands.</p>
+      </div>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Table: Telecom projects by stage">
+        <table class="table numbered">
+          <thead><tr><th scope="col">#</th><th scope="col">Project</th><th scope="col">Stage</th></tr></thead>
           <tbody>
-            <tr><td>1</td><td>stc SilkLink ~$800m fibre / data / landing</td><td>Awarded</td></tr>
-            <tr><td>2</td><td>Zain Syria — MTN network takeover (~$747m)</td><td>Operating claimed 1 Jan 2027; brand launch pending</td></tr>
+            <tr><td>1</td><td>SilkLink fibre, data and cable-landing project by Saudi Arabia’s stc, about US$800M</td><td>Awarded</td></tr>
+            <tr><td>2</td><td>Zain Syria, taking over the MTN network, about US$747M</td><td>Handover reported 1 January 2027; Zain brand not yet launched</td></tr>
           </tbody>
         </table>
       </div>
+      <p>Starlink is not on the list because it still needs authorization. See the <a href="/sectors/mega-projects#telecom-projects">sources and confidence ratings</a>.</p>
     </section>
 
-    <section style="margin-top:24px">
-      <h2>Canada first</h2>
-      <ul class="small">
-        <li>Canadian sectoral easing (Feb 2026) does not remove Schedule 1 listing prohibitions. Screen operators, vendors, and end-users. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC Syria sanctions</a>; <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener noreferrer">SOR/2011-114</a></li>
-        <li>Amendments that came into force on <time datetime="2026-02-13">13 February 2026</time> repeal prohibitions including technical data used for monitoring telecommunications (among broader goods/services easing) —
-          <a href="https://gazette.gc.ca/rp-pr/p2/2026/2026-02-25/html/sor-dors23-eng.html" target="_blank" rel="noopener noreferrer">Canada Gazette — SOR/2026-23</a>;
-          <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC Syria</a>.
-        </li>
-        <li>Syriatel and El-Tel appear among delisted entities in the official February 2026 backgrounder — delisting those names does <strong>not</strong> clear every telecom counterparty, beneficial owner, or intermediary.
-          <a href="https://www.canada.ca/en/global-affairs/news/2026/02/backgrounder-amendments-to-sanctions-related-to-syria.html" target="_blank" rel="noopener noreferrer">GAC backgrounder</a>
-        </li>
-        <li>Technology and telecom deals often trigger separate export-control or dual-use questions beyond Syria sanctions alone — verify with counsel and official guidance. <a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-directives.aspx?lang=eng" target="_blank" rel="noopener noreferrer">GAC guidance</a></li>
-        <li><strong>U.S. overlay (foreign law):</strong> If equipment, software, or technology is U.S.-origin or otherwise subject to the EAR, the 8 December 2026 BIS rule generally removes the U.S. licence requirement for EAR99 items to Syria, unless another control applies. Remaining CCL, advanced-computing, and end-user controls still apply. This is not Canadian clearance.
-          <a href="https://www.federalregister.gov/documents/2026/12/10/2026-25027/revisions-to-syrias-country-group-status-under-the-export-administration-regulations" target="_blank" rel="noopener noreferrer">Federal Register — BIS rule</a>.</li>
-        <li>Cross-border payments for equipment or services remain a frequent operational fail point even when Canadian law permits the activity (analysis). Use the <a href="/tools">screening assistant</a> for a structured first pass.</li>
+    <section id="market">
+      <div class="section-head">
+        <h2>What the market looks like</h2>
+        <p class="plain"><strong>In plain terms:</strong> people want more capacity than the networks can carry. Power cuts and licensing slow things down.</p>
+      </div>
+      <ul>
+        <li><strong>Competition:</strong> Gulf investors lead on the main networks, which leaves little room for a Canadian-run one. <a href="https://www.reuters.com/world/middle-east/saudi-arabia-announces-major-new-syria-investments-2026-02-07/" target="_blank" rel="noopener">Reuters, Saudi investments, 7 Feb 2026</a></li>
+        <li><strong>What fits Canadian firms:</strong> cybersecurity, network software, cloud services, business IT and specialized equipment, usually as a supplier or subcontractor. See the <a href="/sectors/contribution">contribution ranking</a>.</li>
+        <li>Demand often grows faster than the network, so new capacity can fill quickly.</li>
+        <li>Connections to homes and businesses, and unreliable power, limit service as much as the main network does.</li>
+        <li>The state plays a large role in core telecom. Technology and services are more open.</li>
+        <li>Licences, radio spectrum and approvals are often decided centrally and case by case, so allow for delays.</li>
+        <li>Foreign banking links, currency swings and compliance checks affect whether a project can be funded and paid (our analysis).</li>
       </ul>
     </section>
 
-    <section style="margin-top:24px">
-      <h2>Sector snapshot</h2>
-      <p class="small"><strong>Competition context (secondary):</strong> Gulf-led backbone investment (e.g. STC Silklink reporting) demotes Canadian fibre-concession ambition and leaves a vendor/cyber/cloud niche —
-        <a href="https://www.reuters.com/world/middle-east/saudi-arabia-announces-major-new-syria-investments-2026-02-07/" target="_blank" rel="noopener noreferrer">Reuters, 7 February 2026</a>.
-      </p>
-      <p class="small"><strong>Canadian contribution mode:</strong> cybersecurity, OSS/BSS, cloud, enterprise IT, specialized equipment — as subcontractors/vendors, not national backbone primes.</p>
-      <p class="small">Paraphrased market context for scoping only — original wording; not a reprint of the Investor Guide.</p>
-      <ul class="small">
-        <li>Connectivity demand often outpaces infrastructure; traffic growth can absorb new capacity quickly.</li>
-        <li>Last-mile constraints and power instability limit service quality and expansion as much as core network gaps.</li>
-        <li>Secondary research commonly describes core telecom as more state-dominated, with a relatively more open technology/services layer.</li>
-        <li>Entry pathways discussed include PPP/concessions for infrastructure, vendor/service provision, and lower-capital digital services roles.</li>
-        <li>Licensing, spectrum, and approvals are frequently centralized and discretionary — timeline risk is part of the commercial case.</li>
-        <li>Correspondent banking, FX volatility, and compliance thresholds shape whether projects can be funded and paid (analysis).</li>
-      </ul>
+    <section id="sources">
+      <div class="section-head">
+        <h2>About the sources</h2>
+        <p class="plain"><strong>In plain terms:</strong> Canadian government sources come first. Market background comes from an investor guide.</p>
+      </div>
+      <p>The market background here is paraphrased from <em>Doing Business in Syria</em>, an investor guide to telecommunications and technology funded by the US State Department (April 2026, written by Creative Associates International and Karam Shaar Advisory Limited). It is not Canadian legal advice, and we do not host the PDF. See the <a href="https://sy.usembassy.gov/business/" target="_blank" rel="noopener">US Embassy in Syria, business page</a> and <a href="/references#secondary-us">how we use these guides</a>.</p>
     </section>
 
-    <section class="panel" style="margin-top:24px">
-      <h3>Source box</h3>
-      <p class="small"><strong>Secondary source:</strong> U.S. Department of State–funded <em>Doing Business in Syria</em> Investor Guide — Telecommunications and Technology Sector (April 2026; Creative Associates International / Karam Shaar Advisory Limited). Informational only — not Canadian legal advice. Embassy business page (when available): <a href="https://sy.usembassy.gov/business/" target="_blank" rel="noopener noreferrer">sy.usembassy.gov/business</a>. Reuse policy: <a href="/references#secondary-us">References — Secondary US</a>.</p>
-      <p class="small">Further reading (research corpus, not hosted here): Investors Handbook in the same guide series.</p>
+    <section id="next">
+      <h2>Next step</h2>
+      <p>Check partners and the payment route before you open supplier or joint-venture talks.</p>
+      <div class="hero-cta"><a class="btn btn-primary" href="/tools">Check your case</a><a class="btn" href="/support">Request support</a></div>
     </section>
-
-    <section class="grid-2" style="margin-top:28px">
-      <article class="panel">
-        <h3>Next step</h3>
-        <p class="small">Screen counterparties and map payment rails before vendor or JV talks.</p>
-        <p class="small links"><a href="/tools">Open screening assistant</a></p>
-      </article>
-      <article class="panel">
-        <h3>Need triage?</h3>
-        <p class="small">Informational support request — not a legal clinic.</p>
-        <p class="small links"><a href="/support">Request support</a></p>
-      </article>
-    </section>
+    </div>
   </main>
 
-  <footer>
+  <!-- footer -->
+  <footer class="site-footer">
     <div class="wrap">
       <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">SyriaInsight</div>
+          <p>An independent research initiative on Canada–Syria sanctions and economic access. It is not currently a CRA-registered charity (CRA is the Canada Revenue Agency).</p>
+        </div>
         <div>
-          <div class="footer-brand">SyriaInsight.ca</div>
-          <p class="small">Public-interest research on Canada–Syria sanctions and economic access. SyriaInsight.ca is an independent research initiative and is not currently a CRA-registered charity.</p>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="/sectors">Sectors</a></li>
+            <li><a href="/sanctions">Sanctions</a></li>
+            <li><a href="/figures">Figures</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/glossary">Glossary</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Explore</strong>
-          <a href="/sectors">Economic sectors</a>
-          <a href="/sanctions">Sanctions landscape</a>
-          <a href="/faq">FAQ</a>
-          <a href="/tools">Screening assistant</a>
-          <a href="/support">Request support</a>
+        <div>
+          <h2>Get help</h2>
+          <ul>
+            <li><a href="/tools">Screening assistant</a></li>
+            <li><a href="/support">Request support</a></li>
+            <li><a href="mailto:hello@syriainsight.ca">Email us</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Trust</strong>
-          <a href="/about">Methodology</a>
-          <a href="/privacy">Privacy</a>
-          <a href="/references">References</a>
-          <a href="/changelog">Changelog</a>
+        <div>
+          <h2>How we work</h2>
+          <ul>
+            <li><a href="/about">Methodology</a></li>
+            <li><a href="/references">References</a></li>
+            <li><a href="/changelog">Changelog</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer-legal">
-        Informational guidance only — not legal advice; no lawyer–client relationship.
-        Content last reviewed: <time datetime="2027-01-01">1 January 2027</time>.
-        Prefer primary sources: Global Affairs Canada, Justice Laws, and Canada Gazette.
+        <p><strong>Not legal advice.</strong> SyriaInsight publishes research to support decisions. It does not clear transactions, confirm that a bank will process them, or create a lawyer–client relationship. Check official Government of Canada sources and speak to qualified counsel before you act.</p>
+        <p>Last reviewed <time datetime="2027-01-01">1 January 2027</time>.</p>
       </div>
     </div>
   </footer>
+
+  <dialog class="search" id="search" aria-label="Search the site">
+    <div class="search-bar">
+      <label for="searchInput">Search SyriaInsight
+        <input id="searchInput" type="text" inputmode="search" autocomplete="off" enterkeyhint="search"/>
+      </label>
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg></button>
+    </div>
+    <p class="search-status" id="searchStatus" role="status"></p>
+    <ul class="search-results" id="searchResults"></ul>
+  </dialog>
+  <!-- /footer -->
+  <script src="/js/search-index.js"></script>
   <script src="/js/site.js"></script>
 </body>
 </html>

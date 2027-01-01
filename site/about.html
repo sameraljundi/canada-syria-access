@@ -22,7 +22,7 @@
   <meta name="twitter:image" content="https://syriainsight.ca/images/share.png"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="darkreader-lock"/>
-  <meta name="theme-color" content="#f4f6f7"/>
+  <meta name="theme-color" content="#ffffff"/>
   <script>
     (function () {
       var d = document.documentElement, t;
@@ -32,139 +32,205 @@
       d.dataset.theme = t;
     })();
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="preload" href="/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="/fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin/>
   <link rel="stylesheet" href="/css/styles.css"/>
 </head>
 <body>
-  <div class="disclaimer-bar"><div class="wrap"><strong>Not legal advice.</strong> Public research and decision-support only. Verify against official Government of Canada sources and consult qualified counsel for transactions.</div></div>
-  <header>
-    <div class="wrap top">
+  <!-- header -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
       <a class="brand" href="/">
-        <div class="logo" aria-hidden="true">SI</div>
-        <div>
-          <div class="brand-name">SyriaInsight</div>
-          <div class="meta">Canada–Syria Sanctions &amp; Economic Access</div>
-        </div>
+        <span class="brand-mark" aria-hidden="true">SI</span>
+        <span>
+          <span class="brand-name">SyriaInsight</span>
+          <span class="brand-sub">Canada–Syria sanctions and economic access</span>
+        </span>
       </a>
-      <nav id="siteNav" aria-label="Primary">
-        <a href="/">Home</a>
-        <a href="/sanctions">Sanctions</a>
-        <a href="/faq">FAQ</a>
-        <a href="/sectors">Sectors</a>
-        <a href="/tools">Tools</a>
-        <a href="/figures">Figures</a>
-        <a href="/support">Support</a>
-        <a href="/about" aria-current="page">About</a>
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <ul>
+          <li><a href="/sectors">Sectors</a></li>
+          <li><a href="/sanctions">Sanctions</a></li>
+          <li><a href="/tools">Tools</a></li>
+          <li><a href="/figures">Figures</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/about" aria-current="page">About</a></li>
+        </ul>
+        <a class="btn" href="/support">Support</a>
       </nav>
-      <button type="button" class="toggle" id="themeBtn" aria-label="Switch theme"><span class="to-dark">Dark</span><span class="to-light">Light</span></button>
-      <button type="button" class="toggle menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
+      <button type="button" class="icon-btn" id="searchBtn" aria-label="Search the site" title="Search the site"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-search"/></svg></button>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Switch theme">
+        <svg class="icon i-moon" aria-hidden="true"><use href="/images/icons.svg#i-moon"/></svg>
+        <svg class="icon i-sun" aria-hidden="true"><use href="/images/icons.svg#i-sun"/></svg>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <svg class="icon i-open" aria-hidden="true"><use href="/images/icons.svg#i-menu"/></svg>
+        <svg class="icon i-close" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg>
+      </button>
     </div>
   </header>
+  <!-- /header -->
 
-  <main class="wrap page-hero">
-    <section class="hero">
-      <p class="eyebrow">About &amp; methodology</p>
-      <h1>Source discipline and transparent limits</h1>
-      <p class="lead">SyriaInsight.ca is a Canada-facing public-interest research platform on Syria sanctions easing, residual compliance risk, and economic access. We prioritize Government of Canada primary sources.</p>
-      <p class="updated">Last reviewed: <time datetime="2026-07-19">19 July 2026</time></p>
+  <main id="main">
+    <section class="page-hero wrap">
+      <h1>About SyriaInsight</h1>
+      <p class="plain"><strong>In plain terms:</strong> we explain Canada’s Syria sanctions in everyday language, cite official sources, and keep our own analysis separate from the law.</p>
+      <p class="updated">Last reviewed <time datetime="2026-07-19">19 July 2026</time>.</p>
+      <p class="limits">Research only. It is not legal advice, and it does not clear any transaction.</p>
       <nav class="anchor-nav" aria-label="On this page">
-        <a href="#status">Organization status</a>
-        <a href="#research">Research standards</a>
+        <a href="#status">Who we are</a>
+        <a href="#research">Our standards</a>
         <a href="#sources">Source policy</a>
-        <a href="#ai">AI use</a>
-        <a href="#disclaimer">Disclaimer</a>
+        <a href="#ai">Use of AI</a>
+        <a href="#disclaimer">Limits</a>
       </nav>
     </section>
 
-    <section id="status" class="panel" style="margin-bottom:20px">
-      <h3>Organization status (Canadian not-for-profit transparency)</h3>
-      <p class="small">SyriaInsight.ca is operated as a <strong>public-interest research and information initiative</strong>. Unless and until we publish a Canada Revenue Agency (CRA) registration number on this page:</p>
-      <ul class="small">
-        <li>We do <strong>not</strong> present ourselves as a <strong>registered charity</strong> under the <em>Income Tax Act</em>.</li>
-        <li>We do <strong>not</strong> issue official donation tax receipts.</li>
-        <li>We do <strong>not</strong> solicit funds on this website as charitable donations.</li>
-        <li>“Support” on this site means <strong>informational triage</strong>, not case management, legal representation, or a guaranteed service level.</li>
+    <div class="wrap inner">
+    <section id="status">
+      <div class="section-head">
+        <h2>Who we are</h2>
+        <p class="plain"><strong>In plain terms:</strong> this is an independent research project. It is not a registered charity, and it does not represent anyone.</p>
+      </div>
+      <p>SyriaInsight.ca is a public-interest research site for people in Canada. It covers the easing of Syria sanctions, the risks that remain, and economic access.</p>
+      <p>Until we publish a Canada Revenue Agency (CRA) registration number on this page:</p>
+      <ul>
+        <li>We do not present ourselves as a registered charity under the Income Tax Act.</li>
+        <li>We do not issue official donation tax receipts.</li>
+        <li>We do not ask for charitable donations on this website.</li>
+        <li>“Support” on this site means we read your question and point you to information. It is not case management or legal representation, and we do not promise a response time.</li>
       </ul>
-      <p class="small">If corporate or society registration details are added later (for example, incorporation under a provincial Societies Act or federal not-for-profit corporation), they will be listed here with the legal name and jurisdiction. Until then, treat SyriaInsight as an independent research project brand, not a CRA-registered charity.</p>
-      <p class="small">Contact for organizational and privacy questions: <a href="mailto:hello@syriainsight.ca">hello@syriainsight.ca</a> (privacy contact for this site).</p>
+      <p>If we register a corporation or society later, we will list its legal name and jurisdiction here.</p>
+      <p>For questions about the organization or privacy, email <a href="mailto:hello@syriainsight.ca">hello@syriainsight.ca</a>.</p>
     </section>
 
-    <section id="research" class="panel" style="margin-bottom:20px">
-      <h3>Canadian research and editorial standards</h3>
-      <p class="small">For public policy and legal-information content, we follow these practices aligned with Canadian public-sector source discipline and research integrity expectations:</p>
-      <ul class="small">
-        <li><strong>Primary before secondary:</strong> Legal and sanctions facts cite Global Affairs Canada, Justice Laws, and Canada Gazette before commentary.</li>
-        <li><strong>Traceable claims:</strong> Material numbers and regulatory changes include a link to the originating official page and a review date.</li>
-        <li><strong>Distinguish analysis from law:</strong> Interpretive framing (for example, “bankability”) is labelled as operational context, not statutory text.</li>
-        <li><strong>No undisclosed advocacy as fact:</strong> Where content supports public-interest advocacy, we keep it separate from official-source summaries.</li>
-        <li><strong>Human review gate:</strong> Compliance-sensitive pages are reviewed by a human editor before production publication.</li>
-        <li><strong>Corrections:</strong> If an official source changes, we update the page and the “last reviewed” date. Email corrections to <a href="mailto:hello@syriainsight.ca">hello@syriainsight.ca</a>.</li>
-        <li><strong>Content change log:</strong> Material site updates are recorded on the <a href="/changelog">content change log</a> (research transparency — not a legal bulletin).</li>
+    <section id="research">
+      <div class="section-head">
+        <h2>Our research and editing standards</h2>
+        <p class="plain"><strong>In plain terms:</strong> official sources come first, every important claim has a link and a date, and a person reviews sensitive pages before we publish them.</p>
+      </div>
+      <ul>
+        <li><strong>Official sources first.</strong> Legal facts cite Global Affairs Canada, Justice Laws or the Canada Gazette before any commentary.</li>
+        <li><strong>Claims you can trace.</strong> Important numbers and rule changes link to the official page and show a review date.</li>
+        <li><strong>Analysis is labelled.</strong> When we describe how banks or markets behave, we say it is our analysis and not the law.</li>
+        <li><strong>Advocacy is kept separate.</strong> If we argue for something in the public interest, we do not present it as an official summary.</li>
+        <li><strong>Human review.</strong> A human editor reviews compliance-sensitive pages before they are published.</li>
+        <li><strong>Corrections.</strong> If an official source changes, we update the page and its review date. Send corrections to <a href="mailto:hello@syriainsight.ca">hello@syriainsight.ca</a>.</li>
+        <li><strong>Change log.</strong> We record important updates in the <a href="/changelog">content change log</a>. It is a record of our edits, not a legal bulletin.</li>
       </ul>
-      <p class="small">This site does not conduct human-participant research governed by the Tri-Council Policy Statement (TCPS 2). If we later run surveys or interviews, we will disclose ethics and consent practices before collecting personal research data.</p>
+      <p>We do not run research with human participants, which the Tri-Council Policy Statement (TCPS 2) covers. If we ever run surveys or interviews, we will explain our ethics and consent practices before collecting any personal research data.</p>
     </section>
 
-    <section class="grid-2">
-      <div class="panel" id="sources">
-        <h3>Mission</h3>
-        <p class="small">Help Canadian institutions answer operational questions with clear explainers, sourced data, and lightweight tools — without replacing counsel or official sanctions lists.</p>
-        <h3 style="margin-top:18px">Source policy</h3>
-        <ul class="small">
-          <li>Legal claims cite Global Affairs Canada, Justice Laws, and Canada Gazette first.</li>
-          <li>Law-firm notes and World Bank data are labelled as secondary context.</li>
-          <li>Every KPI on the site links to a primary page.</li>
-          <li>List counts are taken from official announcements as of the cited date; always re-check the live Consolidated Canadian Autonomous Sanctions List.</li>
-        </ul>
-        <p class="small links"><a href="/references">Full references list</a></p>
+    <section>
+      <div class="section-head">
+        <h2>Our mission</h2>
+        <p class="plain"><strong>In plain terms:</strong> we help Canadian organizations answer practical questions without replacing a lawyer or the official lists.</p>
       </div>
-      <div class="panel" id="ai">
-        <h3>AI use</h3>
-        <p class="small">AI may accelerate monitoring, drafting, and triage packaging. AI does not publish compliance-sensitive guidance without human review. Automated outputs are never presented as legal clearance.</p>
-        <h3 style="margin-top:18px">Update cadence</h3>
-        <ul class="small">
-          <li><strong>Immediate:</strong> legal amendments, new listings or delistings, major permits.</li>
-          <li><strong>Weekly:</strong> guidance pages and humanitarian notes.</li>
-          <li><strong>Monthly:</strong> monitor issue and figures refresh.</li>
-        </ul>
-        <h3 style="margin-top:18px" id="disclaimer">Disclaimer</h3>
-        <p class="small">Nothing on this website constitutes legal, financial, immigration, or tax advice. Nothing creates a lawyer–client, fiduciary, or advisory relationship. You are responsible for verifying current law and list status before acting.</p>
-        <p class="small links"><a href="/privacy">Privacy notice</a> · <a href="/references">References</a> · <a href="/changelog">Changelog</a> · <a href="mailto:hello@syriainsight.ca">hello@syriainsight.ca</a></p>
-      </div>
+      <p>We do that with clear explanations, sourced data and simple tools.</p>
     </section>
+
+    <section id="sources">
+      <div class="section-head">
+        <h2>Source policy</h2>
+        <p class="plain"><strong>In plain terms:</strong> Canadian government sources carry the legal claims. Everything else is background.</p>
+      </div>
+      <ul>
+        <li>Legal claims cite Global Affairs Canada, Justice Laws and the Canada Gazette first.</li>
+        <li>Law-firm notes and World Bank data are labelled as background.</li>
+        <li>Every headline number links to its original source.</li>
+        <li>Counts of listed names come from official announcements on the date shown. Always check the current Consolidated Canadian Autonomous Sanctions List.</li>
+      </ul>
+      <p>See the <a class="tap" href="/references">full list of references</a>.</p>
+    </section>
+
+    <section id="ai">
+      <div class="section-head">
+        <h2>How we use AI</h2>
+        <p class="plain"><strong>In plain terms:</strong> software can help us monitor and draft. A person decides what is published.</p>
+      </div>
+      <p>AI may speed up monitoring, drafting and sorting requests. It does not publish compliance-sensitive guidance without human review. We never present automated output as legal clearance.</p>
+    </section>
+
+    <section>
+      <div class="section-head">
+        <h2>How often we update</h2>
+        <p class="plain"><strong>In plain terms:</strong> legal changes come first. Other pages follow a regular cycle.</p>
+      </div>
+      <ul>
+        <li><strong>Right away:</strong> changes to the law, names added or removed, and major permits.</li>
+        <li><strong>Weekly:</strong> guidance pages and humanitarian notes.</li>
+        <li><strong>Monthly:</strong> the figures page and our review of sources.</li>
+      </ul>
+    </section>
+
+    <section id="disclaimer">
+      <div class="section-head">
+        <h2>Limits of this site</h2>
+        <p class="plain"><strong>In plain terms:</strong> use this site to get oriented, then check the law and the current list yourself.</p>
+      </div>
+      <p>Nothing here is legal, financial, immigration or tax advice, and using the site does not create a lawyer–client, fiduciary or advisory relationship. You are responsible for checking current law and list status before you act.</p>
+      <p>See the <a href="/privacy">privacy notice</a>, the <a href="/references">references</a> and the <a href="/changelog">change log</a>.</p>
+    </section>
+    </div>
   </main>
 
-    <footer>
+  <!-- footer -->
+  <footer class="site-footer">
     <div class="wrap">
       <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">SyriaInsight</div>
+          <p>An independent research initiative on Canada–Syria sanctions and economic access. It is not currently a CRA-registered charity (CRA is the Canada Revenue Agency).</p>
+        </div>
         <div>
-          <div class="footer-brand">SyriaInsight.ca</div>
-          <p class="small">Public-interest research on Canada–Syria sanctions and economic access. SyriaInsight.ca is an independent research initiative and is not currently a CRA-registered charity.</p>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="/sectors">Sectors</a></li>
+            <li><a href="/sanctions">Sanctions</a></li>
+            <li><a href="/figures">Figures</a></li>
+            <li><a href="/faq">FAQ</a></li>
+            <li><a href="/glossary">Glossary</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Explore</strong>
-          <a href="/sanctions">Sanctions landscape</a>
-          <a href="/faq">FAQ</a>
-          <a href="/tools">Screening assistant</a>
-          <a href="/figures">Syria in Figures</a>
-          <a href="/support">Request support</a>
+        <div>
+          <h2>Get help</h2>
+          <ul>
+            <li><a href="/tools">Screening assistant</a></li>
+            <li><a href="/support">Request support</a></li>
+            <li><a href="mailto:hello@syriainsight.ca">Email us</a></li>
+          </ul>
         </div>
-        <div class="footer-links">
-          <strong style="color:var(--text)">Trust</strong>
-          <a href="/about">Methodology</a>
-          <a href="/privacy">Privacy</a>
-          <a href="/references">References</a>
-          <a href="/changelog">Changelog</a>
+        <div>
+          <h2>How we work</h2>
+          <ul>
+            <li><a href="/about">Methodology</a></li>
+            <li><a href="/references">References</a></li>
+            <li><a href="/changelog">Changelog</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+          </ul>
         </div>
       </div>
       <div class="footer-legal">
-        Informational guidance only — not legal advice; no lawyer–client relationship.
-        Content last reviewed: <time datetime="2026-07-19">19 July 2026</time>.
-        Prefer primary sources: Global Affairs Canada, Justice Laws, and Canada Gazette.
+        <p><strong>Not legal advice.</strong> SyriaInsight publishes research to support decisions. It does not clear transactions, confirm that a bank will process them, or create a lawyer–client relationship. Check official Government of Canada sources and speak to qualified counsel before you act.</p>
+        <p>Last reviewed <time datetime="2026-07-19">19 July 2026</time>.</p>
       </div>
     </div>
   </footer>
+
+  <dialog class="search" id="search" aria-label="Search the site">
+    <div class="search-bar">
+      <label for="searchInput">Search SyriaInsight
+        <input id="searchInput" type="text" inputmode="search" autocomplete="off" enterkeyhint="search"/>
+      </label>
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="/images/icons.svg#i-x"/></svg></button>
+    </div>
+    <p class="search-status" id="searchStatus" role="status"></p>
+    <ul class="search-results" id="searchResults"></ul>
+  </dialog>
+  <!-- /footer -->
+  <script src="/js/search-index.js"></script>
   <script src="/js/site.js"></script>
 </body>
 </html>
