@@ -6,6 +6,12 @@ Required by the [Pre-push review gate](PRE_PUSH_GATE.md).
 
 ---
 
+## 2027-01-01 — WASH pipe supply, Decree 250, Sham Cash licensing, IDA pipeline notes
+
+- **Pages:** `site/sectors/wash.html`; `site/sectors/energy.html` (`#oil`); `site/sectors/banking.html`; `site/sectors/contribution.html` (`#r6`, `#r7`); `site/figures.html` (`#wb-ida` pipeline notes only); `site/references.html` (`#wb-ida`, `#syria-local`); changelog; `docs/MONITORING_CHECKLIST.md`
+- **Summary:** SANA 1 January 2027 reported Energy Ministry delivery of about 420 km of drinking-water and sewer pipe (381,544 m / 38,550 m / 210,083 fittings) to utilities via the General Establishment for Drinking Water and Sanitation. Recorded as supply colour, not installed networks or household connections; quantities kept off Figures KPIs. Minister US$10bn / US$10bn 2030 water-cost frame held. SANA 31 December 2026 Decree 250 recorded Syrian Petroleum Company initial capital US$20M, transfer of public oil/refining corporation rights, and state ownership of underground reserves — corporate-law colour, not a PSC award. Secondary sukuk/borrowing colour held pending Gazette or decree text. SANA 31 December 2026 Sham Cash note recorded CBS preliminary-licence progress under Decision 1124; no preliminary or final licence reported. Figures pipeline notes add P515981 Integrated Education Recovery (~US$65M IDA; Board date listed 21 Jan 2027) and P520667 Sy.R.I.A. (~US$200M IDA; Board date listed 22 Sep 2027). IDA table and US$491M sum unchanged. Schedule 1 as-announced Feb 2026 counts unchanged. Lawful ≠ bankable.
+- **Sources:** [SANA pipe supply, 1 Jan 2027](https://sana.sy/en/syria/2373066/); [SANA Decree 250, 31 Dec 2026](https://sana.sy/en/presidency/2372819/); [SANA Sham Cash, 31 Dec 2026](https://sana.sy/en/economic/2372809/); [WB P515981](https://projects.worldbank.org/en/projects-operations/project-detail/P515981); [WB P520667](https://projects.worldbank.org/en/projects-operations/project-detail/P520667).
+
 ## 2027-01-01 — IsDB–SFD US$90M deposit for Syria arrears
 
 - **Pages:** `site/figures.html` (`#wb-ida` other-financing paragraph); `site/references.html` (`#wb-ida`); changelog
