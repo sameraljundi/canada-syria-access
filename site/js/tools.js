@@ -131,7 +131,7 @@
     asked.forEach(function (n) { answers[n] = form.elements[n].value; });
     var r = assess(answers);
     result.dataset.outcome = r.outcome;
-    document.getElementById("resultIcon").setAttribute("href", "#" + r.icon);
+    document.getElementById("resultIcon").setAttribute("href", "/images/icons.svg#" + r.icon);
     document.getElementById("resultTitle").textContent = r.title;
     document.getElementById("resultText").textContent = r.text;
     fill(document.getElementById("resultWhy"), r.why);
