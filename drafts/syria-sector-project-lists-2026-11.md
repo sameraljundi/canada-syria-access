@@ -27,7 +27,7 @@
 |---|---|---|---|---|
 | 1 | DP World Tartus | Ops + MHC CapEx | High | DP World |
 | 2 | CMA CGM Latakia + AD Ports + dry ports | Ops + equity | High | AD Ports; Reuters |
-| 3 | Damascus Int’l Airport ~$4bn | Signed + early works; SIA visit | Med–High | White & Case; SIA 29 Sep |
+| 3 | Damascus Int’l Airport ~$4bn | T2 trial opening claimed 11 Jan 2027; T1 rehab pending | Med–High | SANA 28 Dec 2026; White & Case; SIA 29 Sep |
 | 4 | M5 / M45 highway tenders | Open tender | High *as tender* | SANA 14 Jul 2026 |
 | 5 | Gulf road rehab ~1,124 km / ~US$646M | Awards / signatures (many pre-start) | Medium *secondary* | Syria Report 3 Nov 2026 |
 | 6 | Aleppo airport rehab / Elaf | Agreement; works claimed early 2027 | Medium *secondary* | Enab 12 Sep 2026 |
