@@ -363,7 +363,7 @@ textarea.control { min-height: 132px; resize: vertical; }
 
 /* Long-form pages: briefs, sanctions, figures and reference pages */
 .crumb { margin-bottom: 6px; font-size: 0.9375rem; }
-.crumb a, .links a, .inner .tap, .bullets .tap, .qa-body .tap { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
+.crumb a, .links a, .inner .tap, .section .tap, .bullets .tap, .qa-body .tap { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
 .page-hero .updated { margin-top: 12px; font-size: 0.9375rem; color: var(--muted); }
 .anchor-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
 .anchor-nav a {
