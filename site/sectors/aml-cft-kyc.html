@@ -1,14 +1,67 @@
 <!doctype html>
-<html lang="en-CA">
+<html lang="en-CA" data-theme="light">
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="description" content="AML, CFT, and KYC for Canadians dealing with Syria — SEMA ≠ PCMLTFA/FINTRAC ≠ Criminal Code; lawful ≠ bankable; FATF grey list."/>
-  <title>AML, CFT &amp; KYC — Sectors — SyriaInsight.ca</title>
+  <title>Syria due diligence: money laundering, terrorist financing and client checks — SyriaInsight</title>
+  <meta name="description" content="Why sanctions, anti-money laundering and terrorist-financing checks are separate duties for Canadians dealing with Syria, and what each one asks for."/>
+  <link rel="canonical" href="https://syriainsight.ca/sectors/aml-cft-kyc"/>
+  <meta property="og:type" content="article"/>
+  <meta property="og:site_name" content="SyriaInsight"/>
+  <meta property="og:locale" content="en_CA"/>
+  <meta property="og:title" content="Syria due diligence: money laundering, terrorist financing and client checks"/>
+  <meta property="og:description" content="Why sanctions, anti-money laundering and terrorist-financing checks are separate duties for Canadians dealing with Syria, and what each one asks for."/>
+  <meta property="og:url" content="https://syriainsight.ca/sectors/aml-cft-kyc"/>
+  <meta property="og:image" content="https://syriainsight.ca/images/share.png"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="SyriaInsight: Canada–Syria sanctions and economic access"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Syria due diligence: money laundering, terrorist financing and client checks"/>
+  <meta name="twitter:description" content="Why sanctions, anti-money laundering and terrorist-financing checks are separate duties for Canadians dealing with Syria, and what each one asks for."/>
+  <meta name="twitter:image" content="https://syriainsight.ca/images/share.png"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="darkreader-lock"/>
+  <meta name="theme-color" content="#f4f6f7"/>
+  <script>
+    (function () {
+      var d = document.documentElement, t;
+      d.classList.add("js");
+      try { t = localStorage.getItem("si-theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      d.dataset.theme = t;
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="/css/styles.css"/>
+  <script type="application/ld+json" id="articleData">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "AML, CFT & KYC for Canadians dealing with Syria",
+  "description": "Why sanctions, anti-money laundering and terrorist-financing checks are separate duties for Canadians dealing with Syria, and what each one asks for.",
+  "url": "https://syriainsight.ca/sectors/aml-cft-kyc",
+  "mainEntityOfPage": "https://syriainsight.ca/sectors/aml-cft-kyc",
+  "image": "https://syriainsight.ca/images/share.png",
+  "inLanguage": "en-CA",
+  "datePublished": "2026-07-22",
+  "dateModified": "2026-12-31",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://syriainsight.ca/#organization",
+    "name": "SyriaInsight",
+    "url": "https://syriainsight.ca/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://syriainsight.ca/#organization",
+    "name": "SyriaInsight",
+    "url": "https://syriainsight.ca/"
+  }
+}
+  </script>
 </head>
 <body>
   <div class="disclaimer-bar"><div class="wrap"><strong>Not legal advice.</strong> Public research and decision-support only. Verify against official Government of Canada sources and consult qualified counsel for transactions.</div></div>
@@ -21,23 +74,24 @@
           <div class="meta">Canada–Syria Sanctions &amp; Economic Access</div>
         </div>
       </a>
-      <nav aria-label="Primary">
+      <nav id="siteNav" aria-label="Primary">
         <a href="/">Home</a>
-        <a href="/sanctions.html">Sanctions</a>
-        <a href="/faq.html">FAQ</a>
-        <a href="/sectors.html" aria-current="page">Sectors</a>
-        <a href="/tools.html">Tools</a>
-        <a href="/figures.html">Figures</a>
-        <a href="/support.html">Support</a>
-        <a href="/about.html">About</a>
+        <a href="/sanctions">Sanctions</a>
+        <a href="/faq">FAQ</a>
+        <a href="/sectors" aria-current="page">Sectors</a>
+        <a href="/tools">Tools</a>
+        <a href="/figures">Figures</a>
+        <a href="/support">Support</a>
+        <a href="/about">About</a>
       </nav>
-      <button type="button" class="toggle" id="themeBtn" aria-label="Toggle colour theme">Light</button>
+      <button type="button" class="toggle" id="themeBtn" aria-label="Switch theme"><span class="to-dark">Dark</span><span class="to-light">Light</span></button>
+      <button type="button" class="toggle menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
     </div>
   </header>
 
   <main class="wrap page-hero">
     <section class="hero">
-      <p class="eyebrow"><a href="/sectors.html">Sectors</a> · AML / CFT / KYC</p>
+      <p class="eyebrow"><a href="/sectors">Sectors</a> · AML / CFT / KYC</p>
       <h1>AML, CFT &amp; KYC for Canadians dealing with Syria</h1>
       <p class="lead">Decision support on three separate Canadian regimes — sanctions under the <em>Global Sanctions and Special Economic Measures Act (Sergei Magnitsky Law No. 2)</em> (still shortened here as SEMA), PCMLTFA/FINTRAC anti-money laundering, and Criminal Code counter-terrorist financing — plus why lawful activity can still fail at the bank. Not legal advice, not KYC approval, and not bank clearance.</p>
       <p class="updated">Last reviewed: <time datetime="2026-12-31">31 December 2026</time> · C-219 enabling-Act rename · U.S. overlay refresh</p>
@@ -79,7 +133,7 @@
         <a href="https://cassels.com/insights/sanctions-risk-update-for-2026/" target="_blank" rel="noopener noreferrer">Cassels — Sanctions risk 2026</a>.
         Does not override GoC text.
       </p>
-      <p class="small"><strong>Decision implication:</strong> pressure-test payment rails before capital commitment; document purpose of funds, ownership/control, and list-screening dates. See also the <a href="/sectors/banking.html">banking &amp; payments brief</a>.</p>
+      <p class="small"><strong>Decision implication:</strong> pressure-test payment rails before capital commitment; document purpose of funds, ownership/control, and list-screening dates. See also the <a href="/sectors/banking">banking &amp; payments brief</a>.</p>
     </section>
 
     <section style="margin-top:24px">
@@ -107,13 +161,13 @@
       </p>
       <p class="small"><strong>Syria-side capacity (not grey-list exit):</strong> The World Bank’s Syria Financial Sector Modernization Project (US$100M IDA; Board 6 August 2026) finances payments infrastructure, Central Bank / FIU capacity, and supervisory / AML/CFT systems — Syrian-side public financing, <strong>not</strong> Canadian bank clearance and <strong>not</strong> FATF delisting.
         <a href="https://www.worldbank.org/en/news/press-release/2026/08/07/syria-world-bank-approves-us-100-million-grant-for-financial-sector-modernization" target="_blank" rel="noopener noreferrer">World Bank, 7 August 2026</a> ·
-        <a href="/figures.html#wb-ida">Figures — WB IDA</a>.
+        <a href="/figures#wb-ida">Figures — WB IDA</a>.
         The Central Bank of Syria’s <em>Strategy 2026–2030</em> embeds AML/CFT, beneficial-ownership registry, and KYC/e-KYC objectives aligned with FATF standards —
         <a href="https://www.cb.gov.sy/downloads/files/1778057803.PDF" target="_blank" rel="noopener noreferrer">CBS strategy PDF</a> —
         institutional intent only, <strong>not</strong> grey-list exit. Secondary reporting also describes national AML/CFT strategy work and MENAFATF mutual-evaluation prep — label secondary and do not treat as FATF exit.
       </p>
       <p class="small"><strong>Correspondent / SWIFT rebuild (ops colour only):</strong> Secondary reporting describes CBS efforts to restore correspondent relationships and reconnect to messaging networks after years of isolation. Treat as <em>operational colour</em> — <strong>not</strong> Canadian bank clearance, <strong>not</strong> a “SWIFT reconnect opportunity,” and still subordinate to FATF grey-list / institutional-policy friction. Lawful under SEMA ≠ processable.
-        See <a href="/sectors/banking.html">Banking brief</a>.
+        See <a href="/sectors/banking">Banking brief</a>.
       </p>
       <p class="small"><strong>Decision implication:</strong> Canadian reporting entities should treat Syria-linked flows as elevated geographic risk under RBA / FATF inputs even when SEMA sectoral bans are repealed. <em>(Operational analysis on bank behaviour; statute is the RE’s risk assessment + FINTRAC/FATF inputs.)</em></p>
     </section>
@@ -180,29 +234,29 @@
         <li><strong>Escalate to counsel</strong> for material capital, listed-person proximity, or TF-adjacent facts.</li>
       </ol>
       <p class="small">SyriaInsight tools and intake are triage only — not clearance.
-        <a href="/tools.html">Screening assistant</a> ·
-        <a href="/sectors/banking.html">Banking brief</a> ·
-        <a href="/sectors/compliance.html">Compliance tooling</a> (RegTech niche — distinct from this obligations brief)
+        <a href="/tools">Screening assistant</a> ·
+        <a href="/sectors/banking">Banking brief</a> ·
+        <a href="/sectors/compliance">Compliance tooling</a> (RegTech niche — distinct from this obligations brief)
       </p>
     </section>
 
     <section class="panel" style="margin-top:24px">
       <h3>Source box</h3>
-      <p class="small"><strong>Primary:</strong> GAC Syria / FAQ / Essential information / terrorists pages; C-219 Royal Assent (16 December 2026); Canada.ca Dec 2025 State Immunity / HTS measures; SOR/2011-114; Canada Gazette SOR/2026-23; PCMLTFA / PCMLTFR; Criminal Code s. 83.03; FINTRAC guidance and July 2026 FATF advisory; FATF increased monitoring (30 October 2026); CBS Strategy 2026–2030 (AML/KYC pillar). See <a href="/references.html#aml-cft-kyc">References — AML / CFT / KYC</a>.</p>
+      <p class="small"><strong>Primary:</strong> GAC Syria / FAQ / Essential information / terrorists pages; C-219 Royal Assent (16 December 2026); Canada.ca Dec 2025 State Immunity / HTS measures; SOR/2011-114; Canada Gazette SOR/2026-23; PCMLTFA / PCMLTFR; Criminal Code s. 83.03; FINTRAC guidance and July 2026 FATF advisory; FATF increased monitoring (30 October 2026); CBS Strategy 2026–2030 (AML/KYC pillar). See <a href="/references#aml-cft-kyc">References — AML / CFT / KYC</a>.</p>
       <p class="small"><strong>Foreign / secondary:</strong> U.S. overlay primaries — E.O. 14312; Caesar Act repeal (P.L. 119-60); SST rescission (Federal Register, Aug 2026); BIS EAR country-group rule (effective 8 Dec 2026); remaining SDN designations; EU and UK Syria guidance (overlay); World Bank FS IDA grant for FIU/AML capacity; correspondent/SWIFT rebuild claims labelled secondary ops colour only; Cassels labelled secondary only.</p>
-      <p class="small">Related: <a href="/faq.html#q16">FAQ Q16</a> · <a href="/faq.html#q23">FAQ Q23</a> · <a href="/sectors/investment.html">Investment lens</a>.</p>
+      <p class="small">Related: <a href="/faq#q16">FAQ Q16</a> · <a href="/faq#q23">FAQ Q23</a> · <a href="/sectors/investment">Investment lens</a>.</p>
     </section>
 
     <section class="grid-2" style="margin-top:28px">
       <article class="panel">
         <h3>Next step</h3>
         <p class="small">Run a structured first pass before assuming rails will open.</p>
-        <p class="small"><a href="/tools.html">Open screening assistant</a></p>
+        <p class="small links"><a href="/tools">Open screening assistant</a></p>
       </article>
       <article class="panel">
         <h3>Need triage?</h3>
         <p class="small">Informational support request — not a legal clinic.</p>
-        <p class="small"><a href="/support.html">Request support</a></p>
+        <p class="small links"><a href="/support">Request support</a></p>
       </article>
     </section>
   </main>
@@ -216,18 +270,18 @@
         </div>
         <div class="footer-links">
           <strong style="color:var(--text)">Explore</strong>
-          <a href="/sectors.html">Economic sectors</a>
-          <a href="/sanctions.html">Sanctions landscape</a>
-          <a href="/faq.html">FAQ</a>
-          <a href="/tools.html">Screening assistant</a>
-          <a href="/support.html">Request support</a>
+          <a href="/sectors">Economic sectors</a>
+          <a href="/sanctions">Sanctions landscape</a>
+          <a href="/faq">FAQ</a>
+          <a href="/tools">Screening assistant</a>
+          <a href="/support">Request support</a>
         </div>
         <div class="footer-links">
           <strong style="color:var(--text)">Trust</strong>
-          <a href="/about.html">Methodology</a>
-          <a href="/privacy.html">Privacy</a>
-          <a href="/references.html">References</a>
-          <a href="/changelog.html">Changelog</a>
+          <a href="/about">Methodology</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/references">References</a>
+          <a href="/changelog">Changelog</a>
         </div>
       </div>
       <div class="footer-legal">

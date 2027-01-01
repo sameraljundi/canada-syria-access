@@ -1,10 +1,37 @@
 <!doctype html>
-<html lang="en-CA">
+<html lang="en-CA" data-theme="light">
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <meta name="description" content="Economic access sectors for Canadian engagement with Syria — banking, energy, telecom, real estate, AML/CFT/KYC, compliance, agri-food, and WASH briefs."/>
-  <title>Economic Access &amp; Sectors — SyriaInsight.ca</title>
+  <title>Syria sector briefs for Canadians — SyriaInsight</title>
+  <meta name="description" content="Briefs on Syrian banking, energy, telecom, real estate, farming, water and large projects, each starting from Canadian sanctions law."/>
+  <link rel="canonical" href="https://syriainsight.ca/sectors"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:site_name" content="SyriaInsight"/>
+  <meta property="og:locale" content="en_CA"/>
+  <meta property="og:title" content="Syria sector briefs for Canadians"/>
+  <meta property="og:description" content="Briefs on Syrian banking, energy, telecom, real estate, farming, water and large projects, each starting from Canadian sanctions law."/>
+  <meta property="og:url" content="https://syriainsight.ca/sectors"/>
+  <meta property="og:image" content="https://syriainsight.ca/images/share.png"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="SyriaInsight: Canada–Syria sanctions and economic access"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Syria sector briefs for Canadians"/>
+  <meta name="twitter:description" content="Briefs on Syrian banking, energy, telecom, real estate, farming, water and large projects, each starting from Canadian sanctions law."/>
+  <meta name="twitter:image" content="https://syriainsight.ca/images/share.png"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="darkreader-lock"/>
+  <meta name="theme-color" content="#f4f6f7"/>
+  <script>
+    (function () {
+      var d = document.documentElement, t;
+      d.classList.add("js");
+      try { t = localStorage.getItem("si-theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      d.dataset.theme = t;
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650;9..144,700&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet"/>
@@ -21,17 +48,18 @@
           <div class="meta">Canada–Syria Sanctions &amp; Economic Access</div>
         </div>
       </a>
-      <nav aria-label="Primary">
+      <nav id="siteNav" aria-label="Primary">
         <a href="/">Home</a>
-        <a href="/sanctions.html">Sanctions</a>
-        <a href="/faq.html">FAQ</a>
-        <a href="/sectors.html" aria-current="page">Sectors</a>
-        <a href="/tools.html">Tools</a>
-        <a href="/figures.html">Figures</a>
-        <a href="/support.html">Support</a>
-        <a href="/about.html">About</a>
+        <a href="/sanctions">Sanctions</a>
+        <a href="/faq">FAQ</a>
+        <a href="/sectors" aria-current="page">Sectors</a>
+        <a href="/tools">Tools</a>
+        <a href="/figures">Figures</a>
+        <a href="/support">Support</a>
+        <a href="/about">About</a>
       </nav>
-      <button type="button" class="toggle" id="themeBtn" aria-label="Toggle colour theme">Light</button>
+      <button type="button" class="toggle" id="themeBtn" aria-label="Switch theme"><span class="to-dark">Dark</span><span class="to-light">Light</span></button>
+      <button type="button" class="toggle menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">Menu</button>
     </div>
   </header>
 
@@ -53,27 +81,27 @@
       <article class="panel">
         <h2 style="margin-top:0">Mega-projects &amp; bids</h2>
         <p class="small">Cross-sector Top 10 plus per-sector project lists (energy, transport, real estate, telecom, industrial) — up to 10 by stage, not padded. Started ≠ de-risked; not clearance.</p>
-        <p class="small"><a href="/sectors/mega-projects.html">Open mega-projects brief</a> · <a href="/sectors/mega-projects.html#by-sector">By sector</a></p>
+        <p class="small links"><a href="/sectors/mega-projects">Open mega-projects brief</a> · <a href="/sectors/mega-projects#by-sector">By sector</a></p>
       </article>
       <article class="panel">
         <h2 style="margin-top:0">Contribution ranking</h2>
         <p class="small">Where Syrian recovery demand, Canadian capability, and post–February 2026 SEMA room may align — ranked research with method, caveats, and links into briefs. Not clearance.</p>
-        <p class="small"><a href="/sectors/contribution.html">Open contribution ranking</a></p>
+        <p class="small links"><a href="/sectors/contribution">Open contribution ranking</a></p>
       </article>
       <article class="panel">
         <h2 style="margin-top:0">Investment lens (2026)</h2>
         <p class="small">Canadian-first briefing on SEMA easing, residual Schedule 1 risk, lawful ≠ bankable friction, market-entry caveats, and a practical investor checklist.</p>
-        <p class="small"><a href="/sectors/investment.html">Open investment brief</a> · <a href="/faq.html#investment">Business FAQ</a></p>
+        <p class="small links"><a href="/sectors/investment">Open investment brief</a> · <a href="/faq#investment">Business FAQ</a></p>
       </article>
       <article class="panel">
         <h2 style="margin-top:0">AML / CFT / KYC</h2>
         <p class="small">Obligations and friction briefing: SEMA ≠ PCMLTFA/FINTRAC AML ≠ Criminal Code CFT; GAC FAQ bankability; FATF grey list. Distinct from RegTech tooling.</p>
-        <p class="small"><a href="/sectors/aml-cft-kyc.html">Open AML / CFT / KYC brief</a></p>
+        <p class="small links"><a href="/sectors/aml-cft-kyc">Open AML / CFT / KYC brief</a></p>
       </article>
       <article class="panel">
         <h2 style="margin-top:0">Compliance tooling</h2>
         <p class="small">RegTech niche for Canadian parties — screening workflows and documentation packs. Not a full AML law explainer; see the obligations brief for that.</p>
-        <p class="small"><a href="/sectors/compliance.html">Open compliance tooling brief</a></p>
+        <p class="small links"><a href="/sectors/compliance">Open compliance tooling brief</a></p>
       </article>
     </section>
 
@@ -83,42 +111,42 @@
         <article class="panel">
           <h3>Banking &amp; payments</h3>
           <p class="small">Payment rails, remittances, microfinance, and compliance tooling sit at the centre of “lawful but not bankable” friction.</p>
-          <p class="small"><a href="/sectors/banking.html">Open banking brief</a></p>
+          <p class="small links"><a href="/sectors/banking">Open banking brief</a></p>
         </article>
         <article class="panel">
           <h3>Energy &amp; power</h3>
           <p class="small">Electricity, oil, and gas — supply gaps, rehabilitation themes, and execution risk under remaining Canadian listings.</p>
-          <p class="small"><a href="/sectors/energy.html">Open energy brief</a></p>
+          <p class="small links"><a href="/sectors/energy">Open energy brief</a></p>
         </article>
         <article class="panel">
           <h3>Telecom &amp; technology</h3>
           <p class="small">Connectivity demand, last-mile and power constraints, and digital-services entry paths with sanctions overlays.</p>
-          <p class="small"><a href="/sectors/telecom.html">Open telecom brief</a></p>
+          <p class="small links"><a href="/sectors/telecom">Open telecom brief</a></p>
         </article>
         <article class="panel">
           <h3>Real estate &amp; construction</h3>
           <p class="small">Housing demand versus land governance, documentation, and service-led rehabilitation entry.</p>
-          <p class="small"><a href="/sectors/real-estate.html">Open real estate brief</a></p>
+          <p class="small links"><a href="/sectors/real-estate">Open real estate brief</a></p>
         </article>
         <article class="panel">
           <h3>AML / CFT / KYC</h3>
           <p class="small">Three-track obligations, lawful ≠ bankable, FATF/FINTRAC grey-list signal, and a practical diligence checklist.</p>
-          <p class="small"><a href="/sectors/aml-cft-kyc.html">Open AML / CFT / KYC brief</a></p>
+          <p class="small links"><a href="/sectors/aml-cft-kyc">Open AML / CFT / KYC brief</a></p>
         </article>
         <article class="panel">
           <h3>Compliance tooling</h3>
           <p class="small">RegTech, screening workflows, and documentation packs for Canadian parties — not SWIFT reconnect.</p>
-          <p class="small"><a href="/sectors/compliance.html">Open compliance brief</a></p>
+          <p class="small links"><a href="/sectors/compliance">Open compliance brief</a></p>
         </article>
         <article class="panel">
           <h3>Agri-food</h3>
           <p class="small">FAO food-security demand, SEMA chemicals diligence, and Canadian agri/agri-tech capability class.</p>
-          <p class="small"><a href="/sectors/agri-food.html">Open agri-food brief</a></p>
+          <p class="small links"><a href="/sectors/agri-food">Open agri-food brief</a></p>
         </article>
         <article class="panel">
           <h3>WASH</h3>
           <p class="small">Water and sanitation infrastructure services within World Bank reconstruction demand framing.</p>
-          <p class="small"><a href="/sectors/wash.html">Open WASH brief</a></p>
+          <p class="small links"><a href="/sectors/wash">Open WASH brief</a></p>
         </article>
       </div>
     </section>
@@ -127,23 +155,23 @@
       <article class="panel">
         <h3>NGO / early recovery</h3>
         <p class="small">Humanitarian and early-recovery programmes still need donor-safe workflows even after Canadian legal room expanded.</p>
-        <p class="small"><a href="/support.html">Request triage</a></p>
+        <p class="small links"><a href="/support">Request triage</a></p>
       </article>
       <article class="panel">
         <h3>Screening assistant</h3>
         <p class="small">Rule-based first pass before sector scoping — not legal clearance.</p>
-        <p class="small"><a href="/tools.html">Open tools</a></p>
+        <p class="small links"><a href="/tools">Open tools</a></p>
       </article>
       <article class="panel">
         <h3>Sources &amp; reuse</h3>
         <p class="small">GoC primaries plus secondary U.S. guide attribution rules.</p>
-        <p class="small"><a href="/references.html#secondary-us">References</a></p>
+        <p class="small links"><a href="/references#secondary-us">References</a></p>
       </article>
     </section>
 
     <section style="margin-top:28px">
       <h2>Further sector briefs</h2>
-      <p class="small">All ranked contribution sectors now have a brief or cross-link. <strong>Logistics / ports</strong> and other deal-stage lists live on the <a href="/sectors/mega-projects.html#by-sector">mega-projects by sector</a> hub (Tartus, Latakia, airports, highways, energy, RE, telecom, industrial). See the <a href="/sectors/contribution.html">contribution ranking</a> for Canadian-facing sector method and dropped claims.</p>
+      <p class="small">All ranked contribution sectors now have a brief or cross-link. <strong>Logistics / ports</strong> and other deal-stage lists live on the <a href="/sectors/mega-projects#by-sector">mega-projects by sector</a> hub (Tartus, Latakia, airports, highways, energy, RE, telecom, industrial). See the <a href="/sectors/contribution">contribution ranking</a> for Canadian-facing sector method and dropped claims.</p>
     </section>
   </main>
 
@@ -156,18 +184,18 @@
         </div>
         <div class="footer-links">
           <strong style="color:var(--text)">Explore</strong>
-          <a href="/sanctions.html">Sanctions landscape</a>
-          <a href="/faq.html">FAQ</a>
-          <a href="/tools.html">Screening assistant</a>
-          <a href="/figures.html">Syria in Figures</a>
-          <a href="/support.html">Request support</a>
+          <a href="/sanctions">Sanctions landscape</a>
+          <a href="/faq">FAQ</a>
+          <a href="/tools">Screening assistant</a>
+          <a href="/figures">Syria in Figures</a>
+          <a href="/support">Request support</a>
         </div>
         <div class="footer-links">
           <strong style="color:var(--text)">Trust</strong>
-          <a href="/about.html">Methodology</a>
-          <a href="/privacy.html">Privacy</a>
-          <a href="/references.html">References</a>
-          <a href="/changelog.html">Changelog</a>
+          <a href="/about">Methodology</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/references">References</a>
+          <a href="/changelog">Changelog</a>
         </div>
       </div>
       <div class="footer-legal">
