@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en-CA" data-theme="light">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="robots" content="noindex"/>
+  <title>Check your case: Syria sanctions screening | SyriaInsight</title>
+  <meta name="description" content="Answer five questions for a first read on Canada’s Syria sanctions. It runs in your browser, and nothing you enter is sent."/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="darkreader-lock"/>
+  <meta name="theme-color" content="#ffffff"/>
+  <script>
+    (function () {
+      var d = document.documentElement, t;
+      d.classList.add("js");
+      try { t = localStorage.getItem("si-theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      d.dataset.theme = t;
+    })();
+  </script>
+  <link rel="preload" href="fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="preload" href="fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin/>
+  <link rel="stylesheet" href="css/design.css"/>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 12h16M4 6h16M4 18h16"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><path d="M12 16h.01M12 8v4M15.312 2a2 2 0 0 1 1.414.586l4.688 4.688A2 2 0 0 1 22 8.688v6.624a2 2 0 0 1-.586 1.414l-4.688 4.688a2 2 0 0 1-1.414.586H8.688a2 2 0 0 1-1.414-.586l-4.688-4.688A2 2 0 0 1 2 15.312V8.688a2 2 0 0 1 .586-1.414l4.688-4.688A2 2 0 0 1 8.688 2z"/></symbol>
+    <symbol id="i-warn" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3M12 9v4M12 17h.01"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/design/home">
+        <span class="brand-mark" aria-hidden="true">SI</span>
+        <span>
+          <span class="brand-name">SyriaInsight</span>
+          <span class="brand-sub">Canada–Syria sanctions and economic access</span>
+        </span>
+      </a>
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <ul>
+          <li><a href="/sectors">Sectors</a></li>
+          <li><a href="/sanctions">Sanctions</a></li>
+          <li><a href="/design/tools" aria-current="page">Tools</a></li>
+          <li><a href="/figures">Figures</a></li>
+          <li><a href="/design/faq">FAQ</a></li>
+          <li><a href="/about">About</a></li>
+        </ul>
+        <a class="btn" href="/design/support">Support</a>
+      </nav>
+      <button type="button" class="icon-btn" id="searchBtn" aria-label="Search the site" title="Search the site"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></button>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="Switch theme">
+        <svg class="icon i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        <svg class="icon i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+      </button>
+      <button type="button" class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <svg class="icon i-open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon i-close" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero wrap screen-only">
+      <h1>Check your case</h1>
+      <p class="plain"><strong>In plain terms:</strong> answer five questions to see whether Canada’s Syria sanctions are likely to be a problem, why, and what to check next.</p>
+      <p class="limits">A first check only. It is not legal advice or clearance, and it cannot tell you whether a bank will process a payment.</p>
+    </section>
+
+    <div class="wrap split">
+      <div>
+        <div class="error-summary screen-only" id="caseErrors" role="alert" tabindex="-1" hidden></div>
+        <form class="screen-only" id="caseForm" autocomplete="off" novalidate>
+          <div class="privacy">
+            <svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>
+            <h2>Nothing you enter leaves your browser</h2>
+            <p>The check runs on this page. Your answers and your description are not sent to us or anyone else, and they are not saved. They disappear when you reload or close the page.</p>
+          </div>
+          <noscript><p class="error">This check needs JavaScript. You can use the checklists below without it.</p></noscript>
+          <fieldset class="q" id="q-segment" data-error="Question 1: choose what best describes you">
+            <legend>1. Which best describes you? <span class="req">(required)</span></legend>
+            
+            <div class="options">
+              <label class="option"><input type="radio" name="segment" value="investor" required/>Investor or business</label>
+              <label class="option"><input type="radio" name="segment" value="bank" required/>Bank or financial institution</label>
+              <label class="option"><input type="radio" name="segment" value="ngo" required/>NGO, charity or donor</label>
+              <label class="option"><input type="radio" name="segment" value="legal" required/>Lawyer or adviser</label>
+              <label class="option"><input type="radio" name="segment" value="policy" required/>Policy or public institution</label>
+              <label class="option"><input type="radio" name="segment" value="other" required/>Something else</label>
+            </div>
+          </fieldset>
+          <fieldset class="q" id="q-sector" data-error="Question 2: choose a sector">
+            <legend>2. Which sector is this about? <span class="req">(required)</span></legend>
+            
+            <select class="control" name="sector" aria-label="Sector" required><option value="">Choose a sector</option><option value="banking">Banking and payments</option><option value="energy">Energy: oil, gas, electricity</option><option value="telecom">Telecom and technology</option><option value="real-estate">Real estate and construction</option><option value="agri-food">Agriculture and food</option><option value="wash">Water and sanitation</option><option value="humanitarian">Aid and early recovery</option><option value="mega-projects">Large projects and concessions</option><option value="compliance">Compliance and screening tools</option><option value="aml-cft-kyc">Due diligence on clients and payments</option><option value="cross-cutting">Several sectors, or another one</option></select>
+          </fieldset>
+          <fieldset class="q" id="q-issue" data-error="Question 3: choose what you want to do" aria-describedby="issue-hint">
+            <legend>3. What do you want to do? <span class="req">(required)</span></legend>
+            <p class="hint" id="issue-hint">If more than one fits, run the check once for each.</p>
+            <div class="options">
+              <label class="option"><input type="radio" name="issue" value="banking" required/>Send, receive or process a payment</label>
+              <label class="option"><input type="radio" name="issue" value="trade" required/>Trade, invest or provide a service</label>
+              <label class="option"><input type="radio" name="issue" value="humanitarian" required/>Deliver aid or early recovery work</label>
+              <label class="option"><input type="radio" name="issue" value="chemicals" required/>Supply chemicals or controlled goods</label>
+              <label class="option"><input type="radio" name="issue" value="other" required/>Something else</label>
+            </div>
+          </fieldset>
+          <fieldset class="q" id="q-listed" data-error="Question 4: say whether anyone involved is on the list" aria-describedby="listed-hint">
+            <legend>4. Is anyone involved on Canada’s sanctions list? <span class="req">(required)</span></legend>
+            <p class="hint" id="listed-hint">Schedule 1 is the list of people and organizations Canada sanctions over Syria. Check partners, owners and banks against the <a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener noreferrer">current Schedule 1</a>.</p>
+            <div class="options options-wide">
+              <label class="option"><input type="radio" name="listed" value="no" required/>No. I have checked the current list</label>
+              <label class="option"><input type="radio" name="listed" value="yes" required/>Yes, or I suspect so</label>
+              <label class="option"><input type="radio" name="listed" value="unsure" required/>I have not checked yet</label>
+            </div>
+          </fieldset>
+          <fieldset class="q" id="q-cross" data-error="Question 5: say whether there is a US, EU or UK link" aria-describedby="cross-hint">
+            <legend>5. Is there any link to the United States, European Union or United Kingdom? <span class="req">(required)</span></legend>
+            <p class="hint" id="cross-hint">Count US-dollar payments, US-made goods, and any partner, bank or supplier based there.</p>
+            <div class="options options-wide">
+              <label class="option"><input type="radio" name="cross" value="no" required/>No</label>
+              <label class="option"><input type="radio" name="cross" value="yes" required/>Yes</label>
+              <label class="option"><input type="radio" name="cross" value="unsure" required/>I am not sure</label>
+            </div>
+          </fieldset>
+          <div class="q" id="q-notes">
+            <label for="notes">Describe your case <span class="req">(optional)</span></label>
+            <p class="hint" id="notes-hint">For your own record. This text never leaves your browser and does not change the result. It appears only on the copy you print or save.</p>
+            <textarea class="control" id="notes" name="notes" aria-describedby="notes-hint"></textarea>
+          </div>
+          <div class="run">
+            <button type="submit" class="btn btn-primary btn-large">See my result</button>
+            <p id="progress" role="status"></p>
+          </div>
+        </form>
+
+        <section class="result" id="result" tabindex="-1" aria-labelledby="resultTitle" hidden>
+          <div class="result-head">
+            <svg class="icon" aria-hidden="true"><use id="resultIcon" href="#i-info"/></svg>
+            <h2 id="resultTitle"></h2>
+            <p id="resultText"></p>
+          </div>
+          <div class="result-body">
+            <div>
+              <h3>Why you got this result</h3>
+              <ul class="bullets" id="resultWhy"></ul>
+            </div>
+            <div>
+              <h3>What to do next</h3>
+              <ol class="steps" id="resultNext"></ol>
+            </div>
+          </div>
+          <div class="record">
+            <h3>Your answers</h3>
+            <dl id="resultRecord"></dl>
+          </div>
+          <p class="record print-only"><strong>SyriaInsight screening assistant, syriainsight.ca.</strong> A first check based only on the answers above. It is not legal advice or clearance, and it does not confirm that a bank will process a payment.</p>
+          <div class="result-foot">
+            <button type="button" class="btn" id="printBtn">Print or save a copy</button>
+            <a class="btn" href="/design/support">Request support</a>
+            <button type="button" class="btn" id="againBtn">Start again</button>
+          </div>
+        </section>
+      </div>
+
+      <aside class="side screen-only" aria-label="About this check">
+        <h2>How the result is decided</h2>
+        <p>Fixed rules turn your five answers into one of three results. No AI is involved, and no person reviews it.</p>
+        <ul class="bullets">
+          <li><strong>May be prohibited:</strong> someone involved is, or may be, on Canada’s list.</li>
+          <li><strong>Needs review:</strong> something is unchecked, or another rule may apply.</li>
+          <li><strong>Likely within the eased rules:</strong> no remaining ban stands out.</li>
+        </ul>
+        <h2>Official sources</h2>
+        <ul class="source-list"><li><a href="https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html" target="_blank" rel="noopener noreferrer">Justice Laws, Syria Regulations and Schedule 1<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></li><li><a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng" target="_blank" rel="noopener noreferrer">Global Affairs Canada, Syria sanctions page<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></li><li><a href="https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-directives.aspx?lang=eng" target="_blank" rel="noopener noreferrer">Global Affairs Canada, sanctions guidance<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></li></ul>
+      </aside>
+    </div>
+
+    <section class="section wrap screen-only" aria-labelledby="lists-title">
+      <div class="section-head">
+        <h2 id="lists-title">Checklists by activity</h2>
+        <p class="plain"><strong>In plain terms:</strong> what to gather before you go to your bank or a lawyer.</p>
+      </div>
+      <ul class="lists">
+        <li><h3>Any payment</h3><p>Confirm who the other side is, who owns or controls them, the payment route, the purpose, and your sanctions check.</p><a href="/sectors/banking">Banking brief</a></li>
+        <li><h3>Client due diligence</h3><p>Treat sanctions, money laundering and terrorist financing as three separate checks. Passing one does not pass the others.</p><a href="/sectors/aml-cft-kyc">Due-diligence brief</a></li>
+        <li><h3>Trade and investment</h3><p>Classify the goods and watch for restricted chemicals. Confirm the end use, the end user, the bank route and the insurance.</p><a href="/sectors/investment#checklist">Investor checklist</a></li>
+        <li><h3>Aid and recovery</h3><p>Check local partners, grant terms, recipients and reporting duties before you commit funds.</p><a href="/design/faq#ngo">Aid and recovery answers</a></li>
+        <li><h3>Energy</h3><p>Check partners and their owners, controlled goods and chemicals, and how you will be paid and insured.</p><a href="/sectors/energy">Energy brief</a></li>
+        <li><h3>Telecom and technology</h3><p>Check operators, vendors and end users. Ask whether the equipment could also have a military use.</p><a href="/sectors/telecom">Telecom brief</a></li>
+        <li><h3>Real estate</h3><p>Trace the ownership chain and the documents behind it. Check how fees, materials or equity will be paid.</p><a href="/sectors/real-estate">Real estate brief</a></li>
+        <li><h3>Large projects</h3><p>Separate what is operating from what is signed, awarded or only announced. A deal that has started still carries risk.</p><a href="/sectors/mega-projects">Mega-projects brief</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">SyriaInsight</div>
+          <p>An independent research initiative on Canada–Syria sanctions and economic access. It is not currently a CRA-registered charity (CRA is the Canada Revenue Agency).</p>
+        </div>
+        <div>
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="/sectors">Sectors</a></li>
+            <li><a href="/sanctions">Sanctions</a></li>
+            <li><a href="/figures">Figures</a></li>
+            <li><a href="/design/faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Get help</h2>
+          <ul>
+            <li><a href="/design/tools">Screening assistant</a></li>
+            <li><a href="/design/support">Request support</a></li>
+            <li><a href="mailto:hello@syriainsight.ca">Email us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>How we work</h2>
+          <ul>
+            <li><a href="/about">Methodology</a></li>
+            <li><a href="/references">References</a></li>
+            <li><a href="/changelog">Changelog</a></li>
+            <li><a href="/privacy">Privacy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <p><strong>Not legal advice.</strong> SyriaInsight publishes research to support decisions. It does not clear transactions, confirm that a bank will process them, or create a lawyer–client relationship. Check official Government of Canada sources and speak to qualified counsel before you act.</p>
+        <p>Last reviewed <time datetime="2027-01-01">1 January 2027</time>.</p>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="search" id="search" aria-label="Search the site">
+    <div class="search-bar">
+      <label for="searchInput">Search SyriaInsight
+        <input id="searchInput" type="text" inputmode="search" autocomplete="off" enterkeyhint="search"/>
+      </label>
+      <button type="button" class="icon-btn" id="searchClose" aria-label="Close search"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+    <p class="search-status" id="searchStatus" role="status"></p>
+    <ul class="search-results" id="searchResults"></ul>
+  </dialog>
+
+  <script src="js/search-index.js"></script>
+  <script src="js/design.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/tools.js"></script>
+</body>
+</html>
