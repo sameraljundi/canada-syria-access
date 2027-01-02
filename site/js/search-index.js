@@ -5,6 +5,7 @@ window.SI_SEARCH_INDEX = [
   ["Our research and editing standards","/about#research","Section","About and methodology"],
   ["Source policy","/about#sources","Section","About and methodology"],
   ["How we use AI","/about#ai","Section","About and methodology"],
+  ["Legal status and donations","/about#legal-status","Section","About and methodology"],
   ["Limits of this site","/about#disclaimer","Section","About and methodology"],
   ["Content change log","/changelog","Page"],
   ["Canadians doing business with Syria: questions and answers","/faq","Page"],

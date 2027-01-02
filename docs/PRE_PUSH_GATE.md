@@ -36,6 +36,7 @@ flowchart TD
 - [ ] **Not legal advice** appears once, in the footer, with one short line near the top of the page. Do not repeat it in every section
 - [ ] Each page spells out an abbreviation the first time it uses it, and source links say who published the document (never a bare “GAC”)
 - [ ] “Last reviewed” / snapshot dates bumped on pages whose content changed
+- [ ] “What changed on” line updated on every sector brief whose content changed
 - [ ] Mobile check on Preview URL (nav, forms, tables)
 - [ ] 404 page still works for unknown paths
 - [ ] `npm run sync` leaves no uncommitted changes (header, footer, search index, sitemap, FAQ structured data, brief dates)

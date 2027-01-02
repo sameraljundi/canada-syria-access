@@ -37,7 +37,7 @@ npm run dev
 
 The header and footer live in [`scripts/partials/`](scripts/partials/). Edit them there, not in the pages.
 
-Run `npm run sync` and commit the result after you add a page, or change a heading, an FAQ answer, a glossary term, a review date or a partial. It rebuilds the header and footer on every page, the column names that tables show on phones, the site search index, `site/sitemap.xml`, the FAQ structured data and the "last modified" dates on sector briefs. CI fails if you forget.
+Run `npm run sync` and commit the result after you add a page, or change a heading, an FAQ answer, a glossary term, a review date or a partial. It rebuilds the header and footer on every page, the column names that tables show on phones, the site search index, `site/sitemap.xml`, the FAQ structured data and the "last modified" dates on sector briefs. It also copies the review date at the top of a page to its footer, and stops if a sector brief has no "What changed" line. CI fails if you forget.
 
 ## Launch pages
 

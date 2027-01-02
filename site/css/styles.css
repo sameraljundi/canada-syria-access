@@ -370,6 +370,7 @@ textarea.control { min-height: 132px; resize: vertical; }
 .crumb { margin-bottom: 6px; font-size: 0.9375rem; }
 .crumb a, .links a, .inner .tap, .section .tap, .bullets .tap, .qa-body .tap { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
 .page-hero .updated { margin-top: 12px; font-size: 0.9375rem; color: var(--muted); }
+.page-hero .changed { max-width: 68ch; margin-top: 8px; font-size: 0.9375rem; color: var(--muted); }
 .inner { overflow-wrap: break-word; }
 .inner > section, .inner > article { margin-top: clamp(32px, 3.6vw, 48px); }
 .inner > :is(section, article) + :is(section, article) { padding-top: clamp(32px, 3.6vw, 48px); border-top: 1px solid var(--line); }

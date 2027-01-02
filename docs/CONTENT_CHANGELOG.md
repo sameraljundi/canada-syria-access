@@ -6,6 +6,12 @@ Required by the [Pre-push review gate](PRE_PUSH_GATE.md).
 
 ---
 
+## 2027-01-01 — What changed on each brief, clearer About and privacy pages
+
+- **Pages:** all 11 briefs in `site/sectors/`; `site/about.html` (new `#legal-status`); `site/privacy.html`; `site/sectors.html` (footer date); abbreviations in `site/faq.html`, `site/figures.html`, `site/glossary.html`, `site/sanctions.html`; `scripts/sync.mjs`; `docs/PRE_PUSH_GATE.md`; README; changelog
+- **Summary:** Each brief now says what changed last and when, taken from this log. About opens with what the site is; the charity and donation statements are unchanged and moved to their own section. Each privacy section starts with an "In plain terms" line, and the terms are unchanged. Privacy and Sector briefs showed two different review dates; both now show 23 July 2026, the date already at the top of each page. European Union, United Nations and FINTRAC are spelled out on first use. No page was reviewed again, and no fact or count changed.
+- **Sources:** none added or removed.
+
 ## 2027-01-01 — Charts on the Figures page and clearer long pages
 
 - **Pages:** `site/figures.html`; every page with a side menu (sanctions, briefs, glossary, about, privacy, references, FAQ); shared footer and styles; `scripts/sync.mjs`; new `site/favicon.ico`

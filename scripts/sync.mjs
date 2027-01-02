@@ -61,7 +61,8 @@ for (const file of files) {
   const path = `site/${file}`;
   const page = file.replace(/\.html$/, "").replace(/^index$/, "");
   const before = readFileSync(path, "utf8");
-  const reviewed = before.match(/<!-- footer -->[\s\S]*?(<time[^>]*>[^<]*<\/time>)/)?.[1];
+  // A page that shows its own review date near the top sets the date in its footer too.
+  const reviewed = (before.match(/<p class="updated">.*?Last reviewed:? (<time[^>]*>[^<]*<\/time>)/) ?? before.match(/<!-- footer -->[\s\S]*?(<time[^>]*>[^<]*<\/time>)/))?.[1];
   const current = page.startsWith("sectors/") ? "/sectors" : `/${page}`;
   const nav = header.replace(/<nav[\s\S]*?<\/nav>/, (html) => html.replace(`href="${current}"`, `href="${current}" aria-current="page"`));
   let html = setBlock(before, "header", nav, path);
@@ -102,6 +103,7 @@ for (const file of files) {
   }
 
   if (page.startsWith("sectors/")) {
+    if (!html.includes('<p class="changed">')) throw new Error(`${path} needs a "What changed" line under its review date`);
     const data = JSON.parse(html.match(/id="articleData">([\s\S]*?)<\/script>/)[1]);
     html = setData(html, "articleData", { ...data, headline: title, dateModified: reviewed.match(/datetime="([\d-]+)"/)[1] });
   }
