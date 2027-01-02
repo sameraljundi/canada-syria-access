@@ -6,11 +6,23 @@ Required by the [Pre-push review gate](PRE_PUSH_GATE.md).
 
 ---
 
+## 2027-01-01 — Seven older pages reviewed
+
+- **Pages:** `site/index.html`; `site/about.html`; `site/privacy.html`; `site/support.html`; `site/tools.html`; `site/sectors.html`; `site/sectors/compliance.html`; changelog
+- **Summary:** The site owner confirmed reviewing these seven pages, so they now show 1 January 2027 as their review date. The dates on the other pages are unchanged.
+- **Sources:** none added or removed.
+
 ## 2027-01-01 — How often we update
 
 - **Pages:** `site/about.html` ("How often we update"); changelog
-- **Summary:** About no longer promises weekly and monthly updates, because the review dates on older pages did not support that. It now says pages are updated when their official source changes, legal changes come first, and every page shows its last review date. Review dates are unchanged.
+- **Summary:** About no longer promises weekly and monthly updates, because the review dates on older pages did not support that. It now says pages are updated when their official source changes, legal changes come first, and every page shows its last review date.
 - **Sources:** none added or removed.
+
+## 2027-01-01 — Arms embargo and terrorist list added
+
+- **Pages:** `site/index.html`; `site/sanctions.html` (`#eased` table and overview); `site/faq.html` (`#q8`); `site/tools.html` and `site/js/tools.js`; `site/references.html`; changelog
+- **Summary:** Global Affairs Canada's sanctions measures page (modified 18 December 2026) names Syria among the countries under an embargo on arms and related materials, and its Syria page lists an arms embargo. The site did not mention it. The screening assistant now has a "weapons or military goods" choice, which gives "may be prohibited", and its other results tell the reader to check Canada's list of terrorist entities. The February 2026 regulatory impact statement says activity benefiting a listed terrorist entity remains strictly prohibited apart from humanitarian exceptions. Counts confirmed against the Consolidated Canadian Autonomous Sanctions List (updated 8 December 2026): 32 entities and 230 individuals. Review dates unchanged.
+- **Sources:** [GAC, sanctions measures](https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/types.aspx?lang=eng) (new on References); [GAC, listed terrorist entities](https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/terrorists-terroristes.aspx?lang=eng); [Canada Gazette, SOR/2026-23](https://gazette.gc.ca/rp-pr/p2/2026/2026-02-25/html/sor-dors23-eng.html).
 
 ## 2027-01-01 — Repaired the link to Canada's sanctions guidance
 
