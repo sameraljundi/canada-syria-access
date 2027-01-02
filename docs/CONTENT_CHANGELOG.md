@@ -6,6 +6,12 @@ Required by the [Pre-push review gate](PRE_PUSH_GATE.md).
 
 ---
 
+## 2027-01-01 — Arms embargo and terrorist list added
+
+- **Pages:** `site/index.html`; `site/sanctions.html` (`#eased` table and overview); `site/faq.html` (`#q8`); `site/tools.html` and `site/js/tools.js`; `site/references.html`; changelog
+- **Summary:** Global Affairs Canada's sanctions measures page (modified 18 December 2026) names Syria among the countries under an embargo on arms and related materials, and its Syria page lists an arms embargo. The site did not mention it. The screening assistant now has a "weapons or military goods" choice, which gives "may be prohibited", and its other results tell the reader to check Canada's list of terrorist entities. The February 2026 regulatory impact statement says activity benefiting a listed terrorist entity remains strictly prohibited apart from humanitarian exceptions. Counts confirmed against the Consolidated Canadian Autonomous Sanctions List (updated 8 December 2026): 32 entities and 230 individuals. Review dates unchanged.
+- **Sources:** [GAC, sanctions measures](https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/types.aspx?lang=eng) (new on References); [GAC, listed terrorist entities](https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/terrorists-terroristes.aspx?lang=eng); [Canada Gazette, SOR/2026-23](https://gazette.gc.ca/rp-pr/p2/2026/2026-02-25/html/sor-dors23-eng.html).
+
 ## 2027-01-01 — Repaired the link to Canada's sanctions guidance
 
 - **Pages:** `site/faq.html`; `site/references.html`; `site/sanctions.html`; `site/tools.html` and the screening result (`site/js/tools.js`); nine briefs in `site/sectors/`; changelog

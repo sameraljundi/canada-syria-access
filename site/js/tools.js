@@ -7,6 +7,8 @@
 
   var LAW = ["the current Schedule 1 on Justice Laws", "https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html"];
   var GUIDANCE = ["Global Affairs Canada’s sanctions guidance", "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-orientation.aspx?lang=eng"];
+  var MEASURES = ["Canada’s list of countries under an arms embargo", "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/types.aspx?lang=eng"];
+  var TERRORISTS = ["list of terrorist entities", "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/terrorists-terroristes.aspx?lang=eng"];
   var briefs = {
     banking: ["the banking and payments brief", "/sectors/banking"],
     energy: ["the energy brief", "/sectors/energy"],
@@ -25,18 +27,21 @@
   function assess(a) {
     var why = [];
     var next = [];
-    if (a.listed === "yes") {
+    if (a.listed === "yes" || a.issue === "arms") {
+      if (a.listed === "yes") why.push("You said someone involved is, or may be, on Canada’s sanctions list.");
+      if (a.issue === "arms") why.push("Canada lists an arms embargo on Syria. It covers exports and imports of arms and related material.");
       return {
         outcome: "stop",
         icon: "i-stop",
         title: "This may be prohibited. Stop and get advice.",
-        text: "Canada still bans dealings with people and organizations on Schedule 1, unless an exception or permit applies.",
-        why: ["You said someone involved is, or may be, on Canada’s sanctions list."],
+        text: "Your answers point to something Canada still bans, unless an exception or permit applies.",
+        why: why,
         next: [
           "Do not send money, goods or services while this is open.",
-          ["Compare full names, aliases and birth dates with ", LAW, "."],
+          ["Compare full names, aliases and birth dates with ", LAW, "."]
+        ].concat(a.issue === "arms" ? [["Read ", MEASURES, "."]] : [], [
           ["Speak to qualified counsel about exceptions and permits. Start from ", GUIDANCE, "."]
-        ]
+        ])
       };
     }
 
@@ -58,6 +63,7 @@
     if (a.issue === "humanitarian" && a.segment !== "ngo") why.push("Aid and recovery work often carries donor and partner rules on top of Canadian law.");
     if (a.issue === "banking" && a.segment !== "ngo") why.push("Each bank decides for itself whether to handle a payment, even a lawful one.");
 
+    var terrorStep = ["Also check everyone against Canada’s ", TERRORISTS, ". Activity that benefits a listed group is still banned, apart from humanitarian exceptions."];
     var bankStep = "Ask your bank in writing whether it will handle the payment route.";
     var recordStep = "Keep a dated record of who you checked, where, and what you found.";
     if (why.length) {
@@ -67,7 +73,7 @@
         title: "Needs review before you act",
         text: "This may be lawful in Canada, but something in your answers needs a closer look first.",
         why: why,
-        next: next.concat([bankStep, recordStep, "For large sums or any doubt, speak to qualified counsel."])
+        next: next.concat([terrorStep, bankStep, recordStep, "For large sums or any doubt, speak to qualified counsel."])
       };
     }
     return {
@@ -82,6 +88,7 @@
       ],
       next: [
         ["Check the names again on the day you act, using ", LAW, "."],
+        terrorStep,
         bankStep,
         recordStep
       ]
