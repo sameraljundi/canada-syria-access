@@ -6,6 +6,12 @@ Required by the [Pre-push review gate](PRE_PUSH_GATE.md).
 
 ---
 
+## 2027-01-01 — Charts on the Figures page and clearer long pages
+
+- **Pages:** `site/figures.html`; every page with a side menu (sanctions, briefs, glossary, about, privacy, references, FAQ); shared footer and styles; `scripts/sync.mjs`; new `site/favicon.ico`
+- **Summary:** The Figures page shows each Schedule 1 count once, as a chart with one square per name, and no longer repeats it in a table. World Bank grants are bars on one scale, and projects not yet approved are outlined bars in their own section. The cost estimate is a range chart. Long pages have a side menu that marks the section being read. The sanctions timeline has a date column that says whether a change is Canadian or US law. On phones, table rows become blocks that fit the screen. The footer columns are even. Facts, counts, sources and review dates are unchanged.
+- **Sources:** none added or removed.
+
 ## 2027-01-01 — FAQ answers rewritten in plain language
 
 - **Pages:** `site/faq.html` (all 25 answers, `#q1` to `#q25`); `site/js/search-index.js`; changelog

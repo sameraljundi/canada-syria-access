@@ -1,5 +1,5 @@
 // Rebuilds everything that is repeated across pages, so it cannot drift:
-// the shared header and footer, the search index, the sitemap, and the structured data for search engines.
+// the shared header and footer, table labels, the search index, the sitemap, and the structured data for search engines.
 // Run `npm run sync` after you add a page, edit a heading, an FAQ answer or a review date, or change scripts/partials/.
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 
@@ -25,6 +25,24 @@ function setData(html, id, data) {
   return html.replace(new RegExp(`(<script type="application/ld\\+json" id="${id}">)[\\s\\S]*?(\\n  </script>)`), (_, open, close) => `${open}\n${json}${close}`);
 }
 
+// On a phone each table row becomes its own block, so every cell carries its column name.
+// The roles keep the table readable to screen readers when CSS changes how it is displayed.
+function labelTables(html, path) {
+  return html.replace(/<table class="table[^"]*"[\s\S]*?<\/table>/g, (table) => {
+    const heads = [...table.matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>/g)].map((match) => text(match[1]));
+    return table
+      .replace(/<table class="([^"]*)"[^>]*>/, '<table class="$1" role="table">')
+      .replace(/<(thead|tbody)\b[^>]*>/g, '<$1 role="rowgroup">')
+      .replace(/<th\b[^>]*>/g, '<th scope="col" role="columnheader">')
+      .replace(/<tr\b[^>]*>([\s\S]*?)<\/tr>/g, (_, cells) => {
+        let column = 0;
+        const row = cells.replace(/<td\b([^>]*)>/g, (_, attributes) => `<td${attributes.replace(/ (data-label|role)="[^"]*"/g, "")} role="cell" data-label="${heads[column++]}">`);
+        if (column && column !== heads.length) throw new Error(`${path} has a table row with ${column} cells under ${heads.length} headings`);
+        return `<tr role="row">${row}</tr>`;
+      });
+  });
+}
+
 function setBlock(html, name, content, path) {
   const block = new RegExp(`(<!-- ${name} -->\\n)[\\s\\S]*?(  <!-- /${name} -->)`);
   if (!block.test(html)) throw new Error(`${path} has no <!-- ${name} --> block`);
@@ -48,6 +66,7 @@ for (const file of files) {
   const nav = header.replace(/<nav[\s\S]*?<\/nav>/, (html) => html.replace(`href="${current}"`, `href="${current}" aria-current="page"`));
   let html = setBlock(before, "header", nav, path);
   html = setBlock(html, "footer", reviewed ? footer.replace("{{reviewed}}", reviewed) : footer.replace(/.*{{reviewed}}.*\n/, ""), path);
+  html = labelTables(html, path);
   const title = text(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)[1]);
 
   if (file !== "404.html") {
