@@ -6,6 +6,12 @@ Required by the [Pre-push review gate](PRE_PUSH_GATE.md).
 
 ---
 
+## 2027-01-01 — Seven older pages reviewed
+
+- **Pages:** `site/index.html`; `site/about.html`; `site/privacy.html`; `site/support.html`; `site/tools.html`; `site/sectors.html`; `site/sectors/compliance.html`; changelog
+- **Summary:** The site owner confirmed reviewing these seven pages, so they now show 1 January 2027 as their review date. The dates on the other pages are unchanged.
+- **Sources:** none added or removed.
+
 ## 2027-01-01 — How often we update
 
 - **Pages:** `site/about.html` ("How often we update"); changelog
