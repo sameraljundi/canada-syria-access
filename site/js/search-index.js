@@ -16,7 +16,7 @@ window.SI_SEARCH_INDEX = [
   ["How do I check whether someone is still sanctioned?","/faq#q5","FAQ","screening list schedule 1 lookup names"],
   ["How many people and organizations are still listed?","/faq#q6","FAQ","schedule 1 count number"],
   ["Who was removed from the list, and can I now deal with anyone in those sectors?","/faq#q7","FAQ","delisted delisting"],
-  ["Which chemicals and controlled goods are still restricted?","/faq#q8","FAQ","dual-use schedule 2 export controls"],
+  ["Which chemicals and controlled goods are still restricted?","/faq#q8","FAQ","arms weapons embargo military dual-use schedule 2 export controls"],
   ["Can new people still be added to the list?","/faq#q9","FAQ","new listings designation"],
   ["Can I export to Syria from Canada, or import from Syria?","/faq#q10","FAQ","shipping goods EAR99 licence license"],
   ["Are financial services to and from Syria still banned?","/faq#q11","FAQ","money transfer remittance payment"],
