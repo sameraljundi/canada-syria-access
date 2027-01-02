@@ -6,6 +6,12 @@ Required by the [Pre-push review gate](PRE_PUSH_GATE.md).
 
 ---
 
+## 2027-01-01 — Official pages still being updated after Bill C-219
+
+- **Pages:** `site/sanctions.html` (overview, 16 December 2026 item); changelog
+- **Summary:** Global Affairs Canada's Syria page says it is updating its web pages to reflect Bill C-219 and will publish updates over the coming weeks and months. The Sanctions page now says so, and that some official pages may still use the old name of the Act. The existing Bill C-219 statements were checked against the Royal Assent text and did not need changes. Review date unchanged.
+- **Sources:** [GAC, Syria sanctions](https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/syria-syrie.aspx?lang=eng) and [Bill C-219, Royal Assent](https://www.parl.ca/documentviewer/en/45-1/bill/C-219/royal-assent), both already on References.
+
 ## 2027-01-01 — Seven older pages reviewed
 
 - **Pages:** `site/index.html`; `site/about.html`; `site/privacy.html`; `site/support.html`; `site/tools.html`; `site/sectors.html`; `site/sectors/compliance.html`; changelog
