@@ -45,7 +45,7 @@
     var queued = false;
     var mark = function () {
       queued = false;
-      var current = -1;
+      var current = sections.findIndex(function (el) { return !el.hidden; });
       sections.forEach(function (el, i) {
         if (!el.hidden && el.getBoundingClientRect().top < innerHeight * 0.35) current = i;
       });
