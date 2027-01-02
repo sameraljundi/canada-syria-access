@@ -38,6 +38,28 @@
     }
   });
 
+  // Marks the section being read in the side menu.
+  var links = Array.from(document.querySelectorAll(".topics a"));
+  if (links.length) {
+    var sections = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+    var queued = false;
+    var mark = function () {
+      queued = false;
+      var current = -1;
+      sections.forEach(function (el, i) {
+        if (!el.hidden && el.getBoundingClientRect().top < innerHeight * 0.35) current = i;
+      });
+      links.forEach(function (a, i) {
+        if (i === current) a.setAttribute("aria-current", "true");
+        else a.removeAttribute("aria-current");
+      });
+    };
+    addEventListener("scroll", function () {
+      if (!queued) { queued = true; requestAnimationFrame(mark); }
+    }, { passive: true });
+    mark();
+  }
+
   var dialog = document.getElementById("search");
   var input = document.getElementById("searchInput");
   var status = document.getElementById("searchStatus");
