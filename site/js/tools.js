@@ -6,7 +6,7 @@
   var asked = ["segment", "sector", "issue", "listed", "cross"];
 
   var LAW = ["the current Schedule 1 on Justice Laws", "https://laws.justice.gc.ca/eng/regulations/SOR-2011-114/index.html"];
-  var GUIDANCE = ["Global Affairs Canada’s sanctions guidance", "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-directives.aspx?lang=eng"];
+  var GUIDANCE = ["Global Affairs Canada’s sanctions guidance", "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-orientation.aspx?lang=eng"];
   var briefs = {
     banking: ["the banking and payments brief", "/sectors/banking"],
     energy: ["the energy brief", "/sectors/energy"],

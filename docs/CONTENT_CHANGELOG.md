@@ -6,6 +6,12 @@ Required by the [Pre-push review gate](PRE_PUSH_GATE.md).
 
 ---
 
+## 2027-01-01 — Repaired the link to Canada's sanctions guidance
+
+- **Pages:** `site/faq.html`; `site/references.html`; `site/sanctions.html`; `site/tools.html` and the screening result (`site/js/tools.js`); nine briefs in `site/sectors/`; changelog
+- **Summary:** Global Affairs Canada moved its sanctions guidance page and the old address returned "page not found". Every link now opens the new page. The wording is unchanged.
+- **Sources:** [GAC, information and guidance](https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/guidance-orientation.aspx?lang=eng), same page at its new address.
+
 ## 2027-01-01 — What changed on each brief, clearer About and privacy pages
 
 - **Pages:** all 11 briefs in `site/sectors/`; `site/about.html` (new `#legal-status`); `site/privacy.html`; `site/sectors.html` (footer date); abbreviations in `site/faq.html`, `site/figures.html`, `site/glossary.html`, `site/sanctions.html`; `scripts/sync.mjs`; `docs/PRE_PUSH_GATE.md`; README; changelog
