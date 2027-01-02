@@ -6,6 +6,12 @@ Required by the [Pre-push review gate](PRE_PUSH_GATE.md).
 
 ---
 
+## 2027-01-01 — How often we update
+
+- **Pages:** `site/about.html` ("How often we update"); changelog
+- **Summary:** About no longer promises weekly and monthly updates, because the review dates on older pages did not support that. It now says pages are updated when their official source changes, legal changes come first, and every page shows its last review date. Review dates are unchanged.
+- **Sources:** none added or removed.
+
 ## 2027-01-01 — Repaired the link to Canada's sanctions guidance
 
 - **Pages:** `site/faq.html`; `site/references.html`; `site/sanctions.html`; `site/tools.html` and the screening result (`site/js/tools.js`); nine briefs in `site/sectors/`; changelog
