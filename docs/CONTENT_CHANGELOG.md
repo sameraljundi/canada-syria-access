@@ -6,6 +6,12 @@ Required by the [Pre-push review gate](PRE_PUSH_GATE.md).
 
 ---
 
+## 2027-01-01 — How often we update
+
+- **Pages:** `site/about.html` ("How often we update"); changelog
+- **Summary:** About no longer promises weekly and monthly updates, because the review dates on older pages did not support that. It now says pages are updated when their official source changes, legal changes come first, and every page shows its last review date.
+- **Sources:** none added or removed.
+
 ## 2027-01-01 — Arms embargo and terrorist list added
 
 - **Pages:** `site/index.html`; `site/sanctions.html` (`#eased` table and overview); `site/faq.html` (`#q8`); `site/tools.html` and `site/js/tools.js`; `site/references.html`; changelog
